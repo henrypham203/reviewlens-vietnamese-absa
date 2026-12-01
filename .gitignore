@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+runs/
+model/*
+!model/DAT_MODEL_O_DAY.txt
+*.pt
+*.npz
+*.zip
+.ipynb_checkpoints/
+!evidence/**/dev_predictions.npz

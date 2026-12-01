@@ -1,0 +1,9 @@
+-r requirements.txt
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+ipython
+tqdm
+openpyxl
