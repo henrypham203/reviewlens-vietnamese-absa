@@ -1,0 +1,58 @@
+{
+  "reviews": 1112,
+  "pairs": 11120,
+  "errors": 910,
+  "joint_macro_f1_30": 0.6664810980929958,
+  "aspect_errors": {
+    "BATTERY": {
+      "spurious": 20,
+      "missed": 7,
+      "sentiment": 45
+    },
+    "CAMERA": {
+      "spurious": 26,
+      "missed": 8,
+      "sentiment": 37
+    },
+    "DESIGN": {
+      "spurious": 25,
+      "missed": 17,
+      "sentiment": 13
+    },
+    "FEATURES": {
+      "spurious": 35,
+      "missed": 35,
+      "sentiment": 27
+    },
+    "GENERAL": {
+      "spurious": 71,
+      "missed": 86,
+      "sentiment": 31
+    },
+    "PERFORMANCE": {
+      "spurious": 49,
+      "missed": 71,
+      "sentiment": 66
+    },
+    "PRICE": {
+      "spurious": 24,
+      "missed": 12,
+      "sentiment": 31
+    },
+    "SCREEN": {
+      "spurious": 34,
+      "missed": 9,
+      "sentiment": 12
+    },
+    "SER&ACC": {
+      "spurious": 45,
+      "missed": 43,
+      "sentiment": 24
+    },
+    "STORAGE": {
+      "spurious": 2,
+      "missed": 4,
+      "sentiment": 1
+    }
+  }
+}

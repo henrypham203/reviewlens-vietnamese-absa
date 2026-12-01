@@ -1,0 +1,47 @@
+{
+  "baseline": 0.6664810980929958,
+  "pooled_oof": 0.6663868248673617,
+  "folds": [
+    {
+      "weight": 0.125,
+      "n": 223,
+      "baseline": 0.6649514078962392,
+      "blend": 0.6655730997586209
+    },
+    {
+      "weight": 0.125,
+      "n": 223,
+      "baseline": 0.6417156813321289,
+      "blend": 0.6501049861317203
+    },
+    {
+      "weight": 0.125,
+      "n": 222,
+      "baseline": 0.6397738731534326,
+      "blend": 0.6437770249922797
+    },
+    {
+      "weight": 0.125,
+      "n": 222,
+      "baseline": 0.70490951246049,
+      "blend": 0.6949642506198318
+    },
+    {
+      "weight": 0.0,
+      "n": 222,
+      "baseline": 0.6164180377664824,
+      "blend": 0.6164180377664824
+    }
+  ],
+  "grid": [
+    0.0,
+    0.125,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "seed": 42,
+  "model_sha": "57ed7e5cce663da6d65fce19a8cda970940ec030a444683749b4652536c37bac",
+  "full_dev_selected_weight": 0.125,
+  "note": "Exploratory Dev decoder cross-validation. No Test inference."
+}

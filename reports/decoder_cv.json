@@ -1,0 +1,50 @@
+{
+  "model_sha256": "57ed7e5cce663da6d65fce19a8cda970940ec030a444683749b4652536c37bac",
+  "seed": 42,
+  "grid": [
+    0.0,
+    -0.25,
+    0.25,
+    -0.5,
+    0.5,
+    -0.75,
+    0.75,
+    -1.0,
+    1.0
+  ],
+  "folds": [
+    {
+      "reviews": 223,
+      "neutral_offset": -0.25,
+      "baseline": 0.6649514078962392,
+      "adjusted": 0.664335098953307
+    },
+    {
+      "reviews": 223,
+      "neutral_offset": -0.25,
+      "baseline": 0.6417156813321289,
+      "adjusted": 0.6342290763073156
+    },
+    {
+      "reviews": 222,
+      "neutral_offset": -0.25,
+      "baseline": 0.6397738731534326,
+      "adjusted": 0.6465861052129169
+    },
+    {
+      "reviews": 222,
+      "neutral_offset": -0.25,
+      "baseline": 0.70490951246049,
+      "adjusted": 0.6950061269885077
+    },
+    {
+      "reviews": 222,
+      "neutral_offset": 0.0,
+      "baseline": 0.6164180377664824,
+      "adjusted": 0.6164180377664824
+    }
+  ],
+  "baseline": 0.6664810980929958,
+  "pooled_oof": 0.6653993728160951,
+  "comment": "Review-level cross-fitting of the decoder only. Encoder previously selected on Dev. Test unused."
+}
