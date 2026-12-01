@@ -1,0 +1,3 @@
+Chưa kèm trọng số đã train: người dùng chưa cung cấp bamibert_v1_model.zip.
+Đặt ZIP cạnh server.py rồi chạy install_model.py theo README.md.
+Mã kiến trúc và suy luận BamiBERT đã có trong inference.py.
