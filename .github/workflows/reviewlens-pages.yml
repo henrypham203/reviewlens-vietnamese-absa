@@ -2,7 +2,7 @@ name: Publish ReviewLens BamiBERT
 on:
   push:
     branches: [main]
-    paths: ['reviewlens-web/**', '.github/workflows/reviewlens-pages.yml']
+    paths: ['reviewlens-web/**', 'reviewlens-cover/**', '.github/workflows/reviewlens-pages.yml']
   workflow_dispatch:
 concurrency:
   group: reviewlens-pages
@@ -20,6 +20,10 @@ jobs:
           curl --fail --location --retry 3 -o /tmp/reviewlens.zip https://github.com/henrypham203/reviewlens-vietnamese-absa/releases/download/bamibert-web-v1/ReviewLens_GitHub_Pages.zip
           echo 'dfb46d2bab76ecb1916b4695217d7c91cdad7cac2a24db3239166a2bebc4066f  /tmp/reviewlens.zip' | sha256sum -c -
           unzip -q /tmp/reviewlens.zip 'dist/*' 'training/*' README.md -d reviewlens-web
+      - name: Apply report cover
+        run: |
+          cp reviewlens-cover/index.html reviewlens-web/dist/index.html
+          cp reviewlens-cover/report.css reviewlens-web/dist/assets/report.css
       - uses: actions/upload-pages-artifact@v4
         with:
           path: reviewlens-web/dist
