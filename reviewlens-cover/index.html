@@ -7,7 +7,7 @@
 <title>ReviewLens · Báo cáo phản hồi khách hàng</title>
 <link rel="stylesheet" href="./assets/sb-admin.css">
 <link rel="stylesheet" href="./assets/studio.css">
-<script defer src="./assets/locale.js?v=theme-2"></script>
+<script defer src="./assets/locale.js?v=study-1"></script>
 <script defer src="./assets/predict.js">
 </script>
 <script defer src="./assets/csv.js">
@@ -264,35 +264,16 @@
 <div class="table-responsive">
 <table class="table">
 <caption>Joint Macro-F1 trung bình trên 30 cặp khía cạnh và cảm xúc. Nhãn không đề cập được loại khỏi trung bình.</caption>
-<thead>
-<tr>
-<th>Tập đánh giá</th>
-<th>Bình luận</th>
-<th>Bản web trước</th>
-<th>BamiBERT hiện tại</th>
-</tr>
-</thead>
+<thead><tr><th>Mô hình</th><th>Dev</th><th>Test</th></tr></thead>
 <tbody>
-<tr>
-<th>Dev</th>
-<td>1.112</td>
-<td>59,37%</td>
-<td>
-<strong>62,27%</strong>
-</td>
-</tr>
-<tr>
-<th>Test</th>
-<td>2.224</td>
-<td>60,55%</td>
-<td>
-<strong>64,82%</strong>
-</td>
-</tr>
+<tr><th>TF-IDF + Logistic Regression</th><td>51,90%</td><td>54,14%</td></tr>
+<tr><th>fastText + BiLSTM</th><td>54,04%</td><td>53,26%</td></tr>
+<tr><th>PhoBERT (Checkpoint 3)</th><td>54,83%</td><td>57,02%</td></tr>
+<tr><th>BamiBERT Web</th><td><strong>62,27%</strong></td><td><strong>64,82%</strong></td></tr>
 </tbody>
 </table>
 </div>
-<p>Điểm trên được đo bằng bộ mô hình chạy trong trình duyệt. Ví dụ, trên Dev, F1 cho pin tích cực là 92,0% và pin trung tính là 49,5%. Các nhận xét trung tính về pin cần được đọc lại kỹ hơn.</p>
+<p>BiLSTM dùng embedding fastText học trên tập Train. PhoBERT dùng kết quả lưu tại Checkpoint 3. BamiBERT và TF-IDF chạy trực tiếp trong trình duyệt.</p><p><a href="https://github.com/henrypham203/reviewlens-vietnamese-absa/blob/main/research/README.md">Báo cáo thực nghiệm và phân tích lỗi</a></p>
 <a href="./assets/bami/dev-pairs.csv" download>Chi tiết 30 nhãn Dev</a> · <a href="./assets/bami/test-pairs.csv" download>Chi tiết 30 nhãn Test</a>
 </section>
 </main>
@@ -300,4 +281,3 @@
 </footer>
 </body>
 </html>
-

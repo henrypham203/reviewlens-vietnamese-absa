@@ -1,6 +1,9 @@
 /* Interface localization. Vietnamese reviews, filenames, IDs and imported metadata stay verbatim. */
 const ReviewLocale = (() => {
   const english = {
+"BiLSTM dùng embedding fastText học trên tập Train. PhoBERT dùng kết quả lưu tại Checkpoint 3. BamiBERT và TF-IDF chạy trực tiếp trong trình duyệt.": "BiLSTM uses fastText embeddings learned on Train. PhoBERT scores come from Checkpoint 3. BamiBERT and TF-IDF run directly in the browser.",
+"Báo cáo thực nghiệm và phân tích lỗi": "Experiment report and error analysis",
+"Mô hình": "Model",
   "Giao diện": "Appearance",
   "Sáng": "Light",
   "Tối": "Dark",
