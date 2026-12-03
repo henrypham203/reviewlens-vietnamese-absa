@@ -11,22 +11,9 @@ jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
     steps:
       - uses: actions/checkout@v4
-      - name: Import verified final release into main
-        run: |
-          set -eu
-          curl -fsSL --retry 3 -o /tmp/reviewlens.zip https://github.com/henrypham203/reviewlens-vietnamese-absa/releases/download/bamibert-specialist-final/ReviewLens_Final.zip
-          echo '6748309b8afa4598c6e28a0cb34cdc7932f667aa754feafbee8bbf29a7dcc209  /tmp/reviewlens.zip' | sha256sum -c -
-          unzip -oq /tmp/reviewlens.zip 'local-web/*' 'research/*' 'report/*' 'training/*' 'dataset-v1/*'
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -f local-web research report training dataset-v1
-          if ! git diff --cached --quiet; then
-            git commit -m 'Sync released Specialist weights, web, experiments and final report'
-            git push origin HEAD:main
-          fi
       - name: Verify the tracked Specialist release
         run: |
           python - <<'CHECK'
