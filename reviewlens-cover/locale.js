@@ -1,6 +1,9 @@
 /* Interface localization. Vietnamese reviews, filenames, IDs and imported metadata stay verbatim. */
 const ReviewLocale = (() => {
   const english = {
+  "Giao diện": "Appearance",
+  "Sáng": "Light",
+  "Tối": "Dark",
   "ReviewLens · Báo cáo phản hồi khách hàng": "ReviewLens · Customer feedback report",
   "Tổng quan": "Overview",
   "Góc nhìn marketing": "Marketing insights",

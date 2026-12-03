@@ -2,11 +2,12 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
+<script src="./assets/theme.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ReviewLens · Báo cáo phản hồi khách hàng</title>
 <link rel="stylesheet" href="./assets/sb-admin.css">
 <link rel="stylesheet" href="./assets/studio.css">
-<script defer src="./assets/locale.js?v=1"></script>
+<script defer src="./assets/locale.js?v=theme-2"></script>
 <script defer src="./assets/predict.js">
 </script>
 <script defer src="./assets/csv.js">
@@ -18,7 +19,7 @@
 <script defer src="./assets/insights.js"></script>
 <script defer src="./assets/studio.js?v=bilingual-1">
 </script>
-<link rel="stylesheet" href="./assets/report.css?v=violet-fir-en-1">
+<link rel="stylesheet" href="./assets/report.css?v=lights-theme-2">
 </head>
 <body>
 <header class="navbar sb-topnav">
@@ -32,6 +33,7 @@
 <a href="#explorer">Bình luận</a>
 <a href="#dataset">Nhập CSV</a>
 <a class="nav-cta" href="#live">Thử BamiBERT</a>
+<div class="theme-switch" role="group" aria-label="Giao diện"><button type="button" data-theme-choice="light">Sáng</button><button type="button" data-theme-choice="dark">Tối</button></div>
 <div class="lang-switch" role="group" aria-label="Ngôn ngữ"><button id="lang-vi" type="button" aria-label="Tiếng Việt" aria-pressed="true">VI</button><button id="lang-en" type="button" aria-label="English" aria-pressed="false">EN</button></div>
 </nav>
 </div>
@@ -57,7 +59,6 @@
 </div>
 </div></div>
 <div class="holiday-wire" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<img class="hero-tree" src="./assets/fir.webp" alt="">
 <div class="hero-copy">
 <span class="eyebrow">
 <span id="source-title">UIT-ViSFD　/　TẬP DEV</span>
