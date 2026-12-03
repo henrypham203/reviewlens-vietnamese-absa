@@ -1,37 +1,33 @@
-# ReviewLens · Phân tích đánh giá điện thoại tiếng Việt
+# ReviewLens · Phân tích phản hồi điện thoại tiếng Việt
 
-Một bình luận có thể khen pin và chê camera. ReviewLens tách cảm xúc theo 10 khía cạnh để người đọc báo cáo tìm được vấn đề cụ thể và xem lại bình luận gốc. Giao diện hỗ trợ tiếng Việt và tiếng Anh, đầu vào của mô hình là tiếng Việt.
+[Mở web](https://henrypham203.github.io/reviewlens-vietnamese-absa/) · [Báo cáo HCMUT 15 trang](report/main.pdf) · [Mã LaTeX](report/main.tex) · [Tải bản phát hành](https://github.com/henrypham203/reviewlens-vietnamese-absa/releases/tag/bamibert-specialist-final)
 
-**[Mở web](https://henrypham203.github.io/reviewlens-vietnamese-absa/) · [Báo cáo ML/DL](research/README.md) · [Kết quả định lượng](research/results/comparison.csv)**
+BamiBERT Specialist là mô hình mặc định. Giao diện Việt/Anh phân tích bình luận tiếng Việt theo 10 khía cạnh.
 
-| Mô hình | Joint Macro-F1 Dev | Joint Macro-F1 Test | Cách dùng |
-|---|---:|---:|---|
-| TF-IDF + Logistic Regression | 51,90% | 54,14% | Trình duyệt |
-| fastText + BiLSTM | 54,04% | 53,26% | Python trên CPU |
-| PhoBERT | 54,83% | 57,02% | Số liệu lưu ở Checkpoint 3 |
-| BamiBERT Web | **62,27%** | **64,82%** | Trình duyệt |
+| Mô hình | Dev Joint Macro-F1 | Test Joint Macro-F1 |
+|---|---:|---:|
+| TF-IDF + Logistic Regression | 51,90% | 54,14% |
+| fastText + BiLSTM | 54,04% | 53,26% |
+| PhoBERT (Checkpoint 3 lịch sử) | 54,83% | 57,02% |
+| **BamiBERT Specialist** | **62,47%** | **64,99%** |
 
-## Chạy trang báo cáo trên máy
+Trên 2.224 bình luận Test gốc, Specialist đạt 89,35% Detection Micro-F1 và 79,56% Pair Micro-F1. Joint Macro-F1 lấy trung bình trên 30 cặp khía cạnh–cảm xúc.
 
-Clone repo và tải [ReviewLens_GitHub_Pages.zip](https://github.com/henrypham203/reviewlens-vietnamese-absa/releases/download/bamibert-web-v1/ReviewLens_GitHub_Pages.zip). Đặt ZIP ở thư mục gốc repo. Với Python 3.11+, từ thư mục đó chạy hai lệnh sau trên Windows, macOS hoặc Linux.
+## Chạy trên máy
+
+Clone repo hoặc giải nén [ReviewLens_Final.zip](https://github.com/henrypham203/reviewlens-vietnamese-absa/releases/download/bamibert-specialist-final/ReviewLens_Final.zip). Mở terminal tại thư mục chứa local-web và chạy với Python 3.
 
 ```sh
-python research/prepare_web.py ReviewLens_GitHub_Pages.zip
 python -m http.server 8000 --bind 127.0.0.1 --directory local-web
 ```
 
-Mở http://127.0.0.1:8000 và giữ terminal mở. Nếu cổng bận, đổi 8000 thành 8010 ở lệnh và địa chỉ. Khi dựng lại, chọn thư mục mới bằng `--out local-web-v2` rồi dùng cùng thư mục ở lệnh chạy server. Script ghép trọng số từ release với giao diện hiện tại trong `reviewlens-cover/`.
+Mở http://127.0.0.1:8000 trên cùng máy. Vào **Thử BamiBERT** để nhập một câu, hoặc **Nhập CSV** để phân tích tối đa 300 bình luận UTF-8. CSV cần cột `review`. Thêm `product` khi muốn so sánh hai mẫu điện thoại. Demo A51/A71 dùng nhãn gốc UIT-ViSFD, còn CSV riêng dùng dự đoán của mô hình đã chọn.
 
-## Dùng web để đọc phản hồi
+## Mã nguồn và dữ liệu
 
-1. Xem tỷ trọng cảm xúc và lọc theo khía cạnh như pin, camera hoặc giá. Một bình luận có thể đóng góp nhiều lượt.
-2. Mở bình luận gốc để kiểm tra tín hiệu, nhất là phản hồi trung tính và các khía cạnh ít gặp.
-3. Nhập bình luận tiếng Việt hoặc nhập CSV. Thử BamiBERT và TF-IDF để xem hai mô hình xử lý cùng câu ra sao. Lần mở BamiBERT đầu tiên cần tải trọng số.
-4. Mục phương pháp ghi điểm của mô hình triển khai. Macro-F1, tỷ trọng cảm xúc trong tập và độ tin cậy của một dự đoán là ba đại lượng khác nhau.
+- [Web và trọng số ONNX](local-web/)
+- [So sánh mô hình](research/results/comparison.csv) và [thí nghiệm Specialist](research/specialist/)
+- [Dữ liệu gốc, bản tinh chỉnh và nhật ký sửa nhãn](dataset-v1/)
+- [Báo cáo và mã nguồn Overleaf](report/)
 
-## Mã nguồn và thực nghiệm
-
-- [Hướng dẫn huấn luyện, dự đoán và phân tích lỗi](research/README.md)
-- [Mã fastText + BiLSTM](research/bilstm_fasttext.py) và [checkpoint đã train](research/results/)
-- [Giao diện báo cáo](reviewlens-cover/) và [nguồn dữ liệu UIT-ViSFD](https://github.com/LuongPhan/UIT-ViSFD)
-- [Hướng dẫn phiên bản Python/Colab trước đây](research/legacy-readme.md). Số liệu trong tài liệu lưu trữ thuộc các checkpoint tương ứng.
+Release `bamibert-web-v1` lưu bản cha 64,82% Test.
