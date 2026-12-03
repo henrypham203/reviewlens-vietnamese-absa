@@ -23,7 +23,7 @@ jobs:
       - name: Apply report cover
         run: |
           cp reviewlens-cover/index.html reviewlens-web/dist/index.html
-          cp reviewlens-cover/report.css reviewlens-web/dist/assets/report.css
+          find reviewlens-cover -maxdepth 1 -type f \( -name '*.css' -o -name '*.js' -o -name '*.webp' \) -exec cp {} reviewlens-web/dist/assets/ \;
       - uses: actions/upload-pages-artifact@v4
         with:
           path: reviewlens-web/dist
