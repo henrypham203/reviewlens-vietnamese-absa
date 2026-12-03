@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReviewLens · Báo cáo phản hồi khách hàng</title>
+<link rel="stylesheet" href="./assets/sb-admin.css">
+<link rel="stylesheet" href="./assets/studio.css">
+<script defer src="./assets/predict.js">
+</script>
+<script defer src="./assets/csv.js">
+</script>
+<script defer src="./assets/bami-client.js">
+</script>
+<script defer src="./assets/batch.js">
+</script>
+<script defer src="./assets/insights.js"></script>
+<script defer src="./assets/studio.js">
+</script>
+<link rel="stylesheet" href="./assets/report.css">
+</head>
+<body>
+<header class="navbar sb-topnav">
+<div class="wrap nav-inner">
+<a class="brand" href="./" aria-label="ReviewLens">
+<i class="brand-mark" aria-hidden="true">
+</i>ReviewLens</a>
+<nav>
+<a href="#overview">Tổng quan</a>
+<a href="#insights">Góc nhìn marketing</a>
+<a href="#explorer">Bình luận</a>
+<a href="#dataset">Nhập CSV</a>
+<a class="nav-cta" href="#live">Thử BamiBERT</a>
+</nav>
+</div>
+</header>
+<main class="wrap">
+<section id="overview" class="hero">
+<div class="holiday-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="winter-backdrop" aria-hidden="true"><span class="bubble slot-1" style="--arrival:-1.0s">Em sài gần 48 tiếng bây h nó vẫn còn pin</span>
+<span class="bubble slot-2" style="--arrival:1.5s">Sài 2 ngày chưa hết pin</span>
+<span class="bubble slot-1" style="--arrival:4.0s">Sản phẩm chụp hình rất đẹp</span>
+<span class="bubble slot-2" style="--arrival:6.5s">Máy dùng mượt, chơi game ổn</span>
+<span class="bubble slot-1" style="--arrival:9.0s">Mới mua chưa đc 1 tháng tụt 2% pin</span>
+<span class="bubble slot-2" style="--arrival:11.5s">5 sao máy đẹp camera đc</span></div>
+<div class="winter-trim" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="hero-copy">
+<span class="eyebrow">
+<span id="source-title">UIT-ViSFD　/　TẬP DEV</span>
+</span>
+<h1>Khách hàng nói gì<br>về <em>điện thoại?</em>
+</h1>
+<p>Khám phá những điểm được khen và những trải nghiệm gây thất vọng qua đánh giá của người dùng Việt.</p>
+<a class="hero-link" href="#insights">Đọc báo cáo</a>
+</div>
+<div class="spotlight">
+<div class="record" aria-hidden="true">
+</div>
+<div class="spot-body">
+<span class="eyebrow">ĐƯỢC NHẮC ĐẾN NHIỀU NHẤT</span>
+<strong id="spot-name">…</strong>
+<span id="spot-total">
+</span>
+<button type="button" id="spot-open">Đọc bình luận</button>
+</div>
+</div>
+<button type="button" class="motion-toggle" id="motion-toggle" aria-label="Tạm dừng nền chuyển động" aria-pressed="false">Ⅱ</button>
+</section>
+<div class="kpis">
+<div>
+<small>Bình luận được phân tích</small>
+<strong id="k-reviews">…</strong>
+</div>
+<div>
+<small>Lượt đề cập được phát hiện</small>
+<strong id="k-total">…</strong>
+</div>
+<div>
+<small>Lượt đề cập tích cực</small>
+<strong id="k-pos">…</strong>
+</div>
+<div>
+<small id="metric-label">BamiBERT Web · Dev Macro-F1</small>
+<strong id="metric">…</strong>
+</div>
+</div>
+<section id="insights" class="panel">
+<h2>Góc nhìn marketing</h2>
+<p id="insight-scope">
+</p>
+<div class="insight-grid" id="insight-cards">
+</div>
+<p class="report-note">Mỗi bình luận có thể nhắc nhiều khía cạnh. Các gợi ý phản ánh mẫu đang xem. Đọc bình luận gốc trước khi dùng trong thông điệp bán hàng.</p>
+</section>
+<section id="ranking" class="panel market">
+<div class="title-row">
+<div>
+<h2>Khách đang chú ý điều gì?</h2>
+<p>So sánh số lượt đề cập do mô hình dự đoán. Chọn một hàng để đọc bình luận tương ứng.</p>
+</div>
+<button class="btn btn-outline-dark" id="brief">Tải báo cáo TXT</button>
+</div>
+<div class="segments" aria-label="Xếp hạng theo">
+<button data-rank="all" aria-pressed="true">Được nhắc nhiều</button>
+<button data-rank="3" aria-pressed="false">Được khen nhiều</button>
+<button data-rank="1" aria-pressed="false">Bị phàn nàn nhiều</button>
+</div>
+<div id="rank-list" class="rank-list">
+</div>
+<button class="expand-rank" aria-expanded="false" id="rank-more">Xem cả 10 khía cạnh</button>
+</section>
+<div class="title-row">
+<div>
+<h2>Cảm xúc và lỗi dự đoán</h2>
+<p>Mỗi lượt là một khía cạnh được mô hình phát hiện trong một bình luận.</p>
+</div>
+<label>Khía cạnh <select id="aspect" class="form-select">
+<option value="-1">Tất cả khía cạnh</option>
+</select>
+</label>
+</div>
+<section class="charts">
+<article class="panel">
+<h3>Sắc thái cảm xúc</h3>
+<div id="sentiment">
+</div>
+</article>
+<article class="panel">
+<h3>Nguyên nhân sai</h3>
+<div id="errors">
+</div>
+</article>
+</section>
+<section class="panel" id="explorer">
+<div class="title-row">
+<div>
+<h2>Bình luận và nhãn đối chiếu</h2>
+<p>Xem từng quyết định và độ tin cậy của mô hình. Với CSV riêng, chọn nhãn đối chiếu để ghi nhận kết quả kiểm tra.</p>
+</div>
+<button id="export" class="btn btn-outline-dark">Xuất kết quả CSV</button>
+<button id="export-feedback" class="btn btn-light" hidden>Tải nhãn đã kiểm tra</button>
+</div>
+<div class="filters">
+<select id="polarity" class="form-select" aria-label="Lọc theo dự đoán">
+<option value="-1">Mọi sắc thái</option>
+<option value="3">Tích cực</option>
+<option value="1">Tiêu cực</option>
+<option value="2">Trung tính</option>
+<option value="0">Không đề cập</option>
+</select>
+<input id="search" type="search" class="form-control" aria-label="Tìm bình luận" placeholder="Tìm nội dung hoặc mã bình luận…">
+<select id="filter" class="form-select" aria-label="Lọc kết quả">
+<option value="present">Có nhãn thật hoặc dự đoán</option>
+<option value="detected">Có khía cạnh được dự đoán</option>
+<option value="wrong">Chỉ dự đoán sai</option>
+<option value="all">Tất cả, gồm NONE</option>
+</select>
+</div>
+<p id="scope" class="scope">
+</p>
+<div class="table-responsive">
+<table class="table">
+<thead>
+<tr>
+<th>Bình luận</th>
+<th>Khía cạnh</th>
+<th>Nhãn thật</th>
+<th>Dự đoán</th>
+<th>Độ tin cậy</th>
+</tr>
+</thead>
+<tbody id="rows">
+</tbody>
+</table>
+</div>
+<div class="paging">
+<span id="range" aria-live="polite">
+</span>
+<div>
+<button id="prev" class="btn btn-light">Trước</button> <button id="next" class="btn btn-light">Sau</button>
+</div>
+</div>
+</section>
+<section class="panel" id="dataset">
+<div class="title-row">
+<div>
+<h2>Dữ liệu phân tích</h2>
+<p>Nạp CSV UTF-8 có cột review. Có thể thêm review_id, product, date (YYYY-MM-DD) và channel. Mỗi lô tối đa 300 bình luận.</p>
+</div>
+<a href="./assets/reviews-example.csv" download>Tải CSV mẫu</a>
+</div>
+<label id="dev-source-label">Kết quả đối chiếu trên Dev <select class="form-select" id="dev-source">
+<option value="web">BamiBERT Web</option>
+<option value="v1">BamiBERT v1 · dự đoán đã lưu</option>
+</select>
+</label>
+<div class="filters">
+<label>Chọn tệp CSV<input class="form-control" id="batch-file" type="file" accept=".csv,text/csv">
+</label>
+<label>Mô hình phân tích<select class="form-select" id="batch-engine">
+<option value="web-bami">BamiBERT Web · trong trình duyệt</option>
+<option value="cpu">TF-IDF Logistic · trong trình duyệt</option>
+</select>
+</label>
+<button class="btn primary" id="import-run">Phân tích CSV</button>
+<button class="btn btn-light" id="sample-run">Chạy 3 bình luận mẫu</button>
+<button class="btn btn-light" id="reset-batch" hidden>Đóng lô và về Dev</button>
+</div>
+<small id="batch-status" role="status">Đang xem dữ liệu Dev của BamiBERT Web.</small>
+<div id="metadata-filters" class="filters" hidden>
+<label>Sản phẩm<select class="form-select" id="product">
+</select>
+</label>
+<label>Kênh<select class="form-select" id="channel">
+</select>
+</label>
+<label>Từ ngày<input type="date" class="form-control" id="from-date">
+</label>
+<label>Đến ngày<input type="date" class="form-control" id="to-date">
+</label>
+</div>
+<p id="scope-batch" class="scope">
+</p>
+</section>
+<section class="panel" id="live">
+<div class="title-row">
+<div>
+<h2>Thử bình luận mới</h2>
+<p>Mỗi dòng một bình luận. BamiBERT Web tải trọng số ở lượt đầu và xử lý ngay trên thiết bị.</p>
+</div>
+<label>Mô hình <select class="form-select" id="engine">
+<option value="web-bami">BamiBERT Web · trong trình duyệt</option>
+<option value="cpu">TF-IDF Logistic · CPU</option>
+</select>
+</label>
+</div>
+<textarea class="form-control" id="input" rows="3" aria-label="Bình luận cần phân tích">Pin dùng được cả ngày, nhưng camera chụp ban đêm hơi mờ.</textarea>
+<div class="paging">
+<small id="status" role="status">
+</small>
+<button id="run" class="btn primary">Phân tích</button>
+</div>
+<div id="result" aria-live="polite">
+</div>
+</section>
+<section class="panel" id="method">
+<h2>BamiBERT được đánh giá như thế nào?</h2>
+<p>Nhóm 9 huấn luyện trên 7.786 bình luận UIT-ViSFD và chọn checkpoint bằng tập Dev. Với mỗi khía cạnh, mô hình chọn một trong bốn nhãn: tích cực, trung tính, tiêu cực hoặc không đề cập.</p>
+<div class="table-responsive">
+<table class="table">
+<caption>Joint Macro-F1 trung bình trên 30 cặp khía cạnh và cảm xúc. Nhãn không đề cập được loại khỏi trung bình.</caption>
+<thead>
+<tr>
+<th>Tập đánh giá</th>
+<th>Bình luận</th>
+<th>Bản web trước</th>
+<th>BamiBERT hiện tại</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Dev</th>
+<td>1.112</td>
+<td>59,37%</td>
+<td>
+<strong>62,27%</strong>
+</td>
+</tr>
+<tr>
+<th>Test</th>
+<td>2.224</td>
+<td>60,55%</td>
+<td>
+<strong>64,82%</strong>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Điểm trên được đo bằng bộ mô hình chạy trong trình duyệt. Ví dụ, trên Dev, F1 cho pin tích cực là 92,0% và pin trung tính là 49,5%. Các nhận xét trung tính về pin cần được đọc lại kỹ hơn.</p>
+<a href="./assets/bami/dev-pairs.csv" download>Chi tiết 30 nhãn Dev</a> · <a href="./assets/bami/test-pairs.csv" download>Chi tiết 30 nhãn Test</a>
+</section>
+</main>
+<footer class="wrap">ReviewLens · UIT-ViSFD &nbsp; / &nbsp; Nhóm 9 · <a href="#method">Phương pháp và kết quả</a>
+</footer>
+</body>
+</html>
+

@@ -1,0 +1,68 @@
+@font-face {font-family:Manrope;src:url('./fonts/manrope-vi.woff') format('woff');font-weight:200 800;font-display:swap}
+body,body button,body input,body select,body textarea {font-family:Manrope,"Segoe UI",sans-serif}
+.insight-grid {display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1rem 0}
+.insight-grid article {padding:1.25rem;border-left:4px solid #21836e;background:#f1f8f5;border-radius:0 12px 12px 0}
+.insight-grid article + article {border-color:#b9563d;background:#fdf5f1}
+.insight-grid strong {font-size:1.75rem;display:block;margin:.5rem 0}
+.insight-grid h3 {font-size:1rem}
+.report-note,caption {font-size:.9rem;color:#535468}
+#method a,footer a {color:#45358c}
+@media (max-width:650px){.insight-grid{grid-template-columns:1fr}.spot-body{transform:none}}
+
+/* Christmas cover: a quiet message area between the headline and the report card. */
+.hero {
+  display:grid;
+  grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);
+  grid-template-rows:auto auto;
+  gap:1rem 4%;
+  padding:3.75rem clamp(1.4rem,4vw,3.5rem) 2.25rem;
+  background-color:#0a302b;
+  background-image:radial-gradient(circle at 75% 24%,#f0cd7b38 0 1px,transparent 2px),
+    radial-gradient(circle at 12% 74%,#d0eee73d 0 1px,transparent 2px),
+    linear-gradient(116deg,#10352d 8%,#10443b 64%,#30554a);
+  background-size:83px 69px,113px 91px,100% 100%;
+}
+.hero-copy {grid-area:1/1/3/2;max-width:100%;align-self:center}
+.hero h1 em,.hero-link,.hero-link:hover {color:#ffe5a5}
+.hero .eyebrow {color:#e7d5aa}
+.hero .spotlight {grid-area:2/2;min-width:0;padding:0;z-index:1}
+.hero .record {display:none}
+.hero .spot-body {width:100%;transform:none;border:1px solid #ffdfad88;background:#fffaed;color:#25463c;border-radius:12px;padding:1rem 1.3rem;gap:.15rem}
+.spot-body .eyebrow {color:#73523a}
+.spot-body button {color:#853a40}
+.winter-backdrop {grid-area:1/2;min-height:8rem;position:relative;align-self:end;pointer-events:none}
+.bubble {position:absolute;max-width:89%;width:max-content;padding:.52rem .9rem;font-size:clamp(.82rem,1.2vw,1rem);line-height:1.35;font-weight:600;
+  border-radius:1rem 1rem 1rem .22rem;color:#eef8ed;background:#568070;box-shadow:0 3px 12px #09281d38;opacity:0;
+  animation:message-arrival 15s both infinite;animation-delay:var(--arrival);transform-origin:bottom left}
+.slot-1 {left:0;top:.15rem}
+.slot-2 {right:0;bottom:.1rem;border-radius:1rem 1rem .22rem 1rem;background:#7b5257;color:#fff2e8;transform-origin:bottom right}
+@keyframes message-arrival {
+  0% {opacity:0;transform:translateY(.65rem) scale(.92)}
+  2.5% {opacity:1;transform:translateY(-.12rem) scale(1.025)}
+  4%,27% {opacity:1;transform:none}
+  32%,100% {opacity:0;transform:translateY(-.25rem)}
+}
+.holiday-lights {position:absolute;inset:-1.1rem -2% auto;height:2.7rem;border-bottom:2px solid #ad9463;border-radius:0 0 50% 50%;display:flex;justify-content:space-around;align-items:flex-end;pointer-events:none}
+.holiday-lights i {position:relative;top:.48rem;width:.54rem;height:.85rem;background:#ffd66f;border-radius:40% 40% 50% 50%;box-shadow:0 0 .9rem #ffd66f90}
+.holiday-lights i:nth-child(3n){background:#ff8679;box-shadow:0 0 .75rem #f87a73a8}
+.holiday-lights i:nth-child(3n + 1){background:#c4f0c9;box-shadow:0 0 .75rem #b6ffc890}
+.holiday-lights i:nth-child(-n + 3),.holiday-lights i:nth-last-child(-n + 3){transform:translateY(-.55rem)}
+.winter-trim {position:absolute;top:1.5rem;right:1.1rem;width:5rem;height:4rem;pointer-events:none}
+.winter-trim i {position:absolute;top:0;width:1px;height:1.15rem;background:#e4c890}
+.winter-trim i::after {content:'';position:absolute;top:100%;left:-.52rem;width:1.1rem;height:1.1rem;border-radius:50%;border-top:3px solid #dbc79b;background:radial-gradient(circle at 30% 20%,#ffdfbd,#bc444b 52%,#791c32)}
+.winter-trim i:nth-child(2){left:38%;height:2rem}
+.winter-trim i:nth-child(2)::after{background:radial-gradient(circle at 30% 20%,#fff2c8,#e1b457 55%,#946b2e)}
+.winter-trim i:nth-child(3){left:75%;height:.65rem}
+.motion-toggle {position:absolute;z-index:3;bottom:.35rem;right:.45rem;width:1.8rem;height:1.8rem;border:1px solid #d2c7a099;background:#1b4137;color:white;border-radius:100%;line-height:1}
+.paused .bubble {animation-play-state:paused}
+@media(max-width:760px){
+  .hero{grid-template-columns:1fr;grid-template-rows:auto auto auto;gap:1rem;padding-top:3.5rem;padding-bottom:2.45rem}
+  .hero-copy,.hero .spotlight,.winter-backdrop {grid-area:auto}
+  .hero-copy {grid-row:1}.winter-backdrop {grid-row:2;width:100%;min-height:8rem}.hero .spotlight{grid-row:3}
+  .hero .spot-body{padding:.85rem 1.1rem}.winter-trim{right:.55rem;width:3.4rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .bubble {display:none;animation:none}
+  .bubble:nth-child(-n + 2){display:block;opacity:1}
+  .motion-toggle{display:none}
+}
