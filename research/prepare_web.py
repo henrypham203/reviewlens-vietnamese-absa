@@ -21,6 +21,11 @@ if __name__ == '__main__':
             target.parent.mkdir(exist_ok=True, parents=True)
             with archive.open(member) as source, target.open('wb') as dest:
                 copyfileobj(source, dest)
+    overlay = Path(__file__).resolve().parents[1] / 'reviewlens-web/dist/assets/bami'
+    if overlay.is_dir():
+        for path in overlay.iterdir():
+            if path.is_file():
+                copyfile(path, args.out / 'assets' / 'bami' / path.name)
     cover = Path(__file__).resolve().parents[1] / 'reviewlens-cover'
     for path in cover.iterdir():
         if path.name == 'index.html':

@@ -1,0 +1,13 @@
+{
+  "node": "v24.22.3",
+  "platform": "linux",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "threads": 1,
+  "n": 60,
+  "wasm_session_start_ms": 2390.24312,
+  "first_inference_ms": 197.04585399999996,
+  "warm_p50_ms": 142.40566500000023,
+  "warm_p95_ms": 297.8602750000009,
+  "encoder_head_bytes": 104372064,
+  "process_peak_rss_kib": 813024
+}

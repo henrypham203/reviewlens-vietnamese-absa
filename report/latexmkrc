@@ -1,0 +1,3 @@
+# Use XeLaTeX for UTF-8 names and review excerpts when importing into Overleaf.
+$pdf_mode = 5;
+$pdflatex = 'xelatex %O %S';

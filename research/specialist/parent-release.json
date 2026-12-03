@@ -1,0 +1,63 @@
+{
+  "model": "BamiBERT Web",
+  "model_sha256": "a139e0f27946a8679c8cc00b2f4b5b96474a3463ab95de36d399774ebc10537d",
+  "encoder_sha256": "37bb1f454ebfb956d4bf9f4591d1424573c148c60cfaf57407dcea09b9e88306",
+  "head_sha256": "b4df8b1f31cb49d7ef7546f668a587bba161751b7d46fadd6a0fe1cee5062548",
+  "tokenizer_sha256": "183448efae14b63980e4000b292eee87a60459e2fd8190d5969691512cdb5fe6",
+  "head": "head-b4df8b1f31cb49d7.onnx",
+  "encoder_revision": "57bc1340debbe4e348ec549047a763caebe4a977",
+  "joint_macro_f1_30": 0.6227402610370596,
+  "epoch": 6,
+  "train": 7786,
+  "dev": 1112,
+  "selection_dev_native": 0.6368635398419534,
+  "test": 2224,
+  "test_joint_macro_f1_30": 0.6481510173557182,
+  "parent_release": "08ebb53943698afe033719a5e3e8388740b15aba14a292d664893ded046023a6",
+  "trainable_encoder_layers": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "effective_batch": 32,
+  "max_tokens": 128,
+  "seed": 42,
+  "encoder_lr": 3e-05,
+  "head_lr": 0.0003,
+  "aspects": [
+    "BATTERY",
+    "CAMERA",
+    "DESIGN",
+    "FEATURES",
+    "GENERAL",
+    "PERFORMANCE",
+    "PRICE",
+    "SCREEN",
+    "SER&ACC",
+    "STORAGE"
+  ],
+  "labels": [
+    "NONE",
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "calibration": {
+    "raw_dev": 0.6227402610370596,
+    "oof_delta": -0.004457449134330993,
+    "offset": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "fold_gains": [
+      -0.002281989138212759,
+      -0.008456307196035517,
+      0.0021755893883623756,
+      -0.015987614953289153,
+      -0.0011059159181969758
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+BATTERY	Neutral	Mình cắm sạc lúc về tới nhà.	Đang dùng viên pin theo máy.	Máy đang báo còn 54 phần trăm pin.	Trưa nay mình sạc pin lần đầu.
+BATTERY	Positive	Từ sáng tới lúc tan ca vẫn còn pin để gọi xe.	Quên đem sạc mà tối về máy vẫn còn gần nửa pin.	Một lần sạc đủ cho mình dùng qua ngày sau.	Sạc một lát đã đủ pin để mang đi học.
+BATTERY	Negative	Để qua đêm không dùng mà pin tụt gần hết.	Chưa tới trưa đã phải kiếm ổ sạc.	Sạc hơn ba tiếng vẫn chưa đầy pin.	Mới rút sạc một lúc mà phần trăm pin rớt liên tục.
+SER&ACC	Neutral	Mình nhận máy ở quầy của cửa hàng.	Hộp mình nhận có kèm dây cáp.	Bên cửa hàng gửi phiếu bảo hành qua email.	Mình hẹn bên bán giao máy chiều thứ sáu.
+SER&ACC	Negative	Nhắn bên bảo hành mấy lần vẫn chưa ai trả lời.	Cáp đi kèm mới dùng vài hôm đã gãy đầu.	Cửa hàng hẹn giao nhiều lần mà vẫn trễ.	Nhân viên tư vấn nói chuyện rất khó chịu.
+SER&ACC	Positive	Bạn nhân viên chỉ cách dùng từng bước rất tận tình.	Tiệm đổi dây cáp bị lỗi cho mình ngay hôm sau.	Bên giao hàng hỗ trợ đổi địa chỉ rất nhanh.	Mình được bảo hành đúng hẹn và được giải thích rõ ràng.
+STORAGE	Neutral	Mình chọn phiên bản bộ nhớ trong 128 GB.	Mục dung lượng hiển thị còn trống 41 GB.	Máy mình là bản dung lượng 256 GB.	Thư mục ảnh đang chiếm 20 GB bộ nhớ trong.
+STORAGE	Negative	Lưu vài video đã báo hết chỗ.	Bộ nhớ trong chật nên cứ phải xoá ảnh.	Chưa cài được bao nhiêu ứng dụng đã đầy bộ nhớ.	Muốn giữ thêm nhạc mà không còn chỗ lưu.
+STORAGE	Positive	Lưu mấy mùa phim vẫn còn dư nhiều chỗ.	Bộ nhớ rộng nên mình khỏi phải dọn ảnh hàng tuần.	Chép nguyên thư viện nhạc vào vẫn còn dư dung lượng.	Cài cả loạt ứng dụng mà bộ nhớ vẫn thoải mái.
+PERFORMANCE	Neutral	Mình dùng máy để chạy hai ứng dụng cùng lúc.	Máy mình có RAM 8 GB.	Bản mình dùng có bộ xử lý tám nhân.	Mình thử chuyển qua lại giữa ba ứng dụng trên máy.
+PERFORMANCE	Negative	Vừa thoát ứng dụng là máy khựng mấy giây.	Chuyển qua cửa sổ khác phải chờ lâu.	Đang chơi thì máy đứng hình liên tục.	Gõ mấy chữ mà bàn phím cứ trễ nhịp.
+PERFORMANCE	Positive	Chuyển qua lại giữa các ứng dụng rất mượt.	Chơi đến trận cuối vẫn giữ được khung hình ổn định.	Mở nhiều ứng dụng cùng lúc mà vẫn phản hồi nhanh.	Kéo trang dài vẫn mượt tay.
+SCREEN	Neutral	Màn hình của mình đang đặt ở tần số 60 Hz.	Mình chọn bản màn hình 6,5 inch.	Tấm nền trên phiên bản này là LCD.	Mình giữ màn hình ở mức sáng 50 phần trăm.
+SCREEN	Negative	Ra ngoài trời phải nheo mắt mới nhìn thấy chữ.	Màn hình bị ám vàng rõ ở góc dưới.	Chữ trên màn trông rỗ nên đọc hơi mỏi mắt.	Màn hiển thị nhấp nháy khi hạ sáng.
+CAMERA	Neutral	Mình chụp tấm này bằng camera trước.	Ảnh mình gửi chụp ở chế độ mặc định.	Mình dùng ống kính góc rộng để chụp.	Hôm qua mình thử camera sau trong phòng.
+CAMERA	Positive	Chụp ngược sáng mà mặt vẫn rõ nét.	Ảnh trong nhà lên da khá tự nhiên.	Chụp lúc trời tối vẫn thấy chi tiết.	Lấy nét nhanh nên chụp con đang chạy vẫn rõ.
+CAMERA	Negative	Chụp tối là mặt bị bệt hết chi tiết.	Ảnh chụp trong phòng nhiễu nhiều.	Ống kính khó bắt nét nên tấm nào cũng nhoè.	Quay ban đêm bị lóe sáng che cả mặt người.

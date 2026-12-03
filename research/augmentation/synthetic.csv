@@ -1,0 +1,225 @@
+id,text,labels,source_clauses
+synthetic:0000,Mình cắm sạc lúc về tới nhà.,BATTERY#Neutral,clause-1-1
+synthetic:0001,Đang dùng viên pin theo máy.,BATTERY#Neutral,clause-1-2
+synthetic:0002,Máy đang báo còn 54 phần trăm pin.,BATTERY#Neutral,clause-1-3
+synthetic:0003,Trưa nay mình sạc pin lần đầu.,BATTERY#Neutral,clause-1-4
+synthetic:0004,Từ sáng tới lúc tan ca vẫn còn pin để gọi xe.,BATTERY#Positive,clause-2-1
+synthetic:0005,Quên đem sạc mà tối về máy vẫn còn gần nửa pin.,BATTERY#Positive,clause-2-2
+synthetic:0006,Một lần sạc đủ cho mình dùng qua ngày sau.,BATTERY#Positive,clause-2-3
+synthetic:0007,Sạc một lát đã đủ pin để mang đi học.,BATTERY#Positive,clause-2-4
+synthetic:0008,Để qua đêm không dùng mà pin tụt gần hết.,BATTERY#Negative,clause-3-1
+synthetic:0009,Chưa tới trưa đã phải kiếm ổ sạc.,BATTERY#Negative,clause-3-2
+synthetic:0010,Sạc hơn ba tiếng vẫn chưa đầy pin.,BATTERY#Negative,clause-3-3
+synthetic:0011,Mới rút sạc một lúc mà phần trăm pin rớt liên tục.,BATTERY#Negative,clause-3-4
+synthetic:0012,Mình nhận máy ở quầy của cửa hàng.,SER&ACC#Neutral,clause-4-1
+synthetic:0013,Hộp mình nhận có kèm dây cáp.,SER&ACC#Neutral,clause-4-2
+synthetic:0014,Bên cửa hàng gửi phiếu bảo hành qua email.,SER&ACC#Neutral,clause-4-3
+synthetic:0015,Mình hẹn bên bán giao máy chiều thứ sáu.,SER&ACC#Neutral,clause-4-4
+synthetic:0016,Nhắn bên bảo hành mấy lần vẫn chưa ai trả lời.,SER&ACC#Negative,clause-5-1
+synthetic:0017,Cáp đi kèm mới dùng vài hôm đã gãy đầu.,SER&ACC#Negative,clause-5-2
+synthetic:0018,Cửa hàng hẹn giao nhiều lần mà vẫn trễ.,SER&ACC#Negative,clause-5-3
+synthetic:0019,Nhân viên tư vấn nói chuyện rất khó chịu.,SER&ACC#Negative,clause-5-4
+synthetic:0020,Bạn nhân viên chỉ cách dùng từng bước rất tận tình.,SER&ACC#Positive,clause-6-1
+synthetic:0021,Tiệm đổi dây cáp bị lỗi cho mình ngay hôm sau.,SER&ACC#Positive,clause-6-2
+synthetic:0022,Bên giao hàng hỗ trợ đổi địa chỉ rất nhanh.,SER&ACC#Positive,clause-6-3
+synthetic:0023,Mình được bảo hành đúng hẹn và được giải thích rõ ràng.,SER&ACC#Positive,clause-6-4
+synthetic:0024,Mình chọn phiên bản bộ nhớ trong 128 GB.,STORAGE#Neutral,clause-7-1
+synthetic:0025,Mục dung lượng hiển thị còn trống 41 GB.,STORAGE#Neutral,clause-7-2
+synthetic:0026,Máy mình là bản dung lượng 256 GB.,STORAGE#Neutral,clause-7-3
+synthetic:0027,Thư mục ảnh đang chiếm 20 GB bộ nhớ trong.,STORAGE#Neutral,clause-7-4
+synthetic:0028,Lưu vài video đã báo hết chỗ.,STORAGE#Negative,clause-8-1
+synthetic:0029,Bộ nhớ trong chật nên cứ phải xoá ảnh.,STORAGE#Negative,clause-8-2
+synthetic:0030,Chưa cài được bao nhiêu ứng dụng đã đầy bộ nhớ.,STORAGE#Negative,clause-8-3
+synthetic:0031,Muốn giữ thêm nhạc mà không còn chỗ lưu.,STORAGE#Negative,clause-8-4
+synthetic:0032,Lưu mấy mùa phim vẫn còn dư nhiều chỗ.,STORAGE#Positive,clause-9-1
+synthetic:0033,Bộ nhớ rộng nên mình khỏi phải dọn ảnh hàng tuần.,STORAGE#Positive,clause-9-2
+synthetic:0034,Chép nguyên thư viện nhạc vào vẫn còn dư dung lượng.,STORAGE#Positive,clause-9-3
+synthetic:0035,Cài cả loạt ứng dụng mà bộ nhớ vẫn thoải mái.,STORAGE#Positive,clause-9-4
+synthetic:0036,Mình dùng máy để chạy hai ứng dụng cùng lúc.,PERFORMANCE#Neutral,clause-10-1
+synthetic:0037,Máy mình có RAM 8 GB.,PERFORMANCE#Neutral,clause-10-2
+synthetic:0038,Bản mình dùng có bộ xử lý tám nhân.,PERFORMANCE#Neutral,clause-10-3
+synthetic:0039,Mình thử chuyển qua lại giữa ba ứng dụng trên máy.,PERFORMANCE#Neutral,clause-10-4
+synthetic:0040,Vừa thoát ứng dụng là máy khựng mấy giây.,PERFORMANCE#Negative,clause-11-1
+synthetic:0041,Chuyển qua cửa sổ khác phải chờ lâu.,PERFORMANCE#Negative,clause-11-2
+synthetic:0042,Đang chơi thì máy đứng hình liên tục.,PERFORMANCE#Negative,clause-11-3
+synthetic:0043,Gõ mấy chữ mà bàn phím cứ trễ nhịp.,PERFORMANCE#Negative,clause-11-4
+synthetic:0044,Chuyển qua lại giữa các ứng dụng rất mượt.,PERFORMANCE#Positive,clause-12-1
+synthetic:0045,Chơi đến trận cuối vẫn giữ được khung hình ổn định.,PERFORMANCE#Positive,clause-12-2
+synthetic:0046,Mở nhiều ứng dụng cùng lúc mà vẫn phản hồi nhanh.,PERFORMANCE#Positive,clause-12-3
+synthetic:0047,Kéo trang dài vẫn mượt tay.,PERFORMANCE#Positive,clause-12-4
+synthetic:0048,Màn hình của mình đang đặt ở tần số 60 Hz.,SCREEN#Neutral,clause-13-1
+synthetic:0049,"Mình chọn bản màn hình 6,5 inch.",SCREEN#Neutral,clause-13-2
+synthetic:0050,Tấm nền trên phiên bản này là LCD.,SCREEN#Neutral,clause-13-3
+synthetic:0051,Mình giữ màn hình ở mức sáng 50 phần trăm.,SCREEN#Neutral,clause-13-4
+synthetic:0052,Ra ngoài trời phải nheo mắt mới nhìn thấy chữ.,SCREEN#Negative,clause-14-1
+synthetic:0053,Màn hình bị ám vàng rõ ở góc dưới.,SCREEN#Negative,clause-14-2
+synthetic:0054,Chữ trên màn trông rỗ nên đọc hơi mỏi mắt.,SCREEN#Negative,clause-14-3
+synthetic:0055,Màn hiển thị nhấp nháy khi hạ sáng.,SCREEN#Negative,clause-14-4
+synthetic:0056,Mình chụp tấm này bằng camera trước.,CAMERA#Neutral,clause-15-1
+synthetic:0057,Ảnh mình gửi chụp ở chế độ mặc định.,CAMERA#Neutral,clause-15-2
+synthetic:0058,Mình dùng ống kính góc rộng để chụp.,CAMERA#Neutral,clause-15-3
+synthetic:0059,Hôm qua mình thử camera sau trong phòng.,CAMERA#Neutral,clause-15-4
+synthetic:0060,Chụp ngược sáng mà mặt vẫn rõ nét.,CAMERA#Positive,clause-16-1
+synthetic:0061,Ảnh trong nhà lên da khá tự nhiên.,CAMERA#Positive,clause-16-2
+synthetic:0062,Chụp lúc trời tối vẫn thấy chi tiết.,CAMERA#Positive,clause-16-3
+synthetic:0063,Lấy nét nhanh nên chụp con đang chạy vẫn rõ.,CAMERA#Positive,clause-16-4
+synthetic:0064,Chụp tối là mặt bị bệt hết chi tiết.,CAMERA#Negative,clause-17-1
+synthetic:0065,Ảnh chụp trong phòng nhiễu nhiều.,CAMERA#Negative,clause-17-2
+synthetic:0066,Ống kính khó bắt nét nên tấm nào cũng nhoè.,CAMERA#Negative,clause-17-3
+synthetic:0067,Quay ban đêm bị lóe sáng che cả mặt người.,CAMERA#Negative,clause-17-4
+synthetic:0068,Chữ trên màn trông rỗ nên đọc hơi mỏi mắt. Ảnh mình gửi chụp ở chế độ mặc định.,CAMERA#Neutral;SCREEN#Negative,clause-14-3;clause-15-2
+synthetic:0069,Mới rút sạc một lúc mà phần trăm pin rớt liên tục. Mở nhiều ứng dụng cùng lúc mà vẫn phản hồi nhanh.,BATTERY#Negative;PERFORMANCE#Positive,clause-3-4;clause-12-3
+synthetic:0070,Mình chọn phiên bản bộ nhớ trong 128 GB. Bên cửa hàng gửi phiếu bảo hành qua email.,SER&ACC#Neutral;STORAGE#Neutral,clause-7-1;clause-4-3
+synthetic:0071,Tiệm đổi dây cáp bị lỗi cho mình ngay hôm sau. Chơi đến trận cuối vẫn giữ được khung hình ổn định.,PERFORMANCE#Positive;SER&ACC#Positive,clause-6-2;clause-12-2
+synthetic:0072,Hôm qua mình thử camera sau trong phòng. Máy mình là bản dung lượng 256 GB.,CAMERA#Neutral;STORAGE#Neutral,clause-15-4;clause-7-3
+synthetic:0073,Ống kính khó bắt nét nên tấm nào cũng nhoè. Sạc một lát đã đủ pin để mang đi học.,BATTERY#Positive;CAMERA#Negative,clause-17-3;clause-2-4
+synthetic:0074,Hôm qua mình thử camera sau trong phòng. Nhắn bên bảo hành mấy lần vẫn chưa ai trả lời.,CAMERA#Neutral;SER&ACC#Negative,clause-15-4;clause-5-1
+synthetic:0075,Chụp ngược sáng mà mặt vẫn rõ nét. Ra ngoài trời phải nheo mắt mới nhìn thấy chữ.,CAMERA#Positive;SCREEN#Negative,clause-16-1;clause-14-1
+synthetic:0076,Cài cả loạt ứng dụng mà bộ nhớ vẫn thoải mái. Mình nhận máy ở quầy của cửa hàng.,SER&ACC#Neutral;STORAGE#Positive,clause-9-4;clause-4-1
+synthetic:0077,Sạc một lát đã đủ pin để mang đi học. Máy mình có RAM 8 GB.,BATTERY#Positive;PERFORMANCE#Neutral,clause-2-4;clause-10-2
+synthetic:0078,Máy đang báo còn 54 phần trăm pin. Chuyển qua lại giữa các ứng dụng rất mượt.,BATTERY#Neutral;PERFORMANCE#Positive,clause-1-3;clause-12-1
+synthetic:0079,Chữ trên màn trông rỗ nên đọc hơi mỏi mắt. Chuyển qua lại giữa các ứng dụng rất mượt.,PERFORMANCE#Positive;SCREEN#Negative,clause-14-3;clause-12-1
+synthetic:0080,Bộ nhớ rộng nên mình khỏi phải dọn ảnh hàng tuần. Chữ trên màn trông rỗ nên đọc hơi mỏi mắt.,SCREEN#Negative;STORAGE#Positive,clause-9-2;clause-14-3
+synthetic:0081,Bản mình dùng có bộ xử lý tám nhân. Hộp mình nhận có kèm dây cáp.,PERFORMANCE#Neutral;SER&ACC#Neutral,clause-10-3;clause-4-2
+synthetic:0082,"Mình nhận máy ở quầy của cửa hàng. Mình chọn bản màn hình 6,5 inch.",SCREEN#Neutral;SER&ACC#Neutral,clause-4-1;clause-13-2
+synthetic:0083,Ảnh mình gửi chụp ở chế độ mặc định. Bạn nhân viên chỉ cách dùng từng bước rất tận tình.,CAMERA#Neutral;SER&ACC#Positive,clause-15-2;clause-6-1
+synthetic:0084,Mình dùng máy để chạy hai ứng dụng cùng lúc. Chữ trên màn trông rỗ nên đọc hơi mỏi mắt.,PERFORMANCE#Neutral;SCREEN#Negative,clause-10-1;clause-14-3
+synthetic:0085,Cửa hàng hẹn giao nhiều lần mà vẫn trễ. Từ sáng tới lúc tan ca vẫn còn pin để gọi xe.,BATTERY#Positive;SER&ACC#Negative,clause-5-3;clause-2-1
+synthetic:0086,Mở nhiều ứng dụng cùng lúc mà vẫn phản hồi nhanh. Tiệm đổi dây cáp bị lỗi cho mình ngay hôm sau.,PERFORMANCE#Positive;SER&ACC#Positive,clause-12-3;clause-6-2
+synthetic:0087,Chưa cài được bao nhiêu ứng dụng đã đầy bộ nhớ. Chuyển qua lại giữa các ứng dụng rất mượt.,PERFORMANCE#Positive;STORAGE#Negative,clause-8-3;clause-12-1
+synthetic:0088,Mình nhận máy ở quầy của cửa hàng. Màn hình của mình đang đặt ở tần số 60 Hz.,SCREEN#Neutral;SER&ACC#Neutral,clause-4-1;clause-13-1
+synthetic:0089,Từ sáng tới lúc tan ca vẫn còn pin để gọi xe. Ống kính khó bắt nét nên tấm nào cũng nhoè.,BATTERY#Positive;CAMERA#Negative,clause-2-1;clause-17-3
+synthetic:0090,Bạn nhân viên chỉ cách dùng từng bước rất tận tình. Kéo trang dài vẫn mượt tay.,PERFORMANCE#Positive;SER&ACC#Positive,clause-6-1;clause-12-4
+synthetic:0091,Chụp ngược sáng mà mặt vẫn rõ nét. Sạc hơn ba tiếng vẫn chưa đầy pin.,BATTERY#Negative;CAMERA#Positive,clause-16-1;clause-3-3
+synthetic:0092,"Mình chọn bản màn hình 6,5 inch. Mình nhận máy ở quầy của cửa hàng.",SCREEN#Neutral;SER&ACC#Neutral,clause-13-2;clause-4-1
+synthetic:0093,Mình hẹn bên bán giao máy chiều thứ sáu. Mình giữ màn hình ở mức sáng 50 phần trăm.,SCREEN#Neutral;SER&ACC#Neutral,clause-4-4;clause-13-4
+synthetic:0094,Tiệm đổi dây cáp bị lỗi cho mình ngay hôm sau. Chuyển qua cửa sổ khác phải chờ lâu.,PERFORMANCE#Negative;SER&ACC#Positive,clause-6-2;clause-11-2
+synthetic:0095,Mình giữ màn hình ở mức sáng 50 phần trăm. Ảnh trong nhà lên da khá tự nhiên.,CAMERA#Positive;SCREEN#Neutral,clause-13-4;clause-16-2
+synthetic:0096,Chuyển qua cửa sổ khác phải chờ lâu. Màn hình bị ám vàng rõ ở góc dưới.,PERFORMANCE#Negative;SCREEN#Negative,clause-11-2;clause-14-2
+synthetic:0097,Quên đem sạc mà tối về máy vẫn còn gần nửa pin. Màn hình của mình đang đặt ở tần số 60 Hz.,BATTERY#Positive;SCREEN#Neutral,clause-2-2;clause-13-1
+synthetic:0098,Tiệm đổi dây cáp bị lỗi cho mình ngay hôm sau. Máy mình có RAM 8 GB.,PERFORMANCE#Neutral;SER&ACC#Positive,clause-6-2;clause-10-2
+synthetic:0099,Chưa cài được bao nhiêu ứng dụng đã đầy bộ nhớ. Để qua đêm không dùng mà pin tụt gần hết.,BATTERY#Negative;STORAGE#Negative,clause-8-3;clause-3-1
+synthetic:0100,Bên cửa hàng gửi phiếu bảo hành qua email. Lưu vài video đã báo hết chỗ.,SER&ACC#Neutral;STORAGE#Negative,clause-4-3;clause-8-1
+synthetic:0101,Sạc hơn ba tiếng vẫn chưa đầy pin. Mình giữ màn hình ở mức sáng 50 phần trăm.,BATTERY#Negative;SCREEN#Neutral,clause-3-3;clause-13-4
+synthetic:0102,Để qua đêm không dùng mà pin tụt gần hết. Chụp lúc trời tối vẫn thấy chi tiết.,BATTERY#Negative;CAMERA#Positive,clause-3-1;clause-16-3
+synthetic:0103,Ảnh mình gửi chụp ở chế độ mặc định. Mình nhận máy ở quầy của cửa hàng.,CAMERA#Neutral;SER&ACC#Neutral,clause-15-2;clause-4-1
+synthetic:0104,Ảnh chụp trong phòng nhiễu nhiều. Tiệm đổi dây cáp bị lỗi cho mình ngay hôm sau.,CAMERA#Negative;SER&ACC#Positive,clause-17-2;clause-6-2
+synthetic:0105,Máy mình có RAM 8 GB. Mình nhận máy ở quầy của cửa hàng.,PERFORMANCE#Neutral;SER&ACC#Neutral,clause-10-2;clause-4-1
+synthetic:0106,Màn hiển thị nhấp nháy khi hạ sáng. Đang dùng viên pin theo máy.,BATTERY#Neutral;SCREEN#Negative,clause-14-4;clause-1-2
+synthetic:0107,Bản mình dùng có bộ xử lý tám nhân. Nhắn bên bảo hành mấy lần vẫn chưa ai trả lời.,PERFORMANCE#Neutral;SER&ACC#Negative,clause-10-3;clause-5-1
+synthetic:0108,Màn hình của mình đang đặt ở tần số 60 Hz. Tiệm đổi dây cáp bị lỗi cho mình ngay hôm sau.,SCREEN#Neutral;SER&ACC#Positive,clause-13-1;clause-6-2
+synthetic:0109,Cài cả loạt ứng dụng mà bộ nhớ vẫn thoải mái. Cửa hàng hẹn giao nhiều lần mà vẫn trễ.,SER&ACC#Negative;STORAGE#Positive,clause-9-4;clause-5-3
+synthetic:0110,Ảnh mình gửi chụp ở chế độ mặc định. Mình hẹn bên bán giao máy chiều thứ sáu.,CAMERA#Neutral;SER&ACC#Neutral,clause-15-2;clause-4-4
+synthetic:0111,Mục dung lượng hiển thị còn trống 41 GB. Màn hiển thị nhấp nháy khi hạ sáng.,SCREEN#Negative;STORAGE#Neutral,clause-7-2;clause-14-4
+synthetic:0112,Nhắn bên bảo hành mấy lần vẫn chưa ai trả lời. Muốn giữ thêm nhạc mà không còn chỗ lưu.,SER&ACC#Negative;STORAGE#Negative,clause-5-1;clause-8-4
+synthetic:0113,Màn hình của mình đang đặt ở tần số 60 Hz. Mình được bảo hành đúng hẹn và được giải thích rõ ràng.,SCREEN#Neutral;SER&ACC#Positive,clause-13-1;clause-6-4
+synthetic:0114,Máy đang báo còn 54 phần trăm pin. Màn hình của mình đang đặt ở tần số 60 Hz.,BATTERY#Neutral;SCREEN#Neutral,clause-1-3;clause-13-1
+synthetic:0115,Chụp lúc trời tối vẫn thấy chi tiết. Bộ nhớ rộng nên mình khỏi phải dọn ảnh hàng tuần.,CAMERA#Positive;STORAGE#Positive,clause-16-3;clause-9-2
+synthetic:0116,Chuyển qua cửa sổ khác phải chờ lâu. Mục dung lượng hiển thị còn trống 41 GB.,PERFORMANCE#Negative;STORAGE#Neutral,clause-11-2;clause-7-2
+synthetic:0117,Kéo trang dài vẫn mượt tay. Quay ban đêm bị lóe sáng che cả mặt người.,CAMERA#Negative;PERFORMANCE#Positive,clause-12-4;clause-17-4
+synthetic:0118,Hộp mình nhận có kèm dây cáp. Mục dung lượng hiển thị còn trống 41 GB.,SER&ACC#Neutral;STORAGE#Neutral,clause-4-2;clause-7-2
+synthetic:0119,Mình chụp tấm này bằng camera trước. Bạn nhân viên chỉ cách dùng từng bước rất tận tình.,CAMERA#Neutral;SER&ACC#Positive,clause-15-1;clause-6-1
+synthetic:0120,"Mục dung lượng hiển thị còn trống 41 GB. Mình chọn bản màn hình 6,5 inch.",SCREEN#Neutral;STORAGE#Neutral,clause-7-2;clause-13-2
+synthetic:0121,Hôm qua mình thử camera sau trong phòng. Mở nhiều ứng dụng cùng lúc mà vẫn phản hồi nhanh.,CAMERA#Neutral;PERFORMANCE#Positive,clause-15-4;clause-12-3
+synthetic:0122,Mình chụp tấm này bằng camera trước. Mình chọn phiên bản bộ nhớ trong 128 GB.,CAMERA#Neutral;STORAGE#Neutral,clause-15-1;clause-7-1
+synthetic:0123,"Mình chọn bản màn hình 6,5 inch. Bên giao hàng hỗ trợ đổi địa chỉ rất nhanh.",SCREEN#Neutral;SER&ACC#Positive,clause-13-2;clause-6-3
+synthetic:0124,Màn hình bị ám vàng rõ ở góc dưới. Ống kính khó bắt nét nên tấm nào cũng nhoè.,CAMERA#Negative;SCREEN#Negative,clause-14-2;clause-17-3
+synthetic:0125,Chuyển qua cửa sổ khác phải chờ lâu. Mình được bảo hành đúng hẹn và được giải thích rõ ràng.,PERFORMANCE#Negative;SER&ACC#Positive,clause-11-2;clause-6-4
+synthetic:0126,Chữ trên màn trông rỗ nên đọc hơi mỏi mắt. Mình được bảo hành đúng hẹn và được giải thích rõ ràng.,SCREEN#Negative;SER&ACC#Positive,clause-14-3;clause-6-4
+synthetic:0127,Máy đang báo còn 54 phần trăm pin. Lấy nét nhanh nên chụp con đang chạy vẫn rõ.,BATTERY#Neutral;CAMERA#Positive,clause-1-3;clause-16-4
+synthetic:0128,Màn hiển thị nhấp nháy khi hạ sáng. Lưu mấy mùa phim vẫn còn dư nhiều chỗ.,SCREEN#Negative;STORAGE#Positive,clause-14-4;clause-9-1
+synthetic:0129,Máy mình là bản dung lượng 256 GB. Quên đem sạc mà tối về máy vẫn còn gần nửa pin.,BATTERY#Positive;STORAGE#Neutral,clause-7-3;clause-2-2
+synthetic:0130,Mình hẹn bên bán giao máy chiều thứ sáu. Ảnh trong nhà lên da khá tự nhiên.,CAMERA#Positive;SER&ACC#Neutral,clause-4-4;clause-16-2
+synthetic:0131,Vừa thoát ứng dụng là máy khựng mấy giây. Chụp tối là mặt bị bệt hết chi tiết.,CAMERA#Negative;PERFORMANCE#Negative,clause-11-1;clause-17-1
+synthetic:0132,Nhắn bên bảo hành mấy lần vẫn chưa ai trả lời. Chụp ngược sáng mà mặt vẫn rõ nét.,CAMERA#Positive;SER&ACC#Negative,clause-5-1;clause-16-1
+synthetic:0133,Quên đem sạc mà tối về máy vẫn còn gần nửa pin. Mình thử chuyển qua lại giữa ba ứng dụng trên máy.,BATTERY#Positive;PERFORMANCE#Neutral,clause-2-2;clause-10-4
+synthetic:0134,Chuyển qua cửa sổ khác phải chờ lâu. Mới rút sạc một lúc mà phần trăm pin rớt liên tục.,BATTERY#Negative;PERFORMANCE#Negative,clause-11-2;clause-3-4
+synthetic:0135,Mình dùng ống kính góc rộng để chụp. Lưu vài video đã báo hết chỗ.,CAMERA#Neutral;STORAGE#Negative,clause-15-3;clause-8-1
+synthetic:0136,Chép nguyên thư viện nhạc vào vẫn còn dư dung lượng. Mình hẹn bên bán giao máy chiều thứ sáu.,SER&ACC#Neutral;STORAGE#Positive,clause-9-3;clause-4-4
+synthetic:0137,Kéo trang dài vẫn mượt tay. Thư mục ảnh đang chiếm 20 GB bộ nhớ trong.,PERFORMANCE#Positive;STORAGE#Neutral,clause-12-4;clause-7-4
+synthetic:0138,Lưu vài video đã báo hết chỗ. Bên giao hàng hỗ trợ đổi địa chỉ rất nhanh.,SER&ACC#Positive;STORAGE#Negative,clause-8-1;clause-6-3
+synthetic:0139,Màn hiển thị nhấp nháy khi hạ sáng. Chép nguyên thư viện nhạc vào vẫn còn dư dung lượng.,SCREEN#Negative;STORAGE#Positive,clause-14-4;clause-9-3
+synthetic:0140,Chưa tới trưa đã phải kiếm ổ sạc. Tấm nền trên phiên bản này là LCD.,BATTERY#Negative;SCREEN#Neutral,clause-3-2;clause-13-3
+synthetic:0141,Mục dung lượng hiển thị còn trống 41 GB. Ống kính khó bắt nét nên tấm nào cũng nhoè.,CAMERA#Negative;STORAGE#Neutral,clause-7-2;clause-17-3
+synthetic:0142,Chuyển qua cửa sổ khác phải chờ lâu. Cửa hàng hẹn giao nhiều lần mà vẫn trễ.,PERFORMANCE#Negative;SER&ACC#Negative,clause-11-2;clause-5-3
+synthetic:0143,Bản mình dùng có bộ xử lý tám nhân. Chép nguyên thư viện nhạc vào vẫn còn dư dung lượng.,PERFORMANCE#Neutral;STORAGE#Positive,clause-10-3;clause-9-3
+synthetic:0144,Lưu vài video đã báo hết chỗ. Chữ trên màn trông rỗ nên đọc hơi mỏi mắt.,SCREEN#Negative;STORAGE#Negative,clause-8-1;clause-14-3
+synthetic:0145,Mình được bảo hành đúng hẹn và được giải thích rõ ràng. Bản mình dùng có bộ xử lý tám nhân.,PERFORMANCE#Neutral;SER&ACC#Positive,clause-6-4;clause-10-3
+synthetic:0146,Ống kính khó bắt nét nên tấm nào cũng nhoè. Cài cả loạt ứng dụng mà bộ nhớ vẫn thoải mái.,CAMERA#Negative;STORAGE#Positive,clause-17-3;clause-9-4
+synthetic:0147,Cửa hàng hẹn giao nhiều lần mà vẫn trễ. Lưu mấy mùa phim vẫn còn dư nhiều chỗ.,SER&ACC#Negative;STORAGE#Positive,clause-5-3;clause-9-1
+synthetic:0148,Mình cắm sạc lúc về tới nhà. Màn hiển thị nhấp nháy khi hạ sáng.,BATTERY#Neutral;SCREEN#Negative,clause-1-1;clause-14-4
+synthetic:0149,Chơi đến trận cuối vẫn giữ được khung hình ổn định. Mới rút sạc một lúc mà phần trăm pin rớt liên tục.,BATTERY#Negative;PERFORMANCE#Positive,clause-12-2;clause-3-4
+synthetic:0150,Mình giữ màn hình ở mức sáng 50 phần trăm. Mình dùng máy để chạy hai ứng dụng cùng lúc.,PERFORMANCE#Neutral;SCREEN#Neutral,clause-13-4;clause-10-1
+synthetic:0151,Chơi đến trận cuối vẫn giữ được khung hình ổn định. Mục dung lượng hiển thị còn trống 41 GB.,PERFORMANCE#Positive;STORAGE#Neutral,clause-12-2;clause-7-2
+synthetic:0152,Hộp mình nhận có kèm dây cáp. Quay ban đêm bị lóe sáng che cả mặt người.,CAMERA#Negative;SER&ACC#Neutral,clause-4-2;clause-17-4
+synthetic:0153,Đang chơi thì máy đứng hình liên tục. Chép nguyên thư viện nhạc vào vẫn còn dư dung lượng.,PERFORMANCE#Negative;STORAGE#Positive,clause-11-3;clause-9-3
+synthetic:0154,Mở nhiều ứng dụng cùng lúc mà vẫn phản hồi nhanh. Quay ban đêm bị lóe sáng che cả mặt người.,CAMERA#Negative;PERFORMANCE#Positive,clause-12-3;clause-17-4
+synthetic:0155,Hộp mình nhận có kèm dây cáp. Bộ nhớ rộng nên mình khỏi phải dọn ảnh hàng tuần.,SER&ACC#Neutral;STORAGE#Positive,clause-4-2;clause-9-2
+synthetic:0156,Đang dùng viên pin theo máy. Cửa hàng hẹn giao nhiều lần mà vẫn trễ.,BATTERY#Neutral;SER&ACC#Negative,clause-1-2;clause-5-3
+synthetic:0157,Chuyển qua lại giữa các ứng dụng rất mượt. Mình được bảo hành đúng hẹn và được giải thích rõ ràng.,PERFORMANCE#Positive;SER&ACC#Positive,clause-12-1;clause-6-4
+synthetic:0158,Quay ban đêm bị lóe sáng che cả mặt người. Nhắn bên bảo hành mấy lần vẫn chưa ai trả lời.,CAMERA#Negative;SER&ACC#Negative,clause-17-4;clause-5-1
+synthetic:0159,Hôm qua mình thử camera sau trong phòng. Mình cắm sạc lúc về tới nhà.,BATTERY#Neutral;CAMERA#Neutral,clause-15-4;clause-1-1
+synthetic:0160,Mình giữ màn hình ở mức sáng 50 phần trăm. Thư mục ảnh đang chiếm 20 GB bộ nhớ trong.,SCREEN#Neutral;STORAGE#Neutral,clause-13-4;clause-7-4
+synthetic:0161,Ra ngoài trời phải nheo mắt mới nhìn thấy chữ. Gõ mấy chữ mà bàn phím cứ trễ nhịp.,PERFORMANCE#Negative;SCREEN#Negative,clause-14-1;clause-11-4
+synthetic:0162,Một lần sạc đủ cho mình dùng qua ngày sau. Màn hình của mình đang đặt ở tần số 60 Hz.,BATTERY#Positive;SCREEN#Neutral,clause-2-3;clause-13-1
+synthetic:0163,Quay ban đêm bị lóe sáng che cả mặt người. Ra ngoài trời phải nheo mắt mới nhìn thấy chữ.,CAMERA#Negative;SCREEN#Negative,clause-17-4;clause-14-1
+synthetic:0164,Máy đang báo còn 54 phần trăm pin. Tấm nền trên phiên bản này là LCD.,BATTERY#Neutral;SCREEN#Neutral,clause-1-3;clause-13-3
+synthetic:0165,Mình chụp tấm này bằng camera trước. Quên đem sạc mà tối về máy vẫn còn gần nửa pin.,BATTERY#Positive;CAMERA#Neutral,clause-15-1;clause-2-2
+synthetic:0166,Bộ nhớ trong chật nên cứ phải xoá ảnh. Quên đem sạc mà tối về máy vẫn còn gần nửa pin.,BATTERY#Positive;STORAGE#Negative,clause-8-2;clause-2-2
+synthetic:0167,Bạn nhân viên chỉ cách dùng từng bước rất tận tình. Chưa tới trưa đã phải kiếm ổ sạc.,BATTERY#Negative;SER&ACC#Positive,clause-6-1;clause-3-2
+synthetic:0168,Ảnh chụp trong phòng nhiễu nhiều. Vừa thoát ứng dụng là máy khựng mấy giây.,CAMERA#Negative;PERFORMANCE#Negative,clause-17-2;clause-11-1
+synthetic:0169,Sạc hơn ba tiếng vẫn chưa đầy pin. Mình chụp tấm này bằng camera trước.,BATTERY#Negative;CAMERA#Neutral,clause-3-3;clause-15-1
+synthetic:0170,Bộ nhớ rộng nên mình khỏi phải dọn ảnh hàng tuần. Máy đang báo còn 54 phần trăm pin.,BATTERY#Neutral;STORAGE#Positive,clause-9-2;clause-1-3
+synthetic:0171,Mở nhiều ứng dụng cùng lúc mà vẫn phản hồi nhanh. Máy đang báo còn 54 phần trăm pin.,BATTERY#Neutral;PERFORMANCE#Positive,clause-12-3;clause-1-3
+synthetic:0172,Hộp mình nhận có kèm dây cáp. Gõ mấy chữ mà bàn phím cứ trễ nhịp.,PERFORMANCE#Negative;SER&ACC#Neutral,clause-4-2;clause-11-4
+synthetic:0173,Chụp ngược sáng mà mặt vẫn rõ nét. Cửa hàng hẹn giao nhiều lần mà vẫn trễ.,CAMERA#Positive;SER&ACC#Negative,clause-16-1;clause-5-3
+synthetic:0174,Mình được bảo hành đúng hẹn và được giải thích rõ ràng. Lưu vài video đã báo hết chỗ.,SER&ACC#Positive;STORAGE#Negative,clause-6-4;clause-8-1
+synthetic:0175,Mình chọn phiên bản bộ nhớ trong 128 GB. Màn hình bị ám vàng rõ ở góc dưới.,SCREEN#Negative;STORAGE#Neutral,clause-7-1;clause-14-2
+synthetic:0176,Mình hẹn bên bán giao máy chiều thứ sáu. Chụp lúc trời tối vẫn thấy chi tiết.,CAMERA#Positive;SER&ACC#Neutral,clause-4-4;clause-16-3
+synthetic:0177,Để qua đêm không dùng mà pin tụt gần hết. Chép nguyên thư viện nhạc vào vẫn còn dư dung lượng.,BATTERY#Negative;STORAGE#Positive,clause-3-1;clause-9-3
+synthetic:0178,Chụp tối là mặt bị bệt hết chi tiết. Máy mình có RAM 8 GB.,CAMERA#Negative;PERFORMANCE#Neutral,clause-17-1;clause-10-2
+synthetic:0179,Hôm qua mình thử camera sau trong phòng. Gõ mấy chữ mà bàn phím cứ trễ nhịp.,CAMERA#Neutral;PERFORMANCE#Negative,clause-15-4;clause-11-4
+synthetic:0180,Ra ngoài trời phải nheo mắt mới nhìn thấy chữ. Lưu mấy mùa phim vẫn còn dư nhiều chỗ.,SCREEN#Negative;STORAGE#Positive,clause-14-1;clause-9-1
+synthetic:0181,Quay ban đêm bị lóe sáng che cả mặt người. Chuyển qua lại giữa các ứng dụng rất mượt.,CAMERA#Negative;PERFORMANCE#Positive,clause-17-4;clause-12-1
+synthetic:0182,Mình chụp tấm này bằng camera trước. Lưu mấy mùa phim vẫn còn dư nhiều chỗ.,CAMERA#Neutral;STORAGE#Positive,clause-15-1;clause-9-1
+synthetic:0183,Mình cắm sạc lúc về tới nhà. Chép nguyên thư viện nhạc vào vẫn còn dư dung lượng.,BATTERY#Neutral;STORAGE#Positive,clause-1-1;clause-9-3
+synthetic:0184,Một lần sạc đủ cho mình dùng qua ngày sau. Ảnh trong nhà lên da khá tự nhiên.,BATTERY#Positive;CAMERA#Positive,clause-2-3;clause-16-2
+synthetic:0185,Nhân viên tư vấn nói chuyện rất khó chịu. Chụp ngược sáng mà mặt vẫn rõ nét.,CAMERA#Positive;SER&ACC#Negative,clause-5-4;clause-16-1
+synthetic:0186,Bên cửa hàng gửi phiếu bảo hành qua email. Ảnh chụp trong phòng nhiễu nhiều.,CAMERA#Negative;SER&ACC#Neutral,clause-4-3;clause-17-2
+synthetic:0187,Từ sáng tới lúc tan ca vẫn còn pin để gọi xe. Ảnh mình gửi chụp ở chế độ mặc định.,BATTERY#Positive;CAMERA#Neutral,clause-2-1;clause-15-2
+synthetic:0188,Chơi đến trận cuối vẫn giữ được khung hình ổn định. Bên cửa hàng gửi phiếu bảo hành qua email.,PERFORMANCE#Positive;SER&ACC#Neutral,clause-12-2;clause-4-3
+synthetic:0189,Sạc một lát đã đủ pin để mang đi học. Mở nhiều ứng dụng cùng lúc mà vẫn phản hồi nhanh.,BATTERY#Positive;PERFORMANCE#Positive,clause-2-4;clause-12-3
+synthetic:0190,Mình thử chuyển qua lại giữa ba ứng dụng trên máy. Mới rút sạc một lúc mà phần trăm pin rớt liên tục.,BATTERY#Negative;PERFORMANCE#Neutral,clause-10-4;clause-3-4
+synthetic:0191,Hôm qua mình thử camera sau trong phòng. Bên giao hàng hỗ trợ đổi địa chỉ rất nhanh.,CAMERA#Neutral;SER&ACC#Positive,clause-15-4;clause-6-3
+synthetic:0192,Chụp ngược sáng mà mặt vẫn rõ nét. Bản mình dùng có bộ xử lý tám nhân.,CAMERA#Positive;PERFORMANCE#Neutral,clause-16-1;clause-10-3
+synthetic:0193,Kéo trang dài vẫn mượt tay. Đang dùng viên pin theo máy.,BATTERY#Neutral;PERFORMANCE#Positive,clause-12-4;clause-1-2
+synthetic:0194,Mình dùng máy để chạy hai ứng dụng cùng lúc. Lưu mấy mùa phim vẫn còn dư nhiều chỗ.,PERFORMANCE#Neutral;STORAGE#Positive,clause-10-1;clause-9-1
+synthetic:0195,Sạc một lát đã đủ pin để mang đi học. Đang chơi thì máy đứng hình liên tục.,BATTERY#Positive;PERFORMANCE#Negative,clause-2-4;clause-11-3
+synthetic:0196,Gõ mấy chữ mà bàn phím cứ trễ nhịp. Mình dùng ống kính góc rộng để chụp.,CAMERA#Neutral;PERFORMANCE#Negative,clause-11-4;clause-15-3
+synthetic:0197,Chưa cài được bao nhiêu ứng dụng đã đầy bộ nhớ. Mình giữ màn hình ở mức sáng 50 phần trăm.,SCREEN#Neutral;STORAGE#Negative,clause-8-3;clause-13-4
+synthetic:0198,Ảnh chụp trong phòng nhiễu nhiều. Cáp đi kèm mới dùng vài hôm đã gãy đầu.,CAMERA#Negative;SER&ACC#Negative,clause-17-2;clause-5-2
+synthetic:0199,Chụp tối là mặt bị bệt hết chi tiết. Mình chọn phiên bản bộ nhớ trong 128 GB.,CAMERA#Negative;STORAGE#Neutral,clause-17-1;clause-7-1
+synthetic:0200,Một lần sạc đủ cho mình dùng qua ngày sau. Bộ nhớ trong chật nên cứ phải xoá ảnh.,BATTERY#Positive;STORAGE#Negative,clause-2-3;clause-8-2
+synthetic:0201,Trưa nay mình sạc pin lần đầu. Bộ nhớ rộng nên mình khỏi phải dọn ảnh hàng tuần.,BATTERY#Neutral;STORAGE#Positive,clause-1-4;clause-9-2
+synthetic:0202,Nhân viên tư vấn nói chuyện rất khó chịu. Ảnh trong nhà lên da khá tự nhiên.,CAMERA#Positive;SER&ACC#Negative,clause-5-4;clause-16-2
+synthetic:0203,"Mình chọn bản màn hình 6,5 inch. Mình dùng ống kính góc rộng để chụp.",CAMERA#Neutral;SCREEN#Neutral,clause-13-2;clause-15-3
+synthetic:0204,Kéo trang dài vẫn mượt tay. Muốn giữ thêm nhạc mà không còn chỗ lưu.,PERFORMANCE#Positive;STORAGE#Negative,clause-12-4;clause-8-4
+synthetic:0205,Màn hiển thị nhấp nháy khi hạ sáng. Lấy nét nhanh nên chụp con đang chạy vẫn rõ.,CAMERA#Positive;SCREEN#Negative,clause-14-4;clause-16-4
+synthetic:0206,Ra ngoài trời phải nheo mắt mới nhìn thấy chữ. Vừa thoát ứng dụng là máy khựng mấy giây.,PERFORMANCE#Negative;SCREEN#Negative,clause-14-1;clause-11-1
+synthetic:0207,Máy mình có RAM 8 GB. Máy mình là bản dung lượng 256 GB.,PERFORMANCE#Neutral;STORAGE#Neutral,clause-10-2;clause-7-3
+synthetic:0208,Ống kính khó bắt nét nên tấm nào cũng nhoè. Lưu vài video đã báo hết chỗ.,CAMERA#Negative;STORAGE#Negative,clause-17-3;clause-8-1
+synthetic:0209,Màn hình bị ám vàng rõ ở góc dưới. Mới rút sạc một lúc mà phần trăm pin rớt liên tục.,BATTERY#Negative;SCREEN#Negative,clause-14-2;clause-3-4
+synthetic:0210,Lưu mấy mùa phim vẫn còn dư nhiều chỗ. Bên cửa hàng gửi phiếu bảo hành qua email.,SER&ACC#Neutral;STORAGE#Positive,clause-9-1;clause-4-3
+synthetic:0211,Từ sáng tới lúc tan ca vẫn còn pin để gọi xe. Mình chọn phiên bản bộ nhớ trong 128 GB.,BATTERY#Positive;STORAGE#Neutral,clause-2-1;clause-7-1
+synthetic:0212,Quên đem sạc mà tối về máy vẫn còn gần nửa pin. Nhắn bên bảo hành mấy lần vẫn chưa ai trả lời.,BATTERY#Positive;SER&ACC#Negative,clause-2-2;clause-5-1
+synthetic:0213,Thư mục ảnh đang chiếm 20 GB bộ nhớ trong. Bên cửa hàng gửi phiếu bảo hành qua email.,SER&ACC#Neutral;STORAGE#Neutral,clause-7-4;clause-4-3
+synthetic:0214,Chụp tối là mặt bị bệt hết chi tiết. Trưa nay mình sạc pin lần đầu.,BATTERY#Neutral;CAMERA#Negative,clause-17-1;clause-1-4
+synthetic:0215,Thư mục ảnh đang chiếm 20 GB bộ nhớ trong. Ảnh trong nhà lên da khá tự nhiên.,CAMERA#Positive;STORAGE#Neutral,clause-7-4;clause-16-2
+synthetic:0216,Bộ nhớ rộng nên mình khỏi phải dọn ảnh hàng tuần. Một lần sạc đủ cho mình dùng qua ngày sau.,BATTERY#Positive;STORAGE#Positive,clause-9-2;clause-2-3
+synthetic:0217,Màn hình bị ám vàng rõ ở góc dưới. Mình cắm sạc lúc về tới nhà.,BATTERY#Neutral;SCREEN#Negative,clause-14-2;clause-1-1
+synthetic:0218,Mình hẹn bên bán giao máy chiều thứ sáu. Vừa thoát ứng dụng là máy khựng mấy giây.,PERFORMANCE#Negative;SER&ACC#Neutral,clause-4-4;clause-11-1
+synthetic:0219,Ảnh mình gửi chụp ở chế độ mặc định. Màn hình bị ám vàng rõ ở góc dưới.,CAMERA#Neutral;SCREEN#Negative,clause-15-2;clause-14-2
+synthetic:0220,"Một lần sạc đủ cho mình dùng qua ngày sau. Mình chọn bản màn hình 6,5 inch.",BATTERY#Positive;SCREEN#Neutral,clause-2-3;clause-13-2
+synthetic:0221,Thư mục ảnh đang chiếm 20 GB bộ nhớ trong. Sạc hơn ba tiếng vẫn chưa đầy pin.,BATTERY#Negative;STORAGE#Neutral,clause-7-4;clause-3-3
+synthetic:0222,Mình dùng ống kính góc rộng để chụp. Đang chơi thì máy đứng hình liên tục.,CAMERA#Neutral;PERFORMANCE#Negative,clause-15-3;clause-11-3
+synthetic:0223,Chụp lúc trời tối vẫn thấy chi tiết. Trưa nay mình sạc pin lần đầu.,BATTERY#Neutral;CAMERA#Positive,clause-16-3;clause-1-4

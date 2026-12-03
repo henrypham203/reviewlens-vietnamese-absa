@@ -1,0 +1,25 @@
+\startsection{Controlled BamiBERT adaptation}
+\subsection{Which parameters should learn?}
+Starting from the same pretrained encoder and newly initialized task head (seed 42), we compared seven epochs of head-only training against updating the top four encoder blocks with the head. Peak native Dev Joint Macro-F1 was 57.71\% for the frozen encoder (epoch 7) and 63.69\% for top-four tuning (epoch 6). The 5.98-point difference supports tuning upper layers in this training configuration. A single seed limits the generality of that result.
+
+\subsection{Do more reviews improve the deployed model?}
+For a separate continuation experiment we fixed the already fine-tuned, exported encoder and updated its existing task head. We replayed 1,152 unique UIT training reviews, added 320 external smartphone reviews with partially mapped labels, and constructed 224 synthetic reviews from 68 labeled clauses. Missing external labels were masked. Exact and near-duplicate screening covered all UIT splits. Products were separated between external training and audit. Synthetic examples entered training only. The underlying external source is \href{https://huggingface.co/datasets/Naut1507/Vietnamese-product-reviewss}{Vietnamese product reviews}. Dev contains 1,112 original reviews.
+
+\begin{center}\begin{tabular}{lrrr}\toprule
+Continuation data & Seed 42 & Seed 73 & Seed 101\\\midrule
+UIT replay & 61.91 & 62.26 & 62.26\\
+Replay + external & 62.08 & 62.21 & 62.19\\
+Replay + external + synthetic & 62.21 & 62.67 & 62.35\\\bottomrule
+\end{tabular}\\\small Dev Joint Macro-F1 (\%). Each arm used equal update counts and two epochs.\end{center}
+The released parent scored 62.27\%. The prespecified combined candidate (seed 42) changed the score by $-0.07$ points, with a paired review-bootstrap 95\% interval of $[-1.48,+1.45]$ points. The combined arm beat matched replay at all three seeds, but the interval crossed zero against the released parent. The parent was retained at this stage. We did not score the candidate on historical Test.
+
+\textbf{Where did predictions change?} Services/accessories--Negative improved from 51.20 to 59.06 (78 Dev examples), while Design--Neutral fell from 38.71 to 26.09 (12 examples). Among 77 external reviews with 99 mapped aspect decisions, the parent got 92 correct and the candidate 91. This conditional accuracy only covers the annotated decisions. Independent full-review annotation would also reveal spurious aspects and missed mentions.
+
+\textbf{Runtime.} On a single WASM thread in Node 24 on an AMD EPYC 9V74 CPU, warm batch-one latency was 142 ms at the median and 298 ms at the 95th percentile across 60 Dev reviews. Session initialization took 2.39 s. Encoder and head graphs totaled 99.54 MiB. Download time, mobile hardware and browser rendering require separate measurements.
+
+\subsection{Final release: separate feature and performance heads}
+A review can praise Wi-Fi reception while reporting that apps freeze. We added one residual attention classifier for FEATURES and one for PERFORMANCE. The released encoder and original head were fixed; each new classifier pooled token states and combined them with the first token to adjust four logits. The other eight aspect decisions were preserved. Training used 1,163 original training reviews with the internal v1 label corrections and four epochs. The locked seed was 42.
+
+On original Dev the six target pairs rose from 63.22\% to 64.20\% macro-F1. Errors across these aspects fell from 354 to 335, with 25 fewer spurious decisions and six more missed mentions. FEATURES--Neutral rose from 29.63\% to 33.33\%, while PERFORMANCE--Neutral fell from 34.29\% to 32.08\%. Overall Dev Joint Macro-F1 rose from 62.27\% to 62.47\%; the paired 95\% bootstrap interval for the difference was $[-0.12,+0.55]$ points. All three seeds improved on Dev. Once the release was locked, the exact exported model achieved 64.99\% Joint Macro-F1 on 2,224 original Test reviews, compared with 64.82\% for its parent. Historical Test is an established benchmark; independent validation on a fresh source remains open.
+
+The v1 data audit preserved the original files, logged 45 Train and three Dev annotation corrections, and kept original Test unchanged. Evaluation above uses the original Dev and Test labels. Reviewed hard-negative replay reached 62.36\% on Dev at seed 42 and remains a comparison experiment.

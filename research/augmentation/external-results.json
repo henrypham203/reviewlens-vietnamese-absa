@@ -1,0 +1,122 @@
+{
+  "parent_real_dev": 0.6227402610370596,
+  "parent_external": {
+    "known_decisions": 99,
+    "correct": 92,
+    "known_accuracy": 0.9292929292929293,
+    "coverage": 0.9595959595959596
+  },
+  "runs": [
+    {
+      "seed": 42,
+      "arm": "replay",
+      "dev_joint": 0.6190715248410802,
+      "external": {
+        "known_decisions": 99,
+        "correct": 91,
+        "known_accuracy": 0.9191919191919192,
+        "coverage": 0.9595959595959596
+      }
+    },
+    {
+      "seed": 42,
+      "arm": "external",
+      "dev_joint": 0.6207817260063264,
+      "external": {
+        "known_decisions": 99,
+        "correct": 91,
+        "known_accuracy": 0.9191919191919192,
+        "coverage": 0.9595959595959596
+      }
+    },
+    {
+      "seed": 42,
+      "arm": "combined",
+      "dev_joint": 0.622089467601205,
+      "external": {
+        "known_decisions": 99,
+        "correct": 91,
+        "known_accuracy": 0.9191919191919192,
+        "coverage": 0.9595959595959596
+      }
+    },
+    {
+      "seed": 73,
+      "arm": "replay",
+      "dev_joint": 0.6225879362706217,
+      "external": {
+        "known_decisions": 99,
+        "correct": 91,
+        "known_accuracy": 0.9191919191919192,
+        "coverage": 0.9595959595959596
+      }
+    },
+    {
+      "seed": 73,
+      "arm": "external",
+      "dev_joint": 0.622129875991048,
+      "external": {
+        "known_decisions": 99,
+        "correct": 91,
+        "known_accuracy": 0.9191919191919192,
+        "coverage": 0.9595959595959596
+      }
+    },
+    {
+      "seed": 73,
+      "arm": "combined",
+      "dev_joint": 0.626675805227269,
+      "external": {
+        "known_decisions": 99,
+        "correct": 91,
+        "known_accuracy": 0.9191919191919192,
+        "coverage": 0.9595959595959596
+      }
+    },
+    {
+      "seed": 101,
+      "arm": "replay",
+      "dev_joint": 0.6226345628195544,
+      "external": {
+        "known_decisions": 99,
+        "correct": 91,
+        "known_accuracy": 0.9191919191919192,
+        "coverage": 0.9595959595959596
+      }
+    },
+    {
+      "seed": 101,
+      "arm": "external",
+      "dev_joint": 0.6218667338308165,
+      "external": {
+        "known_decisions": 99,
+        "correct": 91,
+        "known_accuracy": 0.9191919191919192,
+        "coverage": 0.9595959595959596
+      }
+    },
+    {
+      "seed": 101,
+      "arm": "combined",
+      "dev_joint": 0.6234950856461778,
+      "external": {
+        "known_decisions": 99,
+        "correct": 91,
+        "known_accuracy": 0.9191919191919192,
+        "coverage": 0.9595959595959596
+      }
+    }
+  ],
+  "replay_delta_95": [
+    -0.015199925202768989,
+    0.008098066404428424
+  ],
+  "external_delta_95": [
+    -0.013824511789532644,
+    0.009311304026502574
+  ],
+  "combined_delta_95": [
+    -0.014837412813859543,
+    0.014500114117583387
+  ]
+}

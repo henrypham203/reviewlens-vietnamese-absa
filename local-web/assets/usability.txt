@@ -1,0 +1,15 @@
+ReviewLens · Bài dùng thử / Usability exercise
+
+Câu hỏi: Trong mẫu đang được giao, điện thoại nào có tỷ lệ chê hiệu năng thấp hơn? Ghi số bình luận chê / số bình luận nhắc hiệu năng cho mỗi máy. Trích hai bình luận có mã nguồn. Nếu ít dữ liệu, ghi rõ mức độ chắc chắn.
+Task: In your assigned sample, which phone has a smaller share of performance complaints? Give negative/mentioned counts for each, cite two review IDs and note limited evidence.
+
+Hai tập A/B mỗi tập 8 bình luận/mẫu máy. Cùng nguồn và kích cỡ; độ khó chưa được kiểm định. Trong trang So sánh chọn Demo A hoặc Demo B để xem đúng tập. Khi dùng Excel, tải compare-A.csv hoặc compare-B.csv cùng thư mục với tệp này. Tệp CSV chứa văn bản thô cho người tham gia tự đọc.
+Both sets have eight reviews per phone. Choose the corresponding Demo A/B on the site, or open the matching raw CSV in Excel.
+
+Chia người tham gia lần lượt vào bốn trình tự:
+1. Excel A → ReviewLens B
+2. ReviewLens B → Excel A
+3. Excel B → ReviewLens A
+4. ReviewLens A → Excel B
+Dùng đồng hồ từ lúc thấy dữ liệu đến lúc nộp câu trả lời. Ghi mã người tham gia ẩn danh, công cụ, tập, số giây, hai tỷ lệ, mã dẫn chứng và nhận xét về cỡ mẫu. Chấm tỷ lệ theo nhãn UIT, cho phép ghi nhận bất đồng có dẫn chứng. Hai dẫn chứng cần đúng mẫu máy và nói về hiệu năng. Người điều phối xem đáp án trong research/usability/key.csv của gói dự án sau khi thu bài.
+Record anonymous participant ID, tool, set, completion time, counts, two evidence IDs and sample-size caveat. Score counts against original labels and review cited disagreements. No participant results have been collected.

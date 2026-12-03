@@ -1,6 +1,12 @@
+Bản phát hành cuối và lệnh chạy web có tại [README chính](../README.md). Thí nghiệm tăng dữ liệu bên dưới so với checkpoint cha ở thời điểm chạy.
+
 # Thực nghiệm ABSA trên UIT-ViSFD
 
 **Câu hỏi nghiên cứu.** Với cùng một bình luận, mô hình nào nhận diện đúng cả khía cạnh được nhắc tới lẫn cảm xúc đi kèm? Mức cải thiện có đủ để chọn mô hình chạy trên web?
+
+## Huấn luyện tiếp BamiBERT
+
+Bản web có thêm lựa chọn **BamiBERT · dữ liệu bổ sung (thử nghiệm)** cho bình luận mới và CSV. Đầu phân loại học tiếp với 320 bình luận ngoài, 224 câu tổng hợp và 1.152 bình luận Train gốc. Trên Dev thật, seed 42 đạt 62,21% Joint Macro-F1 so với 62,47% của bản mặc định. F1 cho phản hồi tiêu cực về dịch vụ/phụ kiện tăng từ 51,20% lên 59,06%; F1 cho pin trung tính giảm từ 49,46% xuống 45,83%. [Dữ liệu, đối chứng và kết quả theo seed](augmentation/)
 
 ## Dữ liệu và phép đo
 
@@ -23,17 +29,17 @@ Train chỉ có 11 lượt STORAGE–Neutral, trong khi GENERAL–Positive có 3
 | TF-IDF + Logistic Regression | 51,90% | 54,14% | Chạy lại bộ trọng số JavaScript trên các CSV gốc |
 | fastText + BiLSTM | 54,04% | 53,26% | Huấn luyện CPU, seed 42, chọn epoch 12 trên Dev |
 | PhoBERT | 54,83% | 57,02% | Số liệu làm tròn của Checkpoint 3 |
-| BamiBERT Web | **62,27%** | **64,82%** | Kết quả của đúng trọng số bản trình duyệt |
+| BamiBERT Specialist | **62,47%** | **64,99%** | Kết quả của đúng trọng số bản trình duyệt |
 
 TF-IDF biểu diễn review qua trọng số các đặc trưng từ vựng. Bộ phân loại tuyến tính là mốc ML cơ bản. Ở mô hình DL, fastText học embedding skip-gram 64 chiều cùng n-gram ký tự từ 3 đến 6 trên riêng Train. BiLSTM đọc chuỗi theo hai chiều (40 đơn vị mỗi chiều), max-pooling bỏ qua padding, dropout 0,2 và tầng tuyến tính tạo 10 × 4 điểm. Chuỗi được giới hạn ở 128 token. Huấn luyện dùng AdamW, learning rate 0,003, batch 64 và cross-entropy có trọng số theo Train. Embedding được giữ cố định khi train BiLSTM.
 
-BiLSTM cao hơn TF-IDF 2,14 điểm trên Dev và thấp hơn 0,88 điểm trên Test. Kết quả một seed chưa đủ để khẳng định ưu thế ổn định. BamiBERT Web cao hơn TF-IDF 10,68 điểm trên Test. Checkpoint BamiBERT lịch sử từng đạt 66,65% Dev thuộc lần chạy khác và không có điểm Test đã xác nhận cho cùng trọng số trong bảng này.
+BiLSTM cao hơn TF-IDF 2,14 điểm trên Dev và thấp hơn 0,88 điểm trên Test. Kết quả một seed chưa đủ để khẳng định ưu thế ổn định. BamiBERT Specialist cao hơn TF-IDF 10,85 điểm trên Test. Checkpoint BamiBERT lịch sử từng đạt 66,65% Dev thuộc lần chạy khác và không có điểm Test đã xác nhận cho cùng trọng số trong bảng này.
 
 **Luồng BamiBERT trên web.** Bình luận tiếng Việt → tokenizer BamiBERT → encoder → tổng hợp biểu diễn theo khía cạnh → 10 phân phối trên bốn nhãn → chọn nhãn cao nhất cho từng khía cạnh. Khi đối chiếu kết quả, mã phân tích kiểm tra SHA của mô hình và thứ tự bình luận, nhãn Dev.
 
 ## Đọc lỗi để dùng kết quả
 
-Trong 1.009 quyết định sai của BamiBERT trên Dev có 379 lượt dự đoán thừa khía cạnh, 317 lượt bỏ sót và 313 lượt nhận đúng khía cạnh nhưng sai cảm xúc. Pin tích cực có F1 khoảng 92% với 303 mẫu Dev, còn pin trung tính chỉ khoảng 49,5% với 51 mẫu.
+Trong 990 quyết định sai của BamiBERT trên Dev có 354 lượt dự đoán thừa khía cạnh, 323 lượt bỏ sót và 313 lượt nhận đúng khía cạnh nhưng sai cảm xúc. Pin tích cực có F1 khoảng 92% với 303 mẫu Dev, còn pin trung tính chỉ khoảng 49,5% với 51 mẫu.
 
 | Bình luận Dev | Nhãn pin → dự đoán | Điều cần xem lại |
 |---|---|---|

@@ -1,0 +1,190 @@
+train_id,fold,aspect,gold,wrong_prediction,oof_probability,parent_probability,text
+Train:01002,1,PRICE,Neutral,Negative,0.9957996,0.98969966,"Mình đã dùng qua 2 máy xiaomi. Thực hãng này gia công phần cứng rất kém, chắc vì tập trung vào phần mềm nhiều để giảm tri phí. Máy rơi ở độ cao thấp thôi cũng vỡ màn hình, tri phí sử lại còn rất đắt... Chán....."
+Train:07348,2,BATTERY,NONE,Positive,0.97996867,0.9847394,"Sản phẩm tốt, camera chụp ảnh đẹp, pin trâu, chỉ có điều nhận diện gương mặt hơi yếu"
+Train:02534,0,BATTERY,NONE,Positive,0.9941553,0.9789449,"máy sử dụng rất tốt, mượt mà, nhanh, pin khỏe, thiết kế đẹp, chụp ảnh nét,  có chụp ảnh xóa phông. tôi rất ưng ý về sản phẩm, Nhân viên phục vụ tận tình, chu đáo. tôi rất hài lòng"
+Train:05131,1,PRICE,NONE,Neutral,0.98946977,0.97790897,Cũng tạm thôi mọi người ạ cấu hình ko mạnh so với tầm giá màn chỉ hd chụp ảnh bình thường nên chỉ cho 4 sao
+Train:02703,2,BATTERY,NONE,Positive,0.9775283,0.99399686,"Đã sd 6 tháng và chốt: 
+Nhược điểm:   Loa nghe nhạc ko hay, màn hình chưa sắc nét lắm( tạm ổn) nếu chủ yếu xem phim thì chọn vsmart active 3 ngon hơn. Cam chụp lấy nét chậm.
+Ưu điểm: pin siêu trâu, cảm ứng vẫn mượt mà dù sd khá lâu. Chơi game rất ngon, liên quân hay pubg cân tất mà ko bị lag.độ bền siêu cao rơi suốt chả ảnh hưởng j hết.
+Chốt: nếu chủ yếu game thì tầm tiền này ko có đối thủ. Còn mua xem phim thì chọn con khác như: redmi 9, active 3 màn đẹp hơn.
+Mong sẽ giúp ích cho ai đang định mua máy này.
+Đánh giá chất lượng 4 sao + 1 sao cho sự phục vụ nhiệt tình của nv TGDĐ."
+Train:07741,2,CAMERA,NONE,Positive,0.97359854,0.9950912,"Quá tốt tầm giá, s1pro ngon hơn oppo ss nhiều, dùng lâu hết pin camera đẹp,chơi game tốt"
+Train:04453,0,GENERAL,NONE,Positive,0.9925188,0.9720999,"Hàng Sài siêu tốt , pin lâu hết, chụp hình rõ nét âm thanh rõ , chơi game mượt . Nhân viên thân thiện"
+Train:06277,0,BATTERY,NONE,Positive,0.97132796,0.9810953,"Mẫu mã máy thiết kế rất tinh tế. Máy xài khá tốt, pin trâu, chơi game mượt, chụp ảnh đẹp. Dành tặng 5 sao cho dòng máy này."
+Train:03026,0,GENERAL,NONE,Positive,0.9832756,0.96621597,"Sau 2 tuần sử dụng thì mình cảm nhận 1 số điều: pin khoẻ cả ngày đến đêm mới cắm sạc, camera đẹp có góc siêu rộng tiện lợi, cam trước chụp tự sướng ngon, dùng dc 2 sim, loa nghe nhạc ok, tóm lại là 1 sản phẩm rẻ hơn note 10 mà dc thế này là quá ổn rồi. Dù màn hình chưa đẹp bằng, vân tay nhận chậm nhưng mở khuôn mặt nhanh và bút spen ít chức năng hơn note10, với 11,4tr là giá rất ok để bóc tem 1 sản phẩm mang 1 con chíp của note 9 nhưng lại cải tiến hơn note 9! Trân trọng"
+Train:01800,0,PRICE,NONE,Neutral,0.95472914,0.98686033,"Mua tại Điện Máy Xanh đã hơn nữa tháng sử dụng rất tốt lúc mua đã cập nhật lên Miui 11. về camara chụp quay rất đẹp, còn pin thì đủ dùng cho một ngày có sạc nhanh nữa không lo về pin, còn về game free fire hay pubg thì chơi rất mượt máy chỉ hơi ấm thôi không nóng như mọi người đồn . Nhân viên ở Điện Máy Xanh tư vấn rất nhiệt tình mình rất thích . Quá tốt trong tầm giá mọi người nên mua dùng thử"
+Train:01602,2,CAMERA,NONE,Positive,0.9837515,0.9524725,"Mẫu mã đẹp bắt nhỏ gọn thiết kế camera đẹp, nhân  viên vui vẻ hòa nhã lịch sự .sản phẩm nhìn đẹp mắt ,nhỏ gọn dễ cầm"
+Train:03291,2,SCREEN,NONE,Positive,0.9837653,0.94847375,"quá tốt trong tầm giá. Pin trâu, thiết kế đẹp, màn hình rộng. Hiệu năng cao, máy k nóng như lời đồn
+mỗi tội máy hơi nặng, tận 200g"
+Train:03117,1,GENERAL,NONE,Positive,0.9474464,0.94246906,"Mình vừa mua con màu trắng, nói chung là máy đẹp, pin trâu, thao tác mượt mà. Chơi game cũng khá trâu. Sóng Wifi lâu lâu xuống 4 vạch những vẫn không ảnh hưởng nhiều đến hoạt động. Camera chụp hình tốt. Nói chung là tuyệt vời trong tâm giá. Đặc biệt hàng VN nên mình thích!"
+Train:01096,2,BATTERY,NONE,Positive,0.9392921,0.9610791,"Máy ngon mượt pin châu, nhưng dính 1 lỗi là rớt cuộc gọi họ nói mình k nghe dc j. Mong nhà phát chiển sớm có bản cập nhật phần mềm vá lỗi cho cái chứ dùng đt kiểu này nhiều lúc có việc khẩn cấp là nguy to."
+Train:07716,1,PRICE,NONE,Neutral,0.9361886,0.93626046,"máy khá là lag, cảm ứng không nhạy lắm. nhưng do nhu cầu của mk k quá cao chỉ làm máy phụ: xem youtube, vtvgo, video call, map, phát wifi,... thì khá OK. Với tầm giá này thì cũng khá ưng ý. mình cho 5*. ai mua thì không nên làm máy chính nhá!"
+Train:02592,1,STORAGE,NONE,Positive,0.9779474,0.9357225,Sử dụng đc 5 ngày rất hài lòng về sản phầm này camera chụp hình đẹp pin dùng cảm thấy khá lâu bộ nhớ 128G Ram 6G nhưng có vẻ vi sử lý này chưa đc mạnh cho lắm.
+Train:06638,1,PRICE,NONE,Negative,0.9333991,0.983845,Như con này lỗi thời gia đấy thì cao quá nếu như 15t mà mua con vivo x50cau hình cao hơn chải niệm mượt mà
+Train:05971,2,PERFORMANCE,NONE,Negative,0.94745165,0.9088369,Đt mới mua đc vài ngày là màn hình bị đơ quài đổi cái mới tới 3 cái mà vẫn k thay đổi đc.làm đi đổi hãng khác tốn phí 10phần trăm tốn cả mớ tiền . giờ mà nge nói tới Samsung A50s là sợ
+Train:05467,1,CAMERA,NONE,Negative,0.95655364,0.9039472,"So với số tiền bỏ ra thì thật sự mình không thể hài lòng về sản phẩm .
+Camera k chuẩn , máy bị lỗi , pin tụt mau , thỉnh thoảng còn bị đơ .
+Hiện tại mình dùng được khoảng 3 tháng mà mình thật sự k thể ưng ý ."
+Train:07479,0,BATTERY,NONE,Positive,0.98795843,0.88547426,Đt mượt lắm chụp hình cx ok pin trâu ạ chị tiếp viên cũng xik tư vấn nhiệt tìh 😋😊
+Train:07143,1,SCREEN,NONE,Positive,0.88480335,0.97704345,"Quá ngon nên mua.4 camera quá chất, màn hình đẹp, thiết kế sang trọng bóng bẩy không có để lại mồ hôi tay, nhìn óng ánh sặc sỡ quá đẹp, pin trâu mặc dù ko có sạc nhanh nhưng pin bù lại tới 5000mah cho sài cả ngày khỏi sạc tối sạc một lần sáng quất cả buổi.Con Snapdragon 665 quá ngon rồi chơi game bao ngon liên quân bật đc FPS cao, 60fps, pubg, ff quá mượt.Mức giá khá ổn tầm này quá đc mn nên mua"
+Train:02342,1,PRICE,NONE,Neutral,0.8814024,0.9587669,"Lần đầu tiên xài điện thoại của hãng Xiaomi thấy xài khá OK, chơi game ổn, pin trâu có điều camera lồi ra khá bất tiện và chơi game lâu thì hơi nóng, nhân viên tư vấn nhiệt tình. Nói chung khá ngon trong tầm giá 👍👍👍"
+Train:06530,2,GENERAL,NONE,Positive,0.9167667,0.8782384,Nên dùng V smart các bạn ạ. Hàng Việt nam chất lượng cao. Mình rất hài lòng. Trong gđ đã dùng gần chục chiếc V smart.
+Train:05356,0,PRICE,Neutral,Positive,0.9477972,0.8747684,"Máy dùng mượt, pin trâu, mà sạc lại nhanh, thiết kế đẹp, với số tiền đó như v là quá ngon r"
+Train:00782,2,PRICE,NONE,Neutral,0.87046397,0.9056691,"Mua máy đã được hơn 3 tháng, cảm nhận của mình là máy tuyệt vời, chơi game mượt, chụp hình đẹp, pin trâu,... Với tầm giá này mà so với những sản phẩm của hãng khác thì trên cả tuyệt vời rồi, sạc pin nhanh nhưng sài được tận hơn 2 ngày."
+Train:06691,0,GENERAL,Positive,Negative,0.96539456,0.8704605,"Sản phẩm quá tệ, đi sửa cả chục lần, đổi trả vẫn bị.  Phải chịu lỗ 20% để đổi máy khác"
+Train:05816,1,SER&ACC,NONE,Positive,0.86472064,0.9163301,"Máy xài rất ok. Chơi game mượt. Pin trâu, sạc nhanh thuận tiện. Cam sau ổn. Cam trước tệ. Bạn nào ít có nhu cầu tự sướng, chủ yếu chơi game, xem phim thì xài ok. Mình xài iphone. Lần đầu chuyển qua xài android chỉ để ủng hộ hàng Việt. Kết quả tốt hơn mình mong đợi."
+Train:00293,2,FEATURES,NONE,Negative,0.8597028,0.9094391,"Chơi game nặng tí như lq là lang, fps ko nổi lên 35. Nóng máy, máy ảnh ko đẹp như quảng cáo. Lỡ mua nên chấp nhận. Còn này tầm giá 5 triệu là hợp lý"
+Train:01175,2,PRICE,NONE,Neutral,0.85836756,0.92576146,"Quá tốt trong tầm giá. Mình đang sử dụng ngày thứ 3 chưa có vấn đề gì khác đáng phải phàn nàn, với dung lượng pin hiện tại thì quá đủ để làm việc và giải trí một ngày. Tuyệt vời mọi người ạ"
+Train:00041,2,PERFORMANCE,Negative,Positive,0.9934674,0.85110724,"Với s20 ultra mức giá này bằng với Oppo find x2 thì nên mua find x2 vì Oppo hơn hẳn con ultra về cấu hình, màn hình, pin và tốc độ sạc. Ultra chỉ hơn được về chụp ảnh thôi, còn Oppo find x2 max mượt, max phê"
+Train:07075,2,GENERAL,NONE,Positive,0.85059845,0.9783578,"Điện thoại thiết kế rất sang trọng, rất chắc tay chụp hình rất đẹp, màn hình 5.5 inch màn hình to giúp xem phim thoải mái, lướt web chơi game tuyệt vời. Giá giảm khuyến mãi cực hot, có cả hỗ trợ trả góp 0 lãi suất, giúp người dùng thuận tiện, chỉ 50% đã có máy sử dụng rồi. Có 3 màu vàng, hồng, đen rất đẹp, rất thích hợp nhu cầu sử dụng của nhiều nói chung rất ok"
+Train:03097,2,FEATURES,NONE,Positive,0.84750646,0.99594706,"Sản phẩm tốt vô cùng.  T là người không có nhu cầu về game nên ko chơi mấy loại game nặng, bật độ sáng vừa đủ, nên pin đt trâu vô cùng. Xài 2-3 ngày lướt zalo, face mãi mới hết pin. Màn hình rộng dễ thao tác. Loa lớn thật. Nhân viên bên tgdd phục vụ nhiệt tình vô cùng luôn ạ. Lần sau khi có nhu cầu nhất định mình sẽ giới thiệu đt này cho bè bạn"
+Train:01729,2,GENERAL,Negative,Positive,0.8420877,0.876249,Dùng ổn trong phạm vi xài bthuong. Bắn cod bao giật lag. Sai lầm khi mua con nay. Thua cả real 5 pro
+Train:01844,1,FEATURES,Neutral,Positive,0.8408009,0.9152696,"Loa không được hay lắm, nhỏ, bắt wifi hơi yếu, camera sau buổi ngày chụp ổn, buổi đêm thì không. Camera trước xấu. Vân tay nhạy, thao tác mượt. Nói chung máy ngon trong tầm giá."
+Train:01820,1,PRICE,NONE,Neutral,0.91775125,0.8381148,"sp ổn trong tầm giá, chơi game nặng ở mức độ chấp nhận được. nhưng còn đôi chút vấn đề về khả năng kết nối wifi mong là sẽ được cải thiện"
+Train:07261,2,GENERAL,NONE,Positive,0.975327,0.8356304,"Máy mỏng, nhẹ. Pin ổn. Vân tay ổn.Trải nghiệm tốt. Sóng 3G-4G-wifi ấy thế lại ngon, căng đét, ko như Galaxy A50 từng dùng trước kia. Nhân viên TGDD hỗ trợ nhiệt tình"
+Train:01743,2,PERFORMANCE,NONE,Positive,0.9077694,0.8280765,"Camera ok,lướt siêu mượt nhưng có hơi tốn pin mặc dù chưa chơi đt,anh chị tại cửa hàng hướng dẫn nhiệt tình"
+Train:06163,1,PRICE,NONE,Neutral,0.95105267,0.82425004,"Mới mua về lúc sáng chưa kịp xài nhiều, nhưng thấy sp đẹp, camera cũng dc, chức năng cũng tốt trong tầm giá như vậy. Thử game liên quân thì combat hơi bị giật lag. Mà mình mua cho ba mình xài nên nghe gọi, youtube ok là đc"
+Train:07368,1,CAMERA,NONE,Positive,0.8574892,0.8214288,"#Mình Mới Mua Mày Hôm Qua Tại TGDĐ ...Theo Mình Nhận Xét Thì 
+Cấu hình tốt
+Tất cả đều ok
+Camera Ổn Pin Trâu Đáng Mua Trong Tầm Giá !"
+Train:05099,1,PRICE,Neutral,Positive,0.9563011,0.820228,"Mẫu mã đẹp,giá phù hợp,thương hiệu non trẻ của Việt Nam mới khởi đầu vậy là ok rồi.Chúc Vsmart thành công hơn nữa."
+Train:03353,1,GENERAL,NONE,Positive,0.81820107,0.96410894,Thiêt kế đẹp.Ngon lành pin với sạc nhanh ok rất hài lòng. Sản phẩm về sau của Oppo rất ok sài từ r7plus tới giờ vẫn tin dùng Oppo
+Train:03222,1,BATTERY,Negative,Neutral,0.8168392,0.84869564,"4 sao, mình dùng Vsmart live làm máy chính còn bee làm máy phụ nghe gọi, nhắn tin, dự phòng hết pin. Nếu pin ổn hơn tí thì cho 5 sao, onscreen được 4 tiếng là sạc r, nhưng mà tiền nào của đó, 790k mà được cái thiết kế chắc chắn, màn hình HD+ khá sáng vs ROM 16GB cũng khá đủ. Nói chung là tương đối tốt."
+Train:07545,2,CAMERA,NONE,Negative,0.80800897,0.964018,"Độ sáng màn hình hiển thị ngoài trời kém. Sau 1tg sử dụng độ sáng màn hình giảm dần. Phần lưng kính sau và kính camera dễ trầy ,lõm. Cam trước gọi video khá tối."
+Train:05016,2,FEATURES,NONE,Negative,0.96592504,0.8079723,Mọi thứ điều tốt. Nhưng android 9 mà không tắt được thanh điều hướng với không thể tùy chỉnh tỷ lệ khi chia đôi màn hình thì hơi thất vọng
+Train:05681,2,SCREEN,NONE,Negative,0.95138067,0.8072182,"Mua máy 12/4. Hôm sau là bị tự động tắt nguồn, có lúc màn hình tối thui, ai gọi tới thì nghe chuông nhưng màn hình đen thui. Chán nản..."
+Train:02127,1,BATTERY,Neutral,Negative,0.8017142,0.99696916,Qua 2 ngày sử dụng máy tệ. Pin tụt tất nhanh chơi game legends mobie tốn 10%pin 1 trận. Hao pin kinh lắm. Mua máy song hối hận
+Train:06404,1,BATTERY,NONE,Positive,0.80002725,0.9330164,"Mình đã dùng được một tháng,vẫn rất mượt các game chơi thoải mái không giật lag.Liên quân pubg combat ầm ầm 1 trận chỉ 2-3% pin"
+Train:00963,1,PERFORMANCE,NONE,Negative,0.91511065,0.79551405,Máy ok giá rẻ như bị lỗi wifi và lỗi cảm ứng chỉ cần chạm vào màn hình 3 điểm trở lên là sẽ xảy ra hiện tượng giật lag cần cải thiện mong có bản vá mới để khắc phục.
+Train:05456,0,CAMERA,NONE,Positive,0.90512794,0.79404694,"Sp tốt. Pin khỏe ảnh đẹp
+Rất phù hợp với giá tiền
+Nhân viên  DMX THỊ XÃ PHÚ THỌ  nhiệt tình. Chu đáo"
+Train:07201,0,PERFORMANCE,NONE,Positive,0.7902036,0.99186,"Mới mua hôm 14/7, máy dùng rất tốt, sạc từ 20>100℅ thì hơn 2h là đầy rồi, chiến game hầu như mọi thứ đều ổn, tầm giá này thì không chê được rồi, nhân viên vấn rất nhiệt tình, sẽ tiếp tục quay lại và ủng hộ"
+Train:06468,0,SER&ACC,Neutral,Positive,0.998898,0.78883123,Nhân viên nhiệt tình nhưg bên bán trả góp FE với Home Credit làm ăn k hiểu nổi... ng ta góp mỗi thág đàg hoàng k thiếu 1ngàn nhưg lúc mua góp lại k duyệt hồ sơ... dở tệ... nhan vien tgdd thi ok
+Train:01689,2,FEATURES,Negative,Neutral,0.7790429,0.832677,"Mới mua được 3 ngày để dùng làm máy phụ, tầm giá này thì không đòi hỏi gì cao. Máy này pin rất trâu để xem phim, chơi game nhẹ giải trí, loa ngoài đủ nghe, wifi sóng tốt, màn hình độ sáng khá cao, cảm ứng trên màn hình thỉnh thoảng chưa nhạy, camera thì tiền nào của nấy. Hết rồi, cám ơn các bạn đã xem nhận xét của mình 😎"
+Train:02772,2,BATTERY,NONE,Positive,0.9831571,0.7768378,Dòng sản phẩm giá trung.Rất tuyệt vời.Pin trâu.Camera sắc nét.Kết nối mạng cũng nhanh.
+Train:00854,2,PRICE,NONE,Neutral,0.76967305,0.79240894,"Cực kỳ tốt, hàng Trung Quốc chất lượng cao.mua dùng đi ace , ở nhà cầy game ... tầm giá này chả có máy nào theo kịp."
+Train:04191,2,FEATURES,Positive,Neutral,0.7625464,0.80300105,"Ý kiến riêng của tôi: máy có viên pin trâu 5000 mAh. Chơi game ổn không thể gọi là mượt, bởi tầm giá này là thuộc phân khúc giá rẻ nên không nói mượt được. Thứ hai là về giải trí: xem phim ở mức độ bth bởi vì máy được trang bị màn hinh IPS LCD độ phân giải HD+ nên xem phim chỉ bật được 720P. Thứ ba là Wifi: bth. Thứ tư là màn hình có hơi ám vàng+ tím, vân tay nhạy. Thứ năm là loa: tạm ổn, không to cũng không nhỏ, đủ nghe. Cuối cùng là về camera: máy được tích hợp cảm biến chính vs độ phân giải là 13MP, phụ 8MP, 2MP chụp ảnh có thể gọi là tạm được."
+Train:00981,1,FEATURES,NONE,Positive,0.85365367,0.75889784,"Phải thừa nhận là xs 64hbvẫn tuyệt vời, mới mua hôm 22/8.Theo cảm nhận riêng mình là đẹp vừa vặn dung mượt nhạy camera rất tốt,hiệu năng quá đỉnh"
+Train:06855,0,GENERAL,Positive,Negative,0.93450654,0.75831145,Sản phẩm tệ ko đáp ứng nổi nhu cầu cấu hình kém . camera ở dạng trung bình trải nghiệm kém
+Train:01316,1,PRICE,Neutral,Positive,0.9724414,0.7560885,"Máy ok, ko giống những gì mn đánh giá, pin trâu, chơi game mượt, camera ổn, giá phù hợp
+Mới mua được 1 ngày, tất cả ổn...5 sao cho sự nhiệt tình của nv tgdd"
+Train:00824,1,FEATURES,NONE,Negative,0.7658196,0.7510258,Ad cho hoi tại sao máy tôi ms mua đk 2 tuần khi dùng nghe nhạc cắm tai nghe vào nghe rồi tswts màn hình đi thì chỉ dk 2 đến 3 phút sau là tự tịt r khoảng 10 phút sau lại có nhạc
+Train:03565,0,BATTERY,Neutral,Positive,0.7491436,0.8882697,"Mua được hơn 1 tháng ở đmx, mọi tác vụ ở mức tạm được, pin trâu, không có ốp nên phải dùng ốp realme 5, cho 5 sao"
+Train:05600,1,FEATURES,Negative,Positive,0.74892217,0.96899086,"Mới mua hôm qua, máy khá mạnh, tuy pin hơi nhanh hao, nhưng cũng ổn, chơi game fps được 60, cảm biến vân tay quá nhạy."
+Train:03650,1,PRICE,NONE,Neutral,0.94795644,0.74704397,"Với tầm giá này redmi note 9S quá OK,cấu hình ổn,camera ổn,loa ổn,pin quá OK,nhân viên tư vấn nhiệt tình,vui vẻ.Cám Ơn TGDD."
+Train:06031,2,SER&ACC,Neutral,Positive,0.90564513,0.7460163,Máy không có tai nghe không có ốp đi kèm thôi cho 5* vì tgdd phục vụ chu đáo và máy sóng khỏe pin bền giá rẻ cầm chắc chắn.
+Train:03553,1,BATTERY,Negative,Neutral,0.8131041,0.7453929,"Máy xài  về phần chơi game thì bao phê còn chụp ảnh k đẹp pin cũng vừa nhưng sạc nhanh 2 tiếng đầy
+Máy hơi nóng 
+Chị nhân viên xinh dễ thương 🥰"
+Train:00060,1,PERFORMANCE,NONE,Positive,0.8304495,0.7452812,"Pin sạc 3 tiếng từ 15%-100% (pin trâu)
+Camera chụp hình khá đẹp trong điều kiện sáng tốt, có chế độ chụp cảnh buổi tối khá tốt
+Cảm biến vân tay rất nhạy
+Những thao tác xem phim, nghe nhạc, lướt web đều mượt
+Quay phim chống rung tốt
+Loa vừa đủ nghe, ấm
+Màn hình hiển thì rất nét (mình k biết là do rổ hay gì)
+(đây là những đánh giá sau 2 ngày mình sử dụng, đây là điện thoại tốt trong tầm giá trên 3 triệu, không nên đòi hỏi nhiều về game hay những thao tác nặng hơn)"
+Train:04385,1,FEATURES,NONE,Negative,0.7433798,0.9798344,"Máy sử dụng đc tháng theo đánh giá của tôi.máy ko đc tốt lắm tắt màng hình là mất wifi.có khi tự tắt nguồn rồi âm thanh có khi mất phải khởi động lại, pin thì ổn nói chung thấy cũng chán"
+Train:04975,0,SCREEN,NONE,Negative,0.73952067,0.84756625,"camera trước và sau chụp hình như bị vàng da, gọi điện zalo thì khuôn mặt vàng khe luôn, đem ra thế giới di động thì nhân viên bảo các dòng máy samsung hiện nay màn hình điều bị vàng như vậy!!!! quá thất vọng"
+Train:01648,1,PERFORMANCE,NONE,Negative,0.73710287,0.92781454,Sp tốt với tầm giá.mất cái màn hình chiều ngang hơi ngắn.khi chơi game bị ép lại màn hình.hơi khó chỉnh hay chơi game
+Train:07085,1,BATTERY,Negative,Neutral,0.73878354,0.72877,"Mua gần 1 tháng thấy máy sài ok chụp hình đẹp mượt, không nóng lắm, vân tay hơi chậm nhưng nhận diện khuôn mặt khá nhạy, sóng hơi yếu, pin đủ xài, không chơi game nặng nên không biết chơi game có mượt không nhưng nói chung ok trong tầm giá"
+Train:03147,2,FEATURES,NONE,Negative,0.7257846,0.9488049,"Phát bluetooth bị lag và giật liên tục, wifi bắt yếu k bằng Nokia 6.1, được mỗi camera là ok."
+Train:07492,0,FEATURES,Positive,Negative,0.71902,0.96348,"Ưu điểm lớn nhất của ĐT này là pin khá trâu, chơi game hoạt động liên tục 12 tiếng mới hết pin. Nhược điểm là 1 số điểm cảm ứng có vẻ không nhạy. Không biết tại game hay tại máy. Mọi thứ còn lại khá tốt trong tầm giá"
+Train:05992,2,FEATURES,NONE,Negative,0.98245585,0.7129497,"tai nghe khó kết nối với máy không hiểu sao.tai nghe mang đau tai, pin rút hơi nhanh."
+Train:02838,0,PRICE,NONE,Neutral,0.7096674,0.75065315,"Máy sài tốt chiến game, xem phim nghe nhạc rõ ràng, ngon hơn hàng oppo hay realme, Xiaomi, tầm giá ngon !!!!"
+Train:03042,0,PRICE,NONE,Positive,0.70499694,0.9887234,"Cấu hình tốt 
+Chip vs pin ok và có sach nhanh 
+Ctkm vs giá tốt cấu hình mạnh rất ưng bụng 
+Đi đường có sạc nhanh rất tiện"
+Train:07711,2,FEATURES,NONE,Negative,0.7702631,0.7048257,Tôi đã sử dụng Note 5 và Note 8.bây giờ nối tiếp là Note 10+ không thể chê vào đâu được. Càng khám phá càng tuyệt. Không uổng bỏ ra 27 triệu.tuy có tí không thõa mãn về độ nhạy của vân tay. Hy vọng có bản cập nhật vá lỗi nhỏ này
+Train:04958,2,BATTERY,NONE,Positive,0.96504676,0.70285404,"Mua được 2 tháng. Cảm nhận như sau. Máy dùng ổn, mình không chơi game, chỉ đặc và Zalo, đọc báo, pin trụ được 3 ngày đây là điều mình thích nhất,camera đẹp, máy mượt. Nói chung là oke trong tầm giá"
+Train:04275,1,SER&ACC,NONE,Positive,0.83006763,0.699229,"Sản phẩm tuyệt vời, pin khoẻ, hiệu năng mượt mà. Chuyên cày game. Mình sài từ lúc mua tới giờ mà vẫn ổn định mượt mà không bị treo đơ. Nói chung là sản phẩm đáng đồng tiền bát gạo . Sp rất tốt mượt vô cùng . Tôi sẽ tiêp tuc mua hàng tại điện máy xanh"
+Train:04746,1,FEATURES,Neutral,Positive,0.7074111,0.6964854,"Máy mình bị loạn cảm ứng , a70 mới có bản cập sửa lỗi tháng 5 , ai sài cập nhật là hết ,mình chơi game hết lỗi rôi ,vân tay nhạy hơn trước , xém nữa đem trả rồi"
+Train:01349,0,PRICE,Neutral,Positive,0.97632104,0.69559056,"Mình mua máy này tận 2 cái ở tgdđ rồi , máy xài bao tốt pin bao trâu cũng không cần sạc nhanh làm gì vì pin rất lâu hết có thể xài được tận 2 ngày ❤ nchung xài rất ok và giá cả phù hợp ."
+Train:01443,0,PERFORMANCE,NONE,Negative,0.6908532,0.9775473,"Mua oppo A9 2,3 ngày xài cũng ổn có lỗi không hài lòng màn hình tự động xoay khi không bấm auto rất khó chịu"
+Train:04040,1,PERFORMANCE,NONE,Positive,0.84793764,0.68489075,Những ai đánh giá ko tốt về sản phẩm nên xem lại tui mới mua và đã trải nghiệm máy rất tốt chụp ảnh rất đẹp pin xài cả ngày ko hết đó là vừa chơi game vừa xem Youtube các thứ ko hề có 1 lỗi gì
+Train:03529,2,PRICE,Neutral,Positive,0.67889357,0.81974703,"Sau 5 ngày cảm nhận thì máy mượt, cam đẹp,loa nghe nhac hay. Pin đủ dùng 1 ngày vô tư,không kém như mọi người chê. Game thì mượt nhưng lại nóng máy và ngốn pin, nếu cài cấu hình trung bình thì có vẻ ổn hơn.Hài lòng với số tiền bỏ ra."
+Train:00784,0,FEATURES,Neutral,Positive,0.67533904,0.87487113,"Mua đc 2 tuần và thấy sp rất tốt. Chs game lướt web các thứ rất ổn. Vân nhạy, camera, loa rất rõ. Pin khoẻ sạc nhanh nên chẳng cần phải lo về vấn đề hết pin. Có điều bắt wifi hơi yếu. Tổng quan thì sp rất tốt nhé!"
+Train:06746,1,FEATURES,NONE,Negative,0.88403267,0.67372113,Điện thoại có hiện tượng bật màn hình k lên k sử dụng đc nhẹ thì 10p sau sử dụng bth nặng thì 4 tiếng đồng hồ chán thật haizz
+Train:02085,0,PERFORMANCE,NONE,Negative,0.8429088,0.66823334,"Lần đầu xài samsung cũng là lần cuối.máy chạy bất ổn,cùng một vị trí mà máy ngta sóng mạnh còn máy này được hai vạch"
+Train:04998,1,PERFORMANCE,NONE,Negative,0.6633462,0.92816573,Máy hay đơ cảm ứng lắm. Dùng cảm ứng rất khó khăn. Máy vào mạng chậm chạp khó dùng quá. Được cái pin trâu dùng được lâu.
+Train:03497,0,PERFORMANCE,NONE,Negative,0.6564936,0.6874031,"Tôi 70tuổi, ở Dĩ An, Bình Dương. Mới mua, dùng Vsmart Joy3 4/64GB từ 30.4
+Không game, ít chụp ảnh...chỉ tin tức, Facebook, Zalo, mua hàng online nên thấy Vsmart Joy3 4/64GB dùng cũng rất OK. 
+Duy nhất : máy bị lỗi firmware về sạc PIN thì phải : sạc 74% máy báo đã đầy PIN, cố sạc chút nữa thì 76% và máy tự động ngắt sạc (dù máy mát lạnh (32°C). 
+Mong được xử lý nhanh giúp qua email"
+Train:04925,1,CAMERA,Positive,Neutral,0.6906181,0.6468914,"Tuyệt , mình thấy máy này đa nhiệm tốt dùng sương sương trong ngày hết có 20% pin , camera cũng được . Ngon trong tầm giá"
+Train:05177,0,GENERAL,NONE,Positive,0.9025952,0.6457661,"Giá 4 tr mà hơn cả những máy 7 tr luôn . Chơi game mượt , chụp ảnh nét , nhất là gọi video Zalo fabock chất lượng ảnh đẹp khỏi chê . Pin trâu hơn cả con Xiaomi not 9 9s . Tất cả đều gần như hoàn hảo chỉ hơi tiếc ko có cổng sạc C . Quản lý thuận điện máy xanh rất nhiệt tình , nhân viên nữ xinh gái nói dễ nghe ."
+Train:01258,2,FEATURES,NONE,Negative,0.9197248,0.63754314,"Máy đẹp nhưng cấu hình, thì quá kém. Lên mạng bị đơ, bị dựt, bị lắc,.... Tóm lại là máy này nên thu hồi và kiểm tra lại"
+Train:01339,2,FEATURES,NONE,Negative,0.63166535,0.6327189,"Máy mới mua được hơn 1 tháng mà lúc thì đơ máy,lúc thì chạm màn hình, máy dùng 1 lúc có cảm giác nóng rân rân tay .cứ như bị truyền nhiệt vậy"
+Train:01732,0,CAMERA,Negative,Positive,0.6312127,0.8062924,"Lúc mới mua máy rất mượt. Dùng đc gần 1 năm thấy hơi lag và pin khá nhanh hết, tải game nặng cx hơi lag. Nhưng k sao với mức giá này thì chất lượng máy quá ổn, muốn chụp ảnh đẹp thì khuyên mua note 8 vì note 7 chụp sắc nét nma bị trắng quá selfie thiếu sức sống."
+Train:02292,1,FEATURES,NONE,Negative,0.7013029,0.6265306,Máy khi gọi Zalo thì không thể lướt FB và vô mess dk. Còn lại đều được. Không pk máy bị gì. Hay bị lổi ứng dụng. Và nóng máy. Không pk máy v có bị hư không ạ
+Train:01446,0,SCREEN,NONE,Negative,0.6871868,0.62630504,"Xài được 5 tháng và vào đánh giá lại lần 2 vẫn k khen được con a51 này. Mqys hiệu năng quá kém do dùng chip exynos. Lâu lâu giựt, dơ, khởi động lại ... camera chụp làm đẹp quá mức mặc dù tắt chế độ làm đẹp nhưng hình vẫn mất chi tiết, máy tự đông nâng độ sắc nét của hình ảnh làm tấm hình cứng ngắc. Nói chung chỉ đáng giá 4 triệu chứ bỏ ra 8tr chỉ để lướt fb, xem youtube thì quá đắt"
+Train:05444,1,PERFORMANCE,Neutral,Positive,0.61896807,0.87691826,"Máy dùng rất OK,mjh vừa mua đc 2 hôm , cảm ứng nhạy,vân tay nhạy,nhận dạng khuôn mặt nhanh lắm,pin sạc chưa đến 60p là đầy,chụp ảnh siêu đẹp luôn,đc tặng cái loa Bluetooth nghe êm ,ai chưa mua thì nên mua nha,mjh k chơi game nên mjh thấy máy dùng k nóng thấy rất ok"
+Train:03578,1,GENERAL,NONE,Negative,0.7869986,0.61759216,Máy vừa  bảo hành phần nguồn xong. Thì các phần ứng dụng không còn. Và tính năng của máy giảm sút. Rất buồn khi mua sản phẩm Việt Nam.
+Train:07571,0,DESIGN,NONE,Positive,0.6113997,0.6910081,"Đã sử dụng sang ngày thứ 4, đánh giá là rất tốt nhé ae. 
+- Pin siêu tốt, dùng trọn 2 ngày luôn (rất bất ngờ).
+- Màn hình to, đẹp.
+- Camera sáng, nét, đặc biệt chụp đêm xong AI xử lý sáng hơn hẳn luôn.
+- phần mềm phải nói là cực mượt mà, chau chuốt rất kỹ, hoàn thiện.
+- giá cả: Đánh giá như đang dùng máy 6-7 triệu ấy.
+Giống như ô tô vinfast fadil vô địch trong tầm giá nhé.
+AE yên tâm mua."
+Train:06519,1,FEATURES,NONE,Negative,0.60953504,0.9751467,Not 10+ có 2 điểm trừ... 1 là khi lên androi 10 thì cập nhật phần mền các ứng dụng trong CH Play load rất chậm kể cả dùng wifi hay 4g. Điểm thứ 2 là dắc cắm sạc vào máy cứ dayl day kiểu gì rất khó chịu.. điểm nữa coi như ko tính đó là gửi tin nhắn zalo thỉnh thoảng hơi đơ
+Train:06209,0,PRICE,Neutral,Negative,0.60874486,0.74440306,máy mua trước tết thì 9tr giờ giảm xuống vài triệu mua sài 5 tháng mà sạc nó nóng muốn nổ cả đt vào facebook thì nó chập chập sai lầm khi mua đt này.ae có ý định mua thì nên bỏ đi ạ.
+Train:04319,1,PERFORMANCE,Neutral,Positive,0.81721705,0.6036121,"Tối qua mua 1.240.000 cái mai giảm còn 1.160.000 dễ quạo ghê :)) (Mua thêm máy để Xem youtube, karaoke, hoạt hình). Sau 4 tuần trải nghiệm thấy máy tương đối mượt ,màn hình đẹp, cảm ứng tương đối OK k nhạy lắm, camera chụp choẹt, tự sướng quá OK (chắc hãng itel tối ưu phần mềm tốt), dùng đc youtube bình thường, fb lite, zalo, lướt web, xem tintuc, báo mới v.v .Giải trí Game nhẹ như Candy Crush...., quánh bài online, Khu vườn trên mây v.v. Đánh Giá Pin: Mình chỉ dùng facebook lite, và nhắn tin zalo, 1 tiếng chỉ tuột 12% quá ổn áp. Chất lượng pin lâu dài thì mình sẽ đánh giá sau thời gian sử dụng lâu. Hihi"
+Train:03216,1,BATTERY,Neutral,Negative,0.7875657,0.6032312,"Thất vọng về máy quá,dùng chút mà máy bị nóng,âm thanh bị rung cả máy,sạt pin nhanh mà lâu đầy,nhanh tụt pin,k xứng với giá bỏ ra,ai mua nên cân nhắc."
+Train:02034,2,CAMERA,NONE,Negative,0.9099123,0.6025445,máy phải nói là quá chán đơ lag giật liên tục chụp ảnh màn hình thì mãi mới chụp được quad thất vọng muốn trả lại máy đi cho xong mà ngày khởi động lại mấy lần liền ra kỹ thuật thì bảo ok rồi chẳng hoeeur ok ở đâu
+Train:04753,2,PERFORMANCE,NONE,Negative,0.6025027,0.9382948,"Mình mới mua , mà chụp hình đã có cảm giác lag như thế này rồi , máy chụp không được ổn cho lắm"
+Train:01159,2,FEATURES,NONE,Negative,0.7498861,0.6017903,"sau một tuần sử dụng realme 6, thì tôi có nhận xét, zalo lúc màn hình tắt, có cuộc gọi đến thì không hiển thị, lúc mở zalo nó mới báo gọi nhỡ, lúc thì hiển thị lúc thì không,"
+Train:01367,1,PERFORMANCE,Neutral,Positive,0.7922984,0.6007807,"Mình mới mua con a70 hom qua, máy chạy ngon, không bị nóng, pin châu, quay phim được chế độ 4k, minh sử dụng thấy ok lun..."
+Train:07219,1,PERFORMANCE,Neutral,Negative,0.643046,0.59969944,"Máy này mk nghĩ chắc khá phù hợp với những người gọi video call + xem yt + lướt fb,...Còn nhu cầu cho game thì mk nghĩ nó hơi lag"
+Train:00037,0,GENERAL,NONE,Negative,0.8201,0.5957552,Tgdd tôi không còn tin tưởng nữa rồi một hệ thống bán lẻ điện thoại lớn nhất vn tôi mới mua tại cửa hàng số 473 đường Kính Dương Vương làm tôi quá thất vọng cảm giấc như mình bị lừa thất vọng vô cùng luôn chắc phải chuyển qua hệ thống khác thôi
+Train:03916,2,GENERAL,NONE,Negative,0.7719539,0.5939488,"Em mới mua 2 ngày mỗi ngày em không chơi game chỉ lướt fb(rất ít) chỷ yếu là mess . Còn lại thì e tải khoản 15 apps khác nhưng ko dùng mà pin hao rất nhanh nửa chưa đc nuaqr ngày đã mất hơn nửa pin
+. Buồn thực sự. Ko biết f là con máy này lỗi ko"
+Train:00478,0,GENERAL,Neutral,Positive,0.8249324,0.5912252,"m đã dùng máy redmi note 8 được 3 tháng. Nói chung máy ổn. Chơi game nặng hoặc dùng nhiều ứng dung máy cũng khá nóng. Khả năng đã nhiệm chưa tốt. Wifi thì đang xem tự nhiên tắt Và thỉnh thoảng bị giật lag khá khó chịu lại phải khởi động lại máy.A e nên cân nhắc, nếu mua để trải nghiệm thì ok.  Dùng lâu dài m nghĩ ko nên dùng máy này."
+Train:00143,2,SCREEN,NONE,Negative,0.5874984,0.93630284,"Nhận máy m7. Hôm nay đc 5 hôm thì máy lỗi đen màn. Gọi vẫn rung, nhấn vẫn rung, làm gì cũng k sáng màn. Lần đầu m tự khởi động lại, lần 2  gọi tổng đài thì bảo retore lại cài đặt gốc, lần 3 gọi tổng đài bảo mang ra quán thì nhân viên vọc tí rồi cũng khởi động lại bảo máy bt và k cho đổi. Mình tin tưởng tgdd nên hay mua hàng ở đây. Nghĩ bh các kiểu tốt. Ai dè lần này thất vọng vô cùng."
+Train:01832,0,FEATURES,NONE,Negative,0.8457875,0.585035,Coi video và ảnh trên facebook ko đc. Tải ko nổi. Không biết là do mạng yếu hay do điện thoại nữa
+Train:03211,1,FEATURES,NONE,Negative,0.70720536,0.5822566,"Lúc mua em này về đến ngày thứ hai khi xem YouTube thì bị giật lag phái thoát ra vào lại nội dung mới hết nên thôi kệ nhưng càng dùng thì càng tệ hơn đang xem video hay đọc báo ,tra cứu thông tin hay lướt Facebook thì tự nhiên màn hình đen thui hoặc hiện lên ảnh nền điện Thoại làm thế nào cũng ko đc nên phải dùng nút nguồn tắt đi bật lại mở khoá mới vào lại được nhiều lúcđang ở ứng dụng này mà tự động chuyển qua Chrome đòi mật khẩu để vào nhiều lúc còn bị đơ."
+Train:02074,0,PERFORMANCE,NONE,Positive,0.5813179,0.88943493,Chả hiểu các Bác dùng thế nào.chứ e thấy rất ngon.ổn áp mượt mà. E dùng từ live đến actv 3 rồi joy 3 cảm nhận mọi thứ đều rất ổn.lỗi vặt thì ko máy nào là lo có
+Train:03236,1,BATTERY,Negative,Positive,0.5808298,0.64256895,Tuyệt vời. Nếu được pin trâu hơn + màn hình amoled để tiết kiệm pin với giao diện tối nữa thì đạt 10/10 luôn.
+Train:00111,0,BATTERY,NONE,Negative,0.5754914,0.926251,"Minh dung con note +.lỗi phần chân sac pin,nó tích hợp quá nhiều ứng dụng công năng vì thế thời tiết ẩm ướt là ko sạc được pin.mới mua máy vài hôm sạc pin không vào ra hỏi TTBH ss.nó trả lời lỗi ro người dùng bị dính nước ,tư vấn mình thay cụm chân sạc nếư đồng ý phải thanh toán hơn 1tr."
+Train:00107,2,PERFORMANCE,NONE,Negative,0.5720696,0.5736649,"Loa ngoài lâu lâu bị rè không biết là do phần mềm hay phần cứng vậy, tắt màn hình mở lên lại hết.."
+Train:06742,1,PERFORMANCE,NONE,Negative,0.80041444,0.565007,"Sản phẩm kèm chất lượng, loa thì bé, sai dk 5 ngay bị hư, màn hình k ăn, vẫn tay thì tệ, vào mang hay bị thoát ra, sống wf và 3g có vấn đề, hối hận khi mua"
+Train:07150,0,PERFORMANCE,NONE,Negative,0.60423607,0.5647623,"Máy tính của điện thoại không dùng được
+Camera sau lúc chụp phóng to thì hình bị nhòe"
+Train:06259,2,GENERAL,Negative,Positive,0.9898962,0.5642393,"Mọi thứ đều ok nhưng không hiểu sao người khác gọi đến cho mình thỉnh thoảng cứ bị thuê bao. Chán lắm luôn, phải tắt nguồn đi mở lại mới gọi được"
+Train:02257,2,PRICE,NONE,Neutral,0.5616252,0.6670822,"Xài 1 tháng mấy rồi đt vivo u10 này giá này thì ok,pin trâu khỏi chê màn hình nhạy bén lắm nha chơi game thì ok mượt tốt nghe nhạc ok, bắt sóng wifi mạnh không như người khác nói nha, 4g mạnh nha, màn hình thì to camera ok đt giá tầm này thì ok rồi còn chê gì nữa không biết mua tgdđ nhiệt tình nha mình cho 5 sao...😍🇻🇳💖"
+Train:06201,2,DESIGN,NONE,Positive,0.5580654,0.94652563,"Mới mua máy test được 1 tháng thấy OK mà mọi người ơi 
+Giá cũng vừa tầm
+Nói chung là nên mua màu sắc cũng bắt mắt lắm chứ"
+Train:07292,2,PRICE,NONE,Negative,0.71271634,0.55736345,"Mua cho cha dùng nên cũng chưa dùng nhiều,hủ yếu nghe gọi. Chỉ có điều thế giới di động tính tiền gian gian thế nào ấy. Mua vsmart yoy3 2tr690 lỗi về mic,nhân viên ko chịu đổi,mình phải đổi con này 2tr690 bù tiền 20% là 540k.nhưng nó ko tính vậy,nó bảo con trc 2tr690 trừ 285k tích lũy còn 2tr405.bây giờ lấy 2tr690-(2tr405-20%.2tr405)=766k.là phải bù 766k.mất hết thiện cảm mua hàng nơi đây"
+Train:04134,2,GENERAL,NONE,Negative,0.79800975,0.5565616,"Cảm biến vân tay tệ quá mức, không ăn. Sai lầm khi mua. Samsung cần xử lý ngay lỗi vân tay"
+Train:01547,1,CAMERA,NONE,Negative,0.6319477,0.5530953,Mọi thứ ok nhưng đáng ngại ở cái camera pop up. Thò thụt 100 lần/ngày thì 5 năm hỏng. Mà mình thì thường mở khoá bằng nhận diện khuôn mặt thì chắc 2 năm toi củ tỏi.
+Train:05545,0,SCREEN,NONE,Negative,0.6288078,0.5507386,"Chụp ảnh cứ bị ám vàng nghiêm trọng , ko biết làm s khắc phục được . Nhất là camera trước"
+Train:01163,1,PERFORMANCE,NONE,Negative,0.54360545,0.97397625,Máy bị rơi nứt góc màn hình vẫn sài bth cho đến tháng sau thì hay bị lỗi lag thì có được bảo hành
+Train:06200,1,GENERAL,NONE,Positive,0.5382912,0.54445827,"Mới lấy về tặng sinh nhật bà xã
+Thấy mượt đẹp 
+Chụp ảnh khỏi chê
+Nói chung rất tuyệt vời
+Còn chưa nói cách phục vụ của anh quản lý tên Nam ở của hàng ngã tư phan đăng lưu và phan xích long
+Dể thương cực kỳ
+Sẽ luôn ủng hộ tgdd
+Sự uy tín làm nên sự tin tưởng"
+Train:06824,0,PRICE,Neutral,Positive,0.83484936,0.5346939,"Bị rò điện ở camera,cấu hình vừa với giá tiền,camera có tiếng kêu khi sử dụng,.."
+Train:01983,2,GENERAL,NONE,Positive,0.5338158,0.55560267,"Mới mua hôm nay. Thấy đáng đồng tiền. Mua đt với tai phone được tặng quá trời.
+Chị nhân viên dthuong tận tình. 😍"
+Train:00233,1,SCREEN,NONE,Negative,0.79865485,0.5300762,"Tải ảnh lên FB thì bị mờ và bị vỡ hình là sao ak,....hay do mạng yếu ak...cho ý kiến ak"
+Train:03861,2,PERFORMANCE,NONE,Negative,0.5285383,0.67582476,"Mình mua rồi máy này rất tệ lỗi cảm ứng miết chán lắm, đừng nên mua các bạn.máy quay phim thì nóng máy muốn nổ máy luôn. Thôi cạch loại máy này."
+Train:00862,2,GENERAL,NONE,Positive,0.5835412,0.527259,Sau hơn 1 tuần cảm thấy cấu hình rất mượt chơi game bật max cấu hình chơi vẫn k lag 1 tí nào nhưng pin có vẻ như ảo thì phải cũng có tuột nhưng tuột rất ít còn về cam thì khỏi phải bàn còn bạn nào thích selfie thì tải app mà dùng đối với mình máy tầm chung như này thì ngon dòy k đòi hỏi dì thêm mấy bạn đừng dựa vào đánh giá mà chê đủ kiểu muốn thì ra đó test cho đã r về ai kiu mua gấp quá roài về sài than thở các kiểu
+Train:00882,0,PERFORMANCE,Positive,Neutral,0.52531344,0.5626733,Máy ổn. Liên quân để chế độ trung bình 60fps không nóng máy. Nhân viên TGDD nhiệt tình. Một nhược điểm là máy khá nặng cầm lâu mỏi tay
+Train:00099,1,BATTERY,Neutral,Negative,0.52529466,0.6553028,Cam ứng lúc được lúc không pin thì hơi mau hết. Nhưng được cái sac nhanh không biêt mai mốt câp nhật nó hết không nữa
+Train:06341,1,CAMERA,NONE,Negative,0.51805484,0.9268121,"Mình mua con này gần 1 tháng. Dạo này có tình trạng hay thoát các app đặc biệt là Zalo, và camera có tình trạng bị đứng khi quay video và sau đó thoát ra vô lại thì bị lỗi camera đành phải khởi động lại. Thực sự không như mong đợi"
+Train:04095,1,GENERAL,NONE,Negative,0.5154651,0.6079255,"Mình hôm nay đặt mua chả được giảm gì, nhưng đặt rồi, thấy mọi người đánh giá về con A51 tệ, nhưng mình trưa dùng để về xem sao. Mình cũng là người thích hãng ĐT Sam Sung mà. Đang cảm thấy hơi nản"
+Train:06993,2,GENERAL,NONE,Positive,0.51527965,0.82966274,"Màn hình rất đẹp, chiến game ngon ổn định, camera khỏi chê rồi, Pin trâu, hiệu năng ngob"
+Train:06568,0,STORAGE,NONE,Positive,0.5147104,0.90871024,"Giá rẻ nhưng thiết kế đẹp, bộ nhớ trong , ram cao. Phù hợp mua cho con học trực tuyến trong mùa dịch"
+Train:06414,2,BATTERY,Negative,Positive,0.59732276,0.510858,"k hài lòng lắm về pin và ảnh chụp khi room ra sẽ bị nhòe. đc cái chụp ảnh rất nhanh, ng đang chạy chụp k nhòe. màn hình ám xanh k có chiều sâu như samsung a50. nói chung mỗi cái cái ưu và nhược điểm riêng"
+Train:02272,0,BATTERY,Negative,Neutral,0.5186183,0.50190794,"Mình mua sản phẩm 1 ngày dùng tất cả đều ổn cho đến khi hết pin mình sạc lần đầu tiên, dù sạc 8 tiếng 30 phút nhưng pin cứ 79% và không lên pin sau đó. Để bao lâu vẫn cứ 79%. Mình thấy buồn và thất vọng khi mua sản phẩm này ạ. Ai mua thì nên cân nhắc, sản phẩm dễ bị lỗi khi mới mua về. Mình đọc nhận xét bên dưới cũng có người bị lỗi như thế này."
+Train:07172,1,PRICE,NONE,Neutral,0.5013757,0.8676389,"Mua máy dc 1 tháng, 4GB/64GB. Chỉ 1 câu. Thất vọng nặng nề. Ai có ý định mua con này thì tốt nhất nên suy nghĩ lại. Bằng tầm giá có thể mua rất nhiều con khác tốt hơn con Vsmart này rất nhiều. Từ cấu hình máy cho đến độ mượt, độ nhạy và cả camera, hình ảnh."

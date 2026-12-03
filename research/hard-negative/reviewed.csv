@@ -1,0 +1,22 @@
+train_id,aspect,gold,wrong_prediction,selection_reason
+Train:05816,SER&ACC,NONE,Positive,No service or accessory opinion
+Train:00041,PERFORMANCE,Negative,Positive,Praise concerns competitor performance
+Train:01729,GENERAL,Negative,Positive,Regrets buying the target
+Train:03222,BATTERY,Negative,Neutral,Battery falls short of expectation
+Train:06468,SER&ACC,Neutral,Positive,Staff praised but finance service criticized
+Train:06031,SER&ACC,Neutral,Positive,Missing accessories and good staff service coexist
+Train:01648,PERFORMANCE,NONE,Negative,Complaint concerns screen dimensions in games
+Train:01443,PERFORMANCE,NONE,Negative,Complaint concerns auto-rotation
+Train:00784,FEATURES,Neutral,Positive,Positive fingerprint and sound; weak Wi-Fi
+Train:07571,DESIGN,NONE,Positive,Positive adjective concerns display and camera
+Train:02034,CAMERA,NONE,Negative,Screenshot delay is not camera criticism
+Train:00037,GENERAL,NONE,Negative,Negative sentiment targets retailer
+Train:03236,BATTERY,Negative,Positive,Wishes the battery lasted longer
+Train:00107,PERFORMANCE,NONE,Negative,Complaint concerns speaker
+Train:07150,PERFORMANCE,NONE,Negative,Calculator and camera complaints
+Train:05545,SCREEN,NONE,Negative,Yellow tint in camera photos
+Train:00233,SCREEN,NONE,Negative,Image degraded on upload; screen unmentioned
+Train:00882,PERFORMANCE,Positive,Neutral,Sustains 60 FPS without overheating
+Train:00099,BATTERY,Neutral,Negative,Short life offset by fast charging
+Train:06414,BATTERY,Negative,Positive,Explicit battery dissatisfaction
+Train:02272,BATTERY,Negative,Neutral,Battery cannot finish charging

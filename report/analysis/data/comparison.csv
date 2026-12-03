@@ -1,0 +1,5 @@
+model,dev,test,source
+TF-IDF + Logistic Regression,0.51902503288547,0.5413995583284812,web weights
+fastText + BiLSTM,0.5403827207720734,0.5325949962569926,selected on Dev
+PhoBERT,0.5483,0.5702,"Checkpoint 3 historical scores, rounded"
+BamiBERT Specialist,0.6247002495876336,0.6499270139063963,57e3939e6ef78845327da6d001b864313f2eb32e18c58a470ac878fff5998bec

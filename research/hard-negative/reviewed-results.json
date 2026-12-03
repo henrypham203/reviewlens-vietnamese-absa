@@ -1,0 +1,52 @@
+{
+  "n_mined": 21,
+  "parent": 0.6227402610370596,
+  "external_parent_correct": 92,
+  "external_known": 99,
+  "runs": [
+    {
+      "seed": 42,
+      "arm": "random",
+      "dev": 0.6226460527752645,
+      "external_correct": 91
+    },
+    {
+      "seed": 42,
+      "arm": "hard",
+      "dev": 0.6235957834815721,
+      "external_correct": 91
+    },
+    {
+      "seed": 73,
+      "arm": "random",
+      "dev": 0.6191824488883607,
+      "external_correct": 91
+    },
+    {
+      "seed": 73,
+      "arm": "hard",
+      "dev": 0.6209056355043268,
+      "external_correct": 91
+    },
+    {
+      "seed": 101,
+      "arm": "random",
+      "dev": 0.6204608426370172,
+      "external_correct": 91
+    },
+    {
+      "seed": 101,
+      "arm": "hard",
+      "dev": 0.6213044194306101,
+      "external_correct": 91
+    }
+  ],
+  "interval_vs_random": [
+    -0.0014953998401180002,
+    0.0036534829482484125
+  ],
+  "interval_vs_parent": [
+    -0.011855147097064955,
+    0.011390967933666682
+  ]
+}

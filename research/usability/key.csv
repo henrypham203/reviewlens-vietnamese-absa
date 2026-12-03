@@ -1,0 +1,7 @@
+set,product,negative,mentioned,negative_review_ids,mentioned_review_ids
+A,Galaxy A51,4,6,Train:00257 Train:02766 Train:02968 Train:06052,Train:00257 Train:01608 Train:02766 Train:02968 Train:04534 Train:06052
+A,Galaxy A71,0,3,,Train:02685 Train:04033 Train:04831
+B,Galaxy A51,2,4,Train:01446 Train:02951,Train:01446 Train:02951 Train:03739 Train:07485
+B,Galaxy A71,3,5,Train:02132 Train:03009 Train:06673,Train:02132 Train:02729 Train:03009 Train:05047 Train:06673
+all,Galaxy A51,6,10,Train:00257 Train:01446 Train:02766 Train:02951 Train:02968 Train:06052,Train:00257 Train:01446 Train:01608 Train:02766 Train:02951 Train:02968 Train:03739 Train:04534 Train:06052 Train:07485
+all,Galaxy A71,3,8,Train:02132 Train:03009 Train:06673,Train:02132 Train:02685 Train:02729 Train:03009 Train:04033 Train:04831 Train:05047 Train:06673

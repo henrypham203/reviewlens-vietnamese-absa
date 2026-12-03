@@ -1,0 +1,7 @@
+# BamiBERT training and deployment study
+
+Run `bash run_study.sh /path/to/UIT-CSVs /path/to/local-web/assets` from a fresh copy of this directory (Bash, Python, Node, curl and internet access required). The script reconstructs the deployed head and encoder, verifies source hashes, builds features and trains the comparison arms. See protocol.md for the prespecified seed and promotion criterion, web-pairs.csv for results by label, and external-results.json for all seeds. Seeds 42, 73 and 101 with the same update count yielded 62.21%, 62.67% and 62.35% on original Dev with external plus synthetic data. The registered seed did not beat the released parent (62.27%). Historical Test remains unscored for the candidate.
+
+For the independent native ablation, use the original training cache and base weights described in training/README.md. In a separate sibling run directory copy or symlink Train.npz, Dev.npz and the matching two *-features.npy files. Run train_frozen.py there; it reads ../base. Compare frozen-history.json to top-four-history.json. Best native Dev: 57.71% vs 63.69%, one seed. For inference latency, run latency.cjs with the ONNX runtime dist directory, Bami asset directory, reconstructed encoder and original head paths after producing rows.json. latency.json records the measured host and samples.
+
+Historical experiment: use the original release (bamibert-web-v1) for its assets/bami directory and the included parent-dev-web.json.

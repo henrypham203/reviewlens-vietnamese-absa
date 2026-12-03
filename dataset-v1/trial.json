@@ -1,0 +1,47 @@
+{
+  "parent": {
+    "official_dev": 0.6227402610370596,
+    "refined_dev": 0.6238272014722046
+  },
+  "n_train": 1163,
+  "n_changed_train": 45,
+  "n_dev": 1112,
+  "runs": [
+    {
+      "seed": 42,
+      "training_labels": "original",
+      "official_dev": 0.6241102139977025,
+      "refined_dev": 0.6251323032659524
+    },
+    {
+      "seed": 42,
+      "training_labels": "refined",
+      "official_dev": 0.6163515565767369,
+      "refined_dev": 0.6171156325605686
+    },
+    {
+      "seed": 73,
+      "training_labels": "original",
+      "official_dev": 0.6225061273125196,
+      "refined_dev": 0.6234698821925162
+    },
+    {
+      "seed": 73,
+      "training_labels": "refined",
+      "official_dev": 0.6174896120833305,
+      "refined_dev": 0.6183692739459989
+    },
+    {
+      "seed": 101,
+      "training_labels": "original",
+      "official_dev": 0.6234708715007833,
+      "refined_dev": 0.6244745452913215
+    },
+    {
+      "seed": 101,
+      "training_labels": "refined",
+      "official_dev": 0.6154506471646464,
+      "refined_dev": 0.6162107843946589
+    }
+  ]
+}

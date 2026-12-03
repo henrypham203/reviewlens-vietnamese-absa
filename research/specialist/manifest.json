@@ -1,0 +1,24 @@
+{
+  "aspects": [
+    "BATTERY",
+    "CAMERA",
+    "DESIGN",
+    "FEATURES",
+    "GENERAL",
+    "PERFORMANCE",
+    "PRICE",
+    "SCREEN",
+    "SER&ACC",
+    "STORAGE"
+  ],
+  "labels": [
+    "NONE",
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "encoder_sha256": "37bb1f454ebfb956d4bf9f4591d1424573c148c60cfaf57407dcea09b9e88306",
+  "tokenizer_sha256": "183448efae14b63980e4000b292eee87a60459e2fd8190d5969691512cdb5fe6",
+  "parent_model_sha256": "a139e0f27946a8679c8cc00b2f4b5b96474a3463ab95de36d399774ebc10537d",
+  "head_sha256": "12dc21e12052964b253178cbe73ec78c9447be6b16f60b96719959350ca9a180"
+}

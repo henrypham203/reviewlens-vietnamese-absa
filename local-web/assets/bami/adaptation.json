@@ -1,0 +1,6 @@
+{
+  "parent": "a139e0f27946a8679c8cc00b2f4b5b96474a3463ab95de36d399774ebc10537d",
+  "head": "adapted-head-f70f023420cc9438.onnx",
+  "head_sha256": "f70f023420cc943896c58c50a396af6d5c5b1f1b551e82c8499ad698148349c8",
+  "model_sha256": "4e4d6ecdc65d0cf5bcd9ecb4e3f39278b88caea25e9ff95ec7fa6a94671e2503"
+}

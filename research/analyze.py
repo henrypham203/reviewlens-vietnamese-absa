@@ -80,7 +80,7 @@ def main():
         dict(model='TF-IDF + Logistic Regression',dev=scores['Dev'],test=scores['Test'],source='web weights'),
         dict(model='fastText + BiLSTM',dev=bi['Dev']['joint_macro_f1_30'],test=bi['Test']['joint_macro_f1_30'],source='selected on Dev'),
         dict(model='PhoBERT',dev=.5483,test=.5702,source='Checkpoint 3 historical scores, rounded'),
-        dict(model='BamiBERT Web',dev=release['joint_macro_f1_30'],test=release['test_joint_macro_f1_30'],source=release['model_sha256'])])
+        dict(model='BamiBERT Specialist',dev=release['joint_macro_f1_30'],test=release['test_joint_macro_f1_30'],source=release['model_sha256'])])
     errors=[]
     for r in dev['reviews']:
         for j,(y,p) in enumerate(zip(r['gold'],r['pred'])):

@@ -1,0 +1,25 @@
+{
+  "changes": 48,
+  "reviews_changed": 48,
+  "neutral_before": 20,
+  "neutral_after": 1,
+  "by_split": {
+    "Dev": 3,
+    "Train": 45
+  },
+  "status": {
+    "retain": 31,
+    "pending": 238,
+    "mixed_review": 18,
+    "changed": 48
+  },
+  "neutral_inventory": 3284,
+  "sha256": {
+    "original/Test.csv": "a30901f08b907f2a9df094626dbe96dcdfb01845fa7d152408aff20bc9785bd9",
+    "original/Dev.csv": "ab29bf9e7a2002013e8670c110685a1ea14eda3f87a575f01e9ccb4dd4d9da51",
+    "original/Train.csv": "cd4426cfffdf574e2a46513692ddb0d343334fb4409b7850318dba479878eb7b",
+    "refined/Test.csv": "a30901f08b907f2a9df094626dbe96dcdfb01845fa7d152408aff20bc9785bd9",
+    "refined/Dev.csv": "ebfaf987bbb289de6b85eb7ff8ee719407f225328c78f0a44a1b7f225760881c",
+    "refined/Train.csv": "cde557754270ebfec4361dede307450fa7ed230834511cc17f9057beb6096fea"
+  }
+}
