@@ -49,6 +49,13 @@ export function slangLabels(review, aspects, ordinaryClause){
   if(!text || text.split(' ').length>28 || /[?？]/u.test(text))return null;
   const out=aspects.map(()=>'NONE');
   if(reactions.includes(text))return out;
+  // A complete product verdict can omit its subject in a review.
+  // Only match the whole review here: a bare second clause may refer to a named aspect.
+  const overall = classify(text, subjects.find(item=>item.aspect==='GENERAL').opinions);
+  if(overall){
+    out[aspects.indexOf('GENERAL')]=overall;
+    return out;
+  }
   function clause(raw){
     const s=raw.replace(/^(?:(?:dm|dcm|clm|du|vai|tui thay|minh thay|toi thay|con) )+/u,'');
     for(const {name,aspect,opinions} of subjects){

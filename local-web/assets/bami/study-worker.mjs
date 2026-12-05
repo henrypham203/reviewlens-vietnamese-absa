@@ -1,4 +1,4 @@
-import {slangLabels} from './slang.mjs?v=21';
+import {slangLabels} from './slang.mjs?v=21g';
 import {shortLabels, shortHeadPrediction} from './short-reviews.mjs';
 import * as ort from './ort.wasm.min.mjs';
 import {Tokenizer} from './tokenizers.min.mjs';
