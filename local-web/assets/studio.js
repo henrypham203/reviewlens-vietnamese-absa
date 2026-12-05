@@ -62,7 +62,7 @@ function drawRows(){
     const tr=document.createElement('tr'), cell=textEl('td',r.text);cell.prepend(textEl('small',r.id));
     const label=textEl('td',names[r.pred[j]]);label.className=r.gold[j]===null?'':r.gold[j]===r.pred[j]?'ok':'bad';
     const goldCell=document.createElement('td');goldCell.append(uploaded?editLabel(r,j):names[r.gold[j]]);
-    tr.append(cell,textEl('td',viAspect[data.aspects[j]]),goldCell,label,textEl('td',pct(r.confidence[j])));return tr;
+    tr.append(cell,textEl('td',viAspect[data.aspects[j]]),goldCell,label,textEl('td',r.confidence[j] == null ? 'Mẫu câu' : pct(r.confidence[j])));return tr;
   });
   $('rows').replaceChildren(...lines);$('range').textContent=matches.length?fmt(start+1)+'–'+fmt(start+lines.length)+' / '+fmt(matches.length)+' quyết định':'Không có kết quả phù hợp.';
   $('prev').disabled=page===0;$('next').disabled=start+pageSize>=matches.length;
@@ -84,7 +84,7 @@ async function analyze(){
       const list=document.createElement('ul');
       r.labels.forEach((v,j)=>{const i=['NONE','Negative','Neutral','Positive'].indexOf(v);counts[i]++;
         if (i === 0) return;
-        list.append(textEl('li',viAspect[r.aspects[j]]+' · '+names[i]+' · '+pct(r.probabilities[j][i])));});
+        list.append(textEl('li',viAspect[r.aspects[j]]+' · '+names[i]+' · '+(r.method === 'short-pattern' ? 'Mẫu câu' : pct(r.probabilities[j][i]))));});
       if (!list.children.length) list.append(textEl('li','Chưa phát hiện khía cạnh nào.'));
       box.append(list);details.push(box);
     }
