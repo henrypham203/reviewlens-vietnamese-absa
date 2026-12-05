@@ -1,3 +1,4 @@
+import {shortLabels, shortHeadPrediction} from './short-reviews.mjs';
 import * as ort from './ort.wasm.min.mjs';
 import {Tokenizer} from './tokenizers.min.mjs';
 
@@ -7,6 +8,13 @@ const aspects = ['BATTERY','CAMERA','DESIGN','FEATURES','GENERAL','PERFORMANCE',
 const labels = ['NONE','Negative','Neutral','Positive'];
 let model;
 let adaptedHead;
+let shortLexicon, shortHead;
+let shortRelease;
+async function shortAsset(name) {
+  const bytes=await (await asset(name)).arrayBuffer();
+  if(await checksum(bytes)!==shortRelease.parts[name]) throw Error('Short-review asset checksum mismatch: '+name);
+  return JSON.parse(new TextDecoder().decode(bytes));
+}
 
 async function asset(name) {
   const response = await fetch(new URL(name, import.meta.url));
@@ -50,13 +58,22 @@ async function chooseHead(runtime, variant) {
   }
   return {...runtime, ...adaptedHead};
 }
-async function predict(row, runtime) {
+async function predict(row, runtime, hybrid = false) {
   const text=row.review.normalize('NFC').trim().replace(/\s+/gu,' ');
   const ids=runtime.tokenizer.encode(text).ids;
   const truncated=ids.length>128;
   const input=truncated?[...ids.slice(0,127),2]:ids;
   const shape=[1,input.length];
   const encoded=await runtime.encoder.run({ids:new ort.Tensor('int64',BigInt64Array.from(input,BigInt),shape)});
+  if (hybrid && text.split(/\s+/u).length <= 8 && !/[?,;？]|\b(?:nhưng|và)\b/u.test(text.toLowerCase())) {
+    if (!shortHead) {
+      const spec = await shortAsset('short-head.json');
+      const bytes = Uint8Array.from(atob(spec.weights), c=>c.charCodeAt(0));
+      shortHead = {...spec, weightBytes:new Int8Array(bytes.buffer)};
+    }
+    const extra = shortHeadPrediction(encoded.hidden.data, shortHead, aspects);
+    if (extra) return {...row, aspects, ...extra, method:'short-head', truncated};
+  }
   const result=await runtime.head.run({hidden:encoded.hidden,mask:new ort.Tensor('bool',new Uint8Array(input.length).fill(1),shape)});
   const scores=result.logits.data;
   const predicted=[],probabilities=[];
@@ -80,9 +97,19 @@ self.onmessage=({data:{id,reviews,variant}})=>{
       const results=[];
       for(const row of reviews) {
         progress('BamiBERT · bình luận '+(results.length+1)+'/'+reviews.length);
-        results.push(await predict(row,active));
+        if (variant === 'short-hybrid') {
+          if (!shortRelease) shortRelease = await (await asset('short-release.json')).json();
+          if (shortRelease.parent !== active.version) throw Error('Short-review model version mismatch');
+          if (!shortLexicon) shortLexicon = await shortAsset('short-lexicon.json');
+          const matched = shortLabels(row.review, shortLexicon, aspects);
+          if (matched) {
+            results.push({...row, aspects, labels:matched, probabilities:null, method:'short-pattern', truncated:false});
+            continue;
+          }
+        }
+        results.push(await predict(row,active,variant === 'short-hybrid'));
       }
-      self.postMessage({id,results,version:active.version});
+      self.postMessage({id,results,version:variant === 'short-hybrid' ? shortRelease.sha256 : active.version});
     } catch(error) {
       self.postMessage({id,error:error.message||String(error)});
     }
