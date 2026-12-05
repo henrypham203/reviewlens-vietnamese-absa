@@ -2,7 +2,7 @@
 
 [Mở web](https://henrypham203.github.io/reviewlens-vietnamese-absa/) · [Báo cáo HCMUT 15 trang](report/main.pdf) · [Mã LaTeX](report/main.tex) · [Tải bản phát hành](https://github.com/henrypham203/reviewlens-vietnamese-absa/releases/tag/bamibert-specialist-final)
 
-BamiBERT Specialist là mô hình mặc định. Giao diện Việt/Anh phân tích bình luận tiếng Việt theo 10 khía cạnh.
+Bản mặc định khi nhập câu hoặc CSV là **BamiBERT · bản câu ngắn**. Có thể chọn lại BamiBERT Specialist để tái lập báo cáo ban đầu. [Dữ liệu, cách huấn luyện và kiểm thử câu ngắn](research/short-reviews/README.md). Giao diện Việt/Anh phân tích bình luận tiếng Việt theo 10 khía cạnh.
 
 | Mô hình | Dev Joint Macro-F1 | Test Joint Macro-F1 |
 |---|---:|---:|
