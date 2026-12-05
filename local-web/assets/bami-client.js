@@ -4,7 +4,7 @@ const ReviewLensBami = (() => {
   const pending=new Map();
   function connect() {
     if (worker) return;
-    worker=new Worker('./assets/bami/study-worker.mjs',{type:'module'});
+    worker=new Worker('./assets/bami/study-worker.mjs?v=short1',{type:'module'});
     worker.onmessage=({data})=>{
       const job=pending.get(data.id);
       if (!job) return;

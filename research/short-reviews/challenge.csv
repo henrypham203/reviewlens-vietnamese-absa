@@ -1,0 +1,50 @@
+comment,label
+Pin rất trâu!,{BATTERY#Positive}
+Pin hơi yếu.,{BATTERY#Negative}
+Pin này bình thường.,{BATTERY#Neutral}
+CAMERA chụp đẹp quá!,{CAMERA#Positive}
+Camera chụp xấu thật.,{CAMERA#Negative}
+Cam này 48 MP.,{CAMERA#Neutral}
+Điện thoại này đẹp lắm.,{DESIGN#Positive}
+Mặt lưng này màu xanh.,{DESIGN#Neutral}
+Wi-fi rất ổn định,{FEATURES#Positive}
+Bluetooth hơi chập chờn,{FEATURES#Negative}
+Vân tay này tạm được,{FEATURES#Neutral}
+ĐT này đáng mua thật,{GENERAL#Positive}
+Điện thoại này rất tệ.,{GENERAL#Negative}
+Chiếc điện thoại này bình thường,{GENERAL#Neutral}
+Máy chạy rất mượt,{PERFORMANCE#Positive}
+Hiệu năng hơi yếu,{PERFORMANCE#Negative}
+Hiệu năng này trung bình,{PERFORMANCE#Neutral}
+Giá bán này hợp lý,{PRICE#Positive}
+Giá máy hơi mắc,{PRICE#Negative}
+Giá này 5 triệu,{PRICE#Neutral}
+Màn hiển thị rất nét,{SCREEN#Positive}
+Màn này bị sọc,{SCREEN#Negative}
+Màn hình này 60 Hz,{SCREEN#Neutral}
+Nhân viên rất nhiệt tình,{SER&ACC#Positive}
+Dịch vụ hơi chậm,{SER&ACC#Negative}
+Bảo hành này bình thường,{SER&ACC#Neutral}
+Bộ nhớ này dư dả,{STORAGE#Positive}
+Bộ nhớ trong hơi ít,{STORAGE#Negative}
+Bộ nhớ này 128 GB,{STORAGE#Neutral}
+Pin trâu nhưng camera hơi mờ,{BATTERY#Positive}{CAMERA#Negative}
+"Máy lag, giá rẻ",{PERFORMANCE#Negative}{PRICE#Positive}
+Thiết kế đẹp mà máy tệ,{DESIGN#Positive}{GENERAL#Negative}
+Màn bị sọc và pin mau hết,{SCREEN#Negative}{BATTERY#Negative}
+"Cam ko nét, giá khá chát",{CAMERA#Negative}{PRICE#Negative}
+dt này ko tệ,{GENERAL#Positive}
+Pin xài cái vèo đã hết,{BATTERY#Negative}
+Chụp đêm bệt hết,{CAMERA#Negative}
+Chán con này ghê,{GENERAL#Negative}
+Lướt tí là khựng,{PERFORMANCE#Negative}
+Nắng lên chẳng thấy màn,{SCREEN#Negative}
+Mức này hơi đau ví,{PRICE#Negative}
+Nhìn ngoài xinh phết,{DESIGN#Positive}
+Bạn bán hàng dễ thương,{SER&ACC#Positive}
+Mở khoá tay mãi mới ăn,{FEATURES#Negative}
+Mới lưu tí đã đầy,{STORAGE#Negative}
+Máy nào vậy?,
+Pin có trâu không?,
+Camera chụp đẹp không?,
+Có bán màu tím không?,

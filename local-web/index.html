@@ -7,17 +7,17 @@
 <title>ReviewLens · Báo cáo phản hồi khách hàng</title>
 <link rel="stylesheet" href="./assets/sb-admin.css">
 <link rel="stylesheet" href="./assets/studio.css">
-<script defer src="./assets/locale.js?v=compare1"></script>
+<script defer src="./assets/locale.js?v=short1"></script>
 <script defer src="./assets/predict.js">
 </script>
 <script defer src="./assets/csv.js">
 </script>
-<script defer src="./assets/bami-client.js?v=adapt1">
+<script defer src="./assets/bami-client.js?v=short1">
 </script>
-<script defer src="./assets/batch.js?v=compare1">
+<script defer src="./assets/batch.js?v=short1">
 </script>
 <script defer src="./assets/insights.js"></script>
-<script defer src="./assets/studio.js?v=bilingual-1">
+<script defer src="./assets/studio.js?v=short1">
 </script>
 <link rel="stylesheet" href="./assets/report.css?v=lights-theme-2">
 <script defer src="./assets/compare.js"></script>
@@ -225,6 +225,7 @@
 <label>Chọn tệp CSV<input class="form-control" id="batch-file" type="file" accept=".csv,text/csv">
 </label>
 <label>Mô hình phân tích<select class="form-select" id="batch-engine">
+<option value="short-hybrid">BamiBERT · bản câu ngắn</option>
 <option value="web-bami">BamiBERT Specialist · trong trình duyệt</option>
 <option value="adapted">BamiBERT · dữ liệu bổ sung (thử nghiệm)</option>
 <option value="cpu">TF-IDF Logistic · trong trình duyệt</option>
@@ -254,9 +255,10 @@
 <div class="title-row">
 <div>
 <h2>Thử bình luận mới</h2>
-<p>Mỗi dòng một bình luận. BamiBERT Specialist tải trọng số ở lượt đầu và xử lý ngay trên thiết bị.</p>
+<p>Mỗi dòng một bình luận. Bản mặc định nhận diện các mẫu câu ngắn đã gán nhãn và phân tích các câu còn lại bằng BamiBERT.</p>
 </div>
 <label>Mô hình <select class="form-select" id="engine">
+<option value="short-hybrid">BamiBERT · bản câu ngắn</option>
 <option value="web-bami">BamiBERT Specialist · trong trình duyệt</option>
 <option value="adapted">BamiBERT · dữ liệu bổ sung (thử nghiệm)</option>
 <option value="cpu">TF-IDF Logistic · CPU</option>
@@ -290,7 +292,7 @@
 </table>
 </div>
 <p>BiLSTM dùng embedding fastText học trên tập Train. PhoBERT dùng kết quả lưu tại Checkpoint 3. BamiBERT và TF-IDF chạy trực tiếp trong trình duyệt.</p><p><a href="report.pdf">Báo cáo thực nghiệm và phân tích lỗi</a></p>
-<a href="./assets/bami/dev-pairs.csv" download>Chi tiết 30 nhãn Dev</a> · <a href="./assets/bami/test-pairs.csv" download>Chi tiết 30 nhãn Test</a>
+<a href="https://github.com/henrypham203/reviewlens-vietnamese-absa/tree/main/research/short-reviews">Dữ liệu và kết quả câu ngắn</a> · <a href="./assets/bami/dev-pairs.csv" download>Chi tiết 30 nhãn Dev</a> · <a href="./assets/bami/test-pairs.csv" download>Chi tiết 30 nhãn Test</a>
 </section>
 </main>
 <footer class="wrap">ReviewLens · UIT-ViSFD &nbsp; / &nbsp; Nhóm 9 · <a href="#method">Phương pháp và kết quả</a>

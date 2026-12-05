@@ -2,11 +2,12 @@
 const cpuVersion='3eb98423e3fbb82a2f1c07a48693adebba5a3b8560870215ea12929ce544a0c2';
 let devData, uploaded=null;
 function modelName(engine){
+  if(engine === 'short-hybrid') return 'BamiBERT · bản câu ngắn';
   if(engine === 'adapted') return 'BamiBERT Adapted (experimental)';
   return engine === 'web-bami' ? 'BamiBERT Specialist' : 'TF-IDF Logistic';
 }
 async function runModel(reviews,engine,progress){
-  if(engine==='web-bami' || engine==='adapted'){
+  if(engine==='web-bami' || engine==='adapted' || engine==='short-hybrid'){
     const response=await ReviewLensBami.batch(reviews,progress,engine);
     return {rows:response.results,version:response.version};
   }
@@ -73,7 +74,7 @@ async function importBatch(file=$('batch-file').files[0]){
         if(o.review_id!==part[k].id||JSON.stringify(o.aspects)!==JSON.stringify(devData.aspects))throw Error('Thứ tự kết quả không khớp.');
         const pred=o.labels.map(v=>devData.labels.indexOf(v));
         if(pred.length!==devData.aspects.length||pred.includes(-1))throw Error('Sai sơ đồ nhãn.');
-        Object.assign(part[k],{pred,gold:pred.map(()=>null),confidence:pred.map((v,j)=>o.probabilities[j][v])});
+        Object.assign(part[k],{pred,gold:pred.map(()=>null),confidence:pred.map((v,j)=>o.probabilities?.[j]?.[v] ?? null)});
       });
       await new Promise(resolve=>setTimeout(resolve,0));
     }

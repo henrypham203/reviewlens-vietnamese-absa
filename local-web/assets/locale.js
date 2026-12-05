@@ -1,6 +1,10 @@
 /* Interface localization. Vietnamese reviews, filenames, IDs and imported metadata stay verbatim. */
 const ReviewLocale = (() => {
   const english = {
+  "BamiBERT · bản câu ngắn":"BamiBERT · short-review edition",
+  "Mẫu câu":"Phrase match",
+  "Dữ liệu và kết quả câu ngắn":"Short-review data and results",
+  "Mỗi dòng một bình luận. Bản mặc định nhận diện các mẫu câu ngắn đã gán nhãn và phân tích các câu còn lại bằng BamiBERT.":"One review per line. The default uses labeled short patterns and analyzes other reviews with BamiBERT.",
   "So sánh điện thoại":"Compare phones","So sánh điện thoại theo nhu cầu":"Compare phones by use case","Nguồn so sánh":"Comparison data","Nhu cầu":"Use case","Chơi game":"Gaming","Chụp ảnh":"Photography","Dùng cả ngày":"All-day use","Điện thoại A":"Phone A","Điện thoại B":"Phone B","Tải CSV so sánh":"Download comparison CSV","Nhập CSV có cột product":"Import a CSV with a product column","Bài dùng thử":"Usability exercise",
 "BamiBERT · dữ liệu bổ sung (thử nghiệm)": "BamiBERT \u00b7 additional data (experimental)",
 "Bản thử nghiệm học tiếp từ 320 bình luận điện thoại ngoài và 224 câu tổng hợp. Trên 1.112 bình luận Dev thật, bản này đạt 62,21% Joint Macro-F1; bản mặc định đạt 62,47%.": "The experimental model continued training on 320 external smartphone reviews and 224 synthetic examples. On 1,112 real Dev reviews it scored 62.21% Joint Macro-F1; the default model scored 62.47%.",

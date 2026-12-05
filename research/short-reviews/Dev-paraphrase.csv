@@ -1,0 +1,91 @@
+comment,label
+Mình thấy cục pin kém,{BATTERY#Negative}
+Cá nhân mình thấy thời lượng pin không bền,{BATTERY#Negative}
+Công nhận thời lượng pin không bền,{BATTERY#Negative}
+Mình thấy thời lượng pin tạm được,{BATTERY#Neutral}
+Cá nhân mình thấy pin 5000 mah,{BATTERY#Neutral}
+Công nhận thời lượng pin tạm,{BATTERY#Neutral}
+Mình thấy thời lượng pin lâu tụt,{BATTERY#Positive}
+Cá nhân mình thấy thời lượng pin ổn,{BATTERY#Positive}
+Công nhận cục pin lâu tụt,{BATTERY#Positive}
+Mình thấy camera sau mờ,{CAMERA#Negative}
+Cá nhân mình thấy cam sau không đẹp,{CAMERA#Negative}
+Công nhận camera sau không nét,{CAMERA#Negative}
+Mình thấy camera sau 50 mp,{CAMERA#Neutral}
+Cá nhân mình thấy camera trước tạm được,{CAMERA#Neutral}
+Công nhận máy ảnh bình thường,{CAMERA#Neutral}
+Mình thấy cam sau chụp tốt,{CAMERA#Positive}
+Cá nhân mình thấy camera sau chụp tốt,{CAMERA#Positive}
+Công nhận cam không mờ,{CAMERA#Positive}
+Mình thấy mặt lưng cục mịch,{DESIGN#Negative}
+Cá nhân mình thấy vẻ ngoài xấu,{DESIGN#Negative}
+Công nhận ngoại hình không đẹp,{DESIGN#Negative}
+Mình thấy mặt lưng màu đen,{DESIGN#Neutral}
+Cá nhân mình thấy kiểu dáng màu xanh,{DESIGN#Neutral}
+Công nhận thiết kế trung bình,{DESIGN#Neutral}
+Mình thấy kiểu dáng xịn,{DESIGN#Positive}
+Cá nhân mình thấy máy sang,{DESIGN#Positive}
+Công nhận vẻ ngoài sang trọng,{DESIGN#Positive}
+Mình thấy bluetooth tệ,{FEATURES#Negative}
+Cá nhân mình thấy bluetooth tệ,{FEATURES#Negative}
+Công nhận wi-fi chập chờn,{FEATURES#Negative}
+Mình thấy sóng wifi tạm được,{FEATURES#Neutral}
+Cá nhân mình thấy wifi bình thường,{FEATURES#Neutral}
+Công nhận wifi trung bình,{FEATURES#Neutral}
+Mình thấy sóng wifi mạnh,{FEATURES#Positive}
+Cá nhân mình thấy bluetooth tốt,{FEATURES#Positive}
+Công nhận wi-fi mạnh,{FEATURES#Positive}
+Mình thấy con máy quá tệ,{GENERAL#Negative}
+Cá nhân mình thấy điện thoại thất vọng,{GENERAL#Negative}
+Công nhận con máy quá tệ,{GENERAL#Negative}
+Mình thấy sản phẩm tạm,{GENERAL#Neutral}
+Cá nhân mình thấy điện thoại tạm được,{GENERAL#Neutral}
+Công nhận đt bình thường,{GENERAL#Neutral}
+Mình thấy con máy không tệ,{GENERAL#Positive}
+Cá nhân mình thấy máy không tệ,{GENERAL#Positive}
+Công nhận điện thoại tốt,{GENERAL#Positive}
+Mình thấy điện thoại giật,{PERFORMANCE#Negative}
+Cá nhân mình thấy máy chạy lag,{PERFORMANCE#Negative}
+Công nhận máy chơi game giật lag,{PERFORMANCE#Negative}
+Mình thấy máy xử lý trung bình,{PERFORMANCE#Neutral}
+Cá nhân mình thấy điện thoại chạy trung bình,{PERFORMANCE#Neutral}
+Công nhận hiệu năng tạm được,{PERFORMANCE#Neutral}
+Mình thấy hiệu năng không lag,{PERFORMANCE#Positive}
+Cá nhân mình thấy điện thoại chạy mượt mà,{PERFORMANCE#Positive}
+Công nhận con máy mượt,{PERFORMANCE#Positive}
+Mình thấy giá bán mắc,{PRICE#Negative}
+Cá nhân mình thấy giá bán chát,{PRICE#Negative}
+Công nhận mức giá không hợp lý,{PRICE#Negative}
+Mình thấy mức giá trung bình,{PRICE#Neutral}
+Cá nhân mình thấy giá trung bình,{PRICE#Neutral}
+Công nhận mức giá bình thường,{PRICE#Neutral}
+Mình thấy giá máy rẻ,{PRICE#Positive}
+Cá nhân mình thấy mức giá phải chăng,{PRICE#Positive}
+Công nhận giá máy không đắt,{PRICE#Positive}
+Mình thấy màn hiển thị tối,{SCREEN#Negative}
+Cá nhân mình thấy màn hình tối,{SCREEN#Negative}
+Công nhận màn hiển thị ám vàng,{SCREEN#Negative}
+Mình thấy màn hình trung bình,{SCREEN#Neutral}
+Cá nhân mình thấy màn hình 6 inch,{SCREEN#Neutral}
+Công nhận màn hiển thị bình thường,{SCREEN#Neutral}
+Mình thấy màn nét,{SCREEN#Positive}
+Cá nhân mình thấy màn đẹp,{SCREEN#Positive}
+Công nhận màn hình nét,{SCREEN#Positive}
+Mình thấy khâu tư vấn kém,{SER&ACC#Negative}
+Cá nhân mình thấy dịch vụ thiếu nhiệt tình,{SER&ACC#Negative}
+Công nhận bảo hành chậm,{SER&ACC#Negative}
+Mình thấy bảo hành tạm được,{SER&ACC#Neutral}
+Cá nhân mình thấy dịch vụ trung bình,{SER&ACC#Neutral}
+Công nhận khâu tư vấn trung bình,{SER&ACC#Neutral}
+Mình thấy dịch vụ nhanh,{SER&ACC#Positive}
+Cá nhân mình thấy bảo hành tận tâm,{SER&ACC#Positive}
+Công nhận nhân viên chu đáo,{SER&ACC#Positive}
+Mình thấy bộ nhớ ít,{STORAGE#Negative}
+Cá nhân mình thấy bộ nhớ hẹp,{STORAGE#Negative}
+Công nhận dung lượng lưu trữ nhanh đầy,{STORAGE#Negative}
+Mình thấy bộ nhớ trong 64 gb,{STORAGE#Neutral}
+Cá nhân mình thấy bộ nhớ bình thường,{STORAGE#Neutral}
+Công nhận bộ nhớ 256 gb,{STORAGE#Neutral}
+Mình thấy dung lượng lưu trữ đủ dùng,{STORAGE#Positive}
+Cá nhân mình thấy dung lượng lưu trữ đủ dùng,{STORAGE#Positive}
+Công nhận bộ nhớ trong nhiều,{STORAGE#Positive}

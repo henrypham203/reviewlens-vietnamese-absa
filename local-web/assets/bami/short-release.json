@@ -1,0 +1,11 @@
+{
+  "sha256": "0106bac69c7de9e87b1f27dcbefa8f4865650162ba7577a387dcaff58d98e723",
+  "parent": "57e3939e6ef78845327da6d001b864313f2eb32e18c58a470ac878fff5998bec",
+  "parts": {
+    "study-worker.mjs": "a3d8c1389d29d2b220dacd05e842b72bb1a25aa4fcb99ed275aaf46476400c1a",
+    "release.json": "1d7aa77754bae3af690117fca86b04c8a073968c2e9e97150e76960857b11d8f",
+    "short-reviews.mjs": "05832ea05f8ca026567b224f89891c79b6c76fd3b2b0b9264372654d6ce569aa",
+    "short-head.json": "e85f1b9c13ff62fa3c0d14c4be51b8a123850d7047d177fb21152688508db261",
+    "short-lexicon.json": "5dbeecef37300cb9fcc4369b1ca69b3b33d5303e4a0f949dff965a4464d2e9ab"
+  }
+}
