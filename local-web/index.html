@@ -12,9 +12,9 @@
 </script>
 <script defer src="./assets/csv.js">
 </script>
-<script defer src="./assets/bami-client.js?v=short1">
+<script defer src="./assets/bami-client.js?v=slang21">
 </script>
-<script defer src="./assets/batch.js?v=bami20">
+<script defer src="./assets/batch.js?v=slang21">
 </script>
 <script defer src="./assets/insights.js"></script>
 <script defer src="./assets/studio.js?v=short1">
@@ -225,7 +225,7 @@
 <label>Chọn tệp CSV<input class="form-control" id="batch-file" type="file" accept=".csv,text/csv">
 </label>
 <label>Mô hình phân tích<select class="form-select" id="batch-engine">
-<option value="short-hybrid">BamiBERT v2.0</option>
+<option value="short-hybrid">BamiBERT v2.1</option>
 <option value="cpu">TF-IDF Logistic · trong trình duyệt</option>
 </select>
 </label>
@@ -256,7 +256,7 @@
 <p>Mỗi dòng một bình luận. Bản mặc định nhận diện các mẫu câu ngắn đã gán nhãn và phân tích các câu còn lại bằng BamiBERT.</p>
 </div>
 <label>Mô hình <select class="form-select" id="engine">
-<option value="short-hybrid">BamiBERT v2.0</option>
+<option value="short-hybrid">BamiBERT v2.1</option>
 <option value="cpu">TF-IDF Logistic · CPU</option>
 </select>
 </label>
@@ -285,6 +285,7 @@
 <tr><th>PhoBERT (Checkpoint 3)</th><td>54,83%</td><td>57,02%</td></tr>
 <tr><th>BamiBERT Specialist</th><td>62,47%</td><td>64,99%</td></tr>
 <tr><th>BamiBERT v2.0</th><td><strong>62,47%</strong></td><td><strong>65,01%</strong></td></tr>
+<tr><th>BamiBERT v2.1</th><td>62,48%</td><td>65,01%</td></tr>
 </tbody>
 </table>
 </div>

@@ -1,3 +1,5 @@
+import {slangLabels} from '../../local-web/assets/bami/slang.mjs';
+import {shortLabels} from '../../local-web/assets/bami/short-reviews.mjs';
 // Run from the repository root with Node 22+; no network or third-party packages.
 import fs from 'node:fs/promises';
 import vm from 'node:vm';
@@ -27,10 +29,12 @@ async function csv(path){
   return rows.filter(r=>r.length===keys.length).map(r=>Object.fromEntries(keys.map((k,i)=>[k,r[i]])));
 }
 function equal(a,b){return a.every((v,i)=>v===b[i]);}
-// Only <=12 words can take a new route. All longer reviews run the unchanged model.
+const lex=JSON.parse(await fs.readFile(base+'short-lexicon.json','utf8'));
+const ordinary=text=>shortLabels(text,lex,release.aspects);
+// Above the original 12-word gate only a complete slang match can change a row.
 for(const split of ['Dev','Test']){
   const rows=await csv('dataset-v1/original/'+split+'.csv');
-  const candidates=rows.filter(r=>r.comment.trim().split(/\s+/u).length<=12);
+  const candidates=rows.filter(r=>r.comment.trim().split(/\s+/u).length<=12 || slangLabels(r.comment,release.aspects,ordinary));
   const old=await predict(candidates.map(r=>r.comment),'web-bami');
   const fresh=await predict(candidates.map(r=>r.comment),'short-hybrid');
   const counts=await csv(base+split.toLowerCase()+'-pairs.csv');
