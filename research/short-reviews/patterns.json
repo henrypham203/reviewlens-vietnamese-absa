@@ -1,0 +1,62 @@
+{
+  "BATTERY": {
+    "subjects": "pin|cục pin|thời lượng pin",
+    "Positive": "trâu|bền|dùng lâu|lâu hết|khỏe|khoẻ|ổn|tốt|không tụt nhanh|dùng cả ngày|lâu tụt|không yếu",
+    "Negative": "yếu|tụt nhanh|hụt nhanh|nhanh hết|mau hết|tệ|kém|chai|tụt như nước|hao nhanh|không trâu|không bền|không tốt",
+    "Neutral": "bình thường|trung bình|tạm|tạm được|5000 mah|4500 mah"
+  },
+  "CAMERA": {
+    "subjects": "camera|cam|máy ảnh|camera trước|camera sau|cam trước|cam sau",
+    "Positive": "chụp đẹp|chụp rõ|nét|đẹp|chụp nét|lấy nét nhanh|không mờ|chụp sáng|chụp tốt",
+    "Negative": "chụp xấu|xấu|mờ|chụp mờ|chụp nhòe|nhiễu|lấy nét chậm|chụp tệ|không nét|không đẹp",
+    "Neutral": "bình thường|trung bình|tạm được|tạm|48 mp|50 mp"
+  },
+  "DESIGN": {
+    "subjects": "thiết kế|ngoại hình|kiểu dáng|vẻ ngoài|mặt lưng",
+    "Positive": "đẹp|sang|bắt mắt|đẹp mắt|xịn|gọn|sang trọng|đẹp thật",
+    "Negative": "xấu|thô|xấu quá|quê|cục mịch|kém sang|không đẹp|xấu xí",
+    "Neutral": "bình thường|trung bình|tạm được|màu xanh|màu đen"
+  },
+  "FEATURES": {
+    "subjects": "wifi|wi-fi|sóng wifi|bluetooth|vân tay",
+    "Positive": "tốt|ổn định|nhạy|ổn|mạnh|không lỗi",
+    "Negative": "yếu|lỗi|chập chờn|tệ|kém|hay lỗi|không ổn định",
+    "Neutral": "bình thường|tạm được|trung bình"
+  },
+  "GENERAL": {
+    "subjects": "điện thoại|chiếc điện thoại|máy|sản phẩm|đt|con máy",
+    "Positive": "tốt|ổn|đáng mua|tuyệt|ngon|ưng ý|xịn|khá ổn|tuyệt vời|không tệ",
+    "Negative": "tệ|dở|kém|tồi|chán|quá tệ|thất vọng|không tốt|không đáng mua|không ổn",
+    "Neutral": "bình thường|trung bình|tạm|tạm được"
+  },
+  "PERFORMANCE": {
+    "subjects": "hiệu năng|máy chạy|máy chơi game|điện thoại chạy|máy xử lý",
+    "Positive": "mượt|nhanh|ổn định|tốt|không lag|mạnh|mượt mà|không giật",
+    "Negative": "lag|giật|chậm|đơ|yếu|nóng|hay đơ|không mượt|giật lag",
+    "Neutral": "bình thường|trung bình|tạm được"
+  },
+  "PRICE": {
+    "subjects": "giá|giá bán|mức giá|giá máy",
+    "Positive": "rẻ|hợp lý|hời|mềm|phải chăng|tốt|ổn|không đắt",
+    "Negative": "đắt|mắc|cao quá|chát|vô lý|không hợp lý|đắt đỏ",
+    "Neutral": "bình thường|tầm trung|trung bình|5 triệu|7 triệu"
+  },
+  "SCREEN": {
+    "subjects": "màn hình|màn|màn hiển thị",
+    "Positive": "đẹp|sáng|nét|rõ|sắc nét|rực rỡ|không bị ám màu",
+    "Negative": "xấu|tối|mờ|ám vàng|sọc|bị sọc|nhòe|không sắc nét",
+    "Neutral": "bình thường|trung bình|tạm được|6 inch|60 hz"
+  },
+  "SER&ACC": {
+    "subjects": "dịch vụ|nhân viên|khâu tư vấn|bảo hành",
+    "Positive": "tốt|ổn|nhiệt tình|chu đáo|tận tâm|nhanh",
+    "Negative": "tệ|kém|chậm|thiếu nhiệt tình|không tốt|qua loa",
+    "Neutral": "bình thường|trung bình|tạm được"
+  },
+  "STORAGE": {
+    "subjects": "bộ nhớ|dung lượng lưu trữ|bộ nhớ trong",
+    "Positive": "rộng|nhiều|dư dả|thoải mái|lớn|đủ dùng",
+    "Negative": "ít|hẹp|thiếu|nhỏ|nhanh đầy|không đủ",
+    "Neutral": "bình thường|trung bình|64 gb|128 gb|256 gb"
+  }
+}

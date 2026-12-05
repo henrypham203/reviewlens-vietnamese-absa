@@ -1,0 +1,49 @@
+BATTERY+|Pin rất trâu!
+BATTERY-|Pin hơi yếu.
+BATTERY0|Pin này bình thường.
+CAMERA+|CAMERA chụp đẹp quá!
+CAMERA-|Camera chụp xấu thật.
+CAMERA0|Cam này 48 MP.
+DESIGN+|Điện thoại này đẹp lắm.
+DESIGN0|Mặt lưng này màu xanh.
+FEATURES+|Wi-fi rất ổn định
+FEATURES-|Bluetooth hơi chập chờn
+FEATURES0|Vân tay này tạm được
+GENERAL+|ĐT này đáng mua thật
+GENERAL-|Điện thoại này rất tệ.
+GENERAL0|Chiếc điện thoại này bình thường
+PERFORMANCE+|Máy chạy rất mượt
+PERFORMANCE-|Hiệu năng hơi yếu
+PERFORMANCE0|Hiệu năng này trung bình
+PRICE+|Giá bán này hợp lý
+PRICE-|Giá máy hơi mắc
+PRICE0|Giá này 5 triệu
+SCREEN+|Màn hiển thị rất nét
+SCREEN-|Màn này bị sọc
+SCREEN0|Màn hình này 60 Hz
+SER&ACC+|Nhân viên rất nhiệt tình
+SER&ACC-|Dịch vụ hơi chậm
+SER&ACC0|Bảo hành này bình thường
+STORAGE+|Bộ nhớ này dư dả
+STORAGE-|Bộ nhớ trong hơi ít
+STORAGE0|Bộ nhớ này 128 GB
+BATTERY+,CAMERA-|Pin trâu nhưng camera hơi mờ
+PERFORMANCE-,PRICE+|Máy lag, giá rẻ
+DESIGN+,GENERAL-|Thiết kế đẹp mà máy tệ
+SCREEN-,BATTERY-|Màn bị sọc và pin mau hết
+CAMERA-,PRICE-|Cam ko nét, giá khá chát
+GENERAL+|dt này ko tệ
+BATTERY-|Pin xài cái vèo đã hết
+CAMERA-|Chụp đêm bệt hết
+GENERAL-|Chán con này ghê
+PERFORMANCE-|Lướt tí là khựng
+SCREEN-|Nắng lên chẳng thấy màn
+PRICE-|Mức này hơi đau ví
+DESIGN+|Nhìn ngoài xinh phết
+SER&ACC+|Bạn bán hàng dễ thương
+FEATURES-|Mở khoá tay mãi mới ăn
+STORAGE-|Mới lưu tí đã đầy
+NONE|Máy nào vậy?
+NONE|Pin có trâu không?
+NONE|Camera chụp đẹp không?
+NONE|Có bán màu tím không?

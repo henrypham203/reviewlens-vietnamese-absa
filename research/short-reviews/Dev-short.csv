@@ -1,0 +1,1539 @@
+comment,label
+pin trâu thật,{BATTERY#Positive}
+pin bền thiệt,{BATTERY#Positive}
+pin này dùng lâu,{BATTERY#Positive}
+pin này lâu hết,{BATTERY#Positive}
+pin khỏe thật,{BATTERY#Positive}
+pin khoẻ quá,{BATTERY#Positive}
+pin ổn thật,{BATTERY#Positive}
+pin này tốt,{BATTERY#Positive}
+pin không tụt nhanh thật,{BATTERY#Positive}
+pin dùng cả ngày thiệt,{BATTERY#Positive}
+pin lâu tụt thật,{BATTERY#Positive}
+pin không yếu thật,{BATTERY#Positive}
+pin yếu quá,{BATTERY#Negative}
+pin tụt nhanh thật,{BATTERY#Negative}
+pin hụt nhanh thật,{BATTERY#Negative}
+pin nhanh hết quá,{BATTERY#Negative}
+pin mau hết thiệt,{BATTERY#Negative}
+pin này tệ,{BATTERY#Negative}
+pin kém thật,{BATTERY#Negative}
+pin chai thật,{BATTERY#Negative}
+pin tụt như nước thiệt,{BATTERY#Negative}
+pin hao nhanh thiệt,{BATTERY#Negative}
+pin không trâu quá,{BATTERY#Negative}
+pin không bền thiệt,{BATTERY#Negative}
+pin không tốt thật,{BATTERY#Negative}
+pin này trung bình,{BATTERY#Neutral}
+pin này tạm,{BATTERY#Neutral}
+pin này tạm được,{BATTERY#Neutral}
+pin này 5000 mah,{BATTERY#Neutral}
+pin này 4500 mah,{BATTERY#Neutral}
+cục pin này trâu,{BATTERY#Positive}
+cục pin này bền,{BATTERY#Positive}
+cục pin dùng lâu thật,{BATTERY#Positive}
+cục pin lâu hết thật,{BATTERY#Positive}
+cục pin khỏe quá,{BATTERY#Positive}
+cục pin này khoẻ,{BATTERY#Positive}
+cục pin ổn quá,{BATTERY#Positive}
+cục pin tốt quá,{BATTERY#Positive}
+cục pin không tụt nhanh quá,{BATTERY#Positive}
+cục pin này dùng cả ngày,{BATTERY#Positive}
+cục pin này lâu tụt,{BATTERY#Positive}
+cục pin này không yếu,{BATTERY#Positive}
+cục pin yếu quá,{BATTERY#Negative}
+cục pin tụt nhanh thiệt,{BATTERY#Negative}
+cục pin hụt nhanh thật,{BATTERY#Negative}
+cục pin nhanh hết thiệt,{BATTERY#Negative}
+cục pin này mau hết,{BATTERY#Negative}
+cục pin tệ thiệt,{BATTERY#Negative}
+cục pin kém quá,{BATTERY#Negative}
+cục pin chai quá,{BATTERY#Negative}
+cục pin này tụt như nước,{BATTERY#Negative}
+cục pin hao nhanh thật,{BATTERY#Negative}
+cục pin không trâu quá,{BATTERY#Negative}
+cục pin này không bền,{BATTERY#Negative}
+cục pin không tốt thiệt,{BATTERY#Negative}
+cục pin này bình thường,{BATTERY#Neutral}
+cục pin này trung bình,{BATTERY#Neutral}
+cục pin này tạm,{BATTERY#Neutral}
+cục pin này tạm được,{BATTERY#Neutral}
+cục pin này 5000 mah,{BATTERY#Neutral}
+cục pin này 4500 mah,{BATTERY#Neutral}
+thời lượng pin trâu thật,{BATTERY#Positive}
+thời lượng pin này bền,{BATTERY#Positive}
+thời lượng pin dùng lâu thiệt,{BATTERY#Positive}
+thời lượng pin lâu hết thiệt,{BATTERY#Positive}
+thời lượng pin khỏe thật,{BATTERY#Positive}
+thời lượng pin này khoẻ,{BATTERY#Positive}
+thời lượng pin ổn thiệt,{BATTERY#Positive}
+thời lượng pin tốt thiệt,{BATTERY#Positive}
+thời lượng pin không tụt nhanh thiệt,{BATTERY#Positive}
+thời lượng pin này dùng cả ngày,{BATTERY#Positive}
+thời lượng pin này lâu tụt,{BATTERY#Positive}
+thời lượng pin không yếu thiệt,{BATTERY#Positive}
+thời lượng pin yếu quá,{BATTERY#Negative}
+thời lượng pin tụt nhanh thật,{BATTERY#Negative}
+thời lượng pin này hụt nhanh,{BATTERY#Negative}
+thời lượng pin này nhanh hết,{BATTERY#Negative}
+thời lượng pin mau hết thật,{BATTERY#Negative}
+thời lượng pin tệ thật,{BATTERY#Negative}
+thời lượng pin này kém,{BATTERY#Negative}
+thời lượng pin chai thật,{BATTERY#Negative}
+thời lượng pin tụt như nước thật,{BATTERY#Negative}
+thời lượng pin hao nhanh thiệt,{BATTERY#Negative}
+thời lượng pin không trâu quá,{BATTERY#Negative}
+thời lượng pin này không bền,{BATTERY#Negative}
+thời lượng pin không tốt thiệt,{BATTERY#Negative}
+thời lượng pin này bình thường,{BATTERY#Neutral}
+thời lượng pin này trung bình,{BATTERY#Neutral}
+thời lượng pin này tạm,{BATTERY#Neutral}
+thời lượng pin này tạm được,{BATTERY#Neutral}
+thời lượng pin này 5000 mah,{BATTERY#Neutral}
+thời lượng pin này 4500 mah,{BATTERY#Neutral}
+camera chụp đẹp thiệt,{CAMERA#Positive}
+camera này chụp rõ,{CAMERA#Positive}
+camera nét thiệt,{CAMERA#Positive}
+camera này đẹp,{CAMERA#Positive}
+camera này chụp nét,{CAMERA#Positive}
+camera này lấy nét nhanh,{CAMERA#Positive}
+camera không mờ thật,{CAMERA#Positive}
+camera chụp sáng thật,{CAMERA#Positive}
+camera chụp tốt thật,{CAMERA#Positive}
+camera chụp xấu thiệt,{CAMERA#Negative}
+camera xấu thiệt,{CAMERA#Negative}
+camera mờ thiệt,{CAMERA#Negative}
+camera chụp mờ quá,{CAMERA#Negative}
+camera này chụp nhòe,{CAMERA#Negative}
+camera này nhiễu,{CAMERA#Negative}
+camera lấy nét chậm quá,{CAMERA#Negative}
+camera chụp tệ thiệt,{CAMERA#Negative}
+camera không nét quá,{CAMERA#Negative}
+camera này không đẹp,{CAMERA#Negative}
+camera này bình thường,{CAMERA#Neutral}
+camera này trung bình,{CAMERA#Neutral}
+camera này tạm được,{CAMERA#Neutral}
+camera này tạm,{CAMERA#Neutral}
+camera này 48 mp,{CAMERA#Neutral}
+camera này 50 mp,{CAMERA#Neutral}
+cam chụp đẹp thật,{CAMERA#Positive}
+cam này chụp rõ,{CAMERA#Positive}
+cam này nét,{CAMERA#Positive}
+cam đẹp thiệt,{CAMERA#Positive}
+cam chụp nét thiệt,{CAMERA#Positive}
+cam lấy nét nhanh thiệt,{CAMERA#Positive}
+cam không mờ thiệt,{CAMERA#Positive}
+cam chụp sáng thiệt,{CAMERA#Positive}
+cam chụp tốt thiệt,{CAMERA#Positive}
+cam chụp xấu quá,{CAMERA#Negative}
+cam xấu thiệt,{CAMERA#Negative}
+cam mờ quá,{CAMERA#Negative}
+cam này chụp mờ,{CAMERA#Negative}
+cam này chụp nhòe,{CAMERA#Negative}
+cam nhiễu thật,{CAMERA#Negative}
+cam lấy nét chậm thật,{CAMERA#Negative}
+cam chụp tệ thật,{CAMERA#Negative}
+cam này không nét,{CAMERA#Negative}
+cam này không đẹp,{CAMERA#Negative}
+cam này bình thường,{CAMERA#Neutral}
+cam này trung bình,{CAMERA#Neutral}
+cam này tạm được,{CAMERA#Neutral}
+cam này tạm,{CAMERA#Neutral}
+cam này 50 mp,{CAMERA#Neutral}
+máy ảnh chụp đẹp thiệt,{CAMERA#Positive}
+máy ảnh chụp rõ thiệt,{CAMERA#Positive}
+máy ảnh nét thật,{CAMERA#Positive}
+máy ảnh đẹp thật,{CAMERA#Positive}
+máy ảnh chụp nét thật,{CAMERA#Positive}
+máy ảnh lấy nét nhanh thiệt,{CAMERA#Positive}
+máy ảnh không mờ thật,{CAMERA#Positive}
+máy ảnh này chụp sáng,{CAMERA#Positive}
+máy ảnh chụp tốt quá,{CAMERA#Positive}
+máy ảnh chụp xấu thiệt,{CAMERA#Negative}
+máy ảnh xấu thật,{CAMERA#Negative}
+máy ảnh mờ quá,{CAMERA#Negative}
+máy ảnh này chụp mờ,{CAMERA#Negative}
+máy ảnh này chụp nhòe,{CAMERA#Negative}
+máy ảnh này nhiễu,{CAMERA#Negative}
+máy ảnh lấy nét chậm quá,{CAMERA#Negative}
+máy ảnh chụp tệ thật,{CAMERA#Negative}
+máy ảnh không nét quá,{CAMERA#Negative}
+máy ảnh không đẹp thiệt,{CAMERA#Negative}
+máy ảnh này bình thường,{CAMERA#Neutral}
+máy ảnh này trung bình,{CAMERA#Neutral}
+máy ảnh này tạm được,{CAMERA#Neutral}
+máy ảnh này tạm,{CAMERA#Neutral}
+máy ảnh này 48 mp,{CAMERA#Neutral}
+máy ảnh này 50 mp,{CAMERA#Neutral}
+camera trước chụp đẹp quá,{CAMERA#Positive}
+camera trước chụp rõ thật,{CAMERA#Positive}
+camera trước này nét,{CAMERA#Positive}
+camera trước đẹp quá,{CAMERA#Positive}
+camera trước chụp nét quá,{CAMERA#Positive}
+camera trước này lấy nét nhanh,{CAMERA#Positive}
+camera trước không mờ thiệt,{CAMERA#Positive}
+camera trước chụp sáng thật,{CAMERA#Positive}
+camera trước này chụp tốt,{CAMERA#Positive}
+camera trước chụp xấu quá,{CAMERA#Negative}
+camera trước xấu thật,{CAMERA#Negative}
+camera trước này mờ,{CAMERA#Negative}
+camera trước này chụp mờ,{CAMERA#Negative}
+camera trước này chụp nhòe,{CAMERA#Negative}
+camera trước này nhiễu,{CAMERA#Negative}
+camera trước này lấy nét chậm,{CAMERA#Negative}
+camera trước chụp tệ quá,{CAMERA#Negative}
+camera trước không nét thiệt,{CAMERA#Negative}
+camera trước không đẹp thật,{CAMERA#Negative}
+camera trước này bình thường,{CAMERA#Neutral}
+camera trước này trung bình,{CAMERA#Neutral}
+camera trước này tạm được,{CAMERA#Neutral}
+camera trước này tạm,{CAMERA#Neutral}
+camera trước này 48 mp,{CAMERA#Neutral}
+camera trước này 50 mp,{CAMERA#Neutral}
+camera sau chụp đẹp thật,{CAMERA#Positive}
+camera sau chụp rõ thật,{CAMERA#Positive}
+camera sau nét quá,{CAMERA#Positive}
+camera sau này đẹp,{CAMERA#Positive}
+camera sau chụp nét quá,{CAMERA#Positive}
+camera sau lấy nét nhanh thiệt,{CAMERA#Positive}
+camera sau này không mờ,{CAMERA#Positive}
+camera sau chụp sáng quá,{CAMERA#Positive}
+camera sau chụp tốt thiệt,{CAMERA#Positive}
+camera sau này chụp xấu,{CAMERA#Negative}
+camera sau xấu thiệt,{CAMERA#Negative}
+camera sau mờ quá,{CAMERA#Negative}
+camera sau chụp mờ thật,{CAMERA#Negative}
+camera sau chụp nhòe quá,{CAMERA#Negative}
+camera sau nhiễu thật,{CAMERA#Negative}
+camera sau lấy nét chậm thật,{CAMERA#Negative}
+camera sau chụp tệ thật,{CAMERA#Negative}
+camera sau không nét quá,{CAMERA#Negative}
+camera sau không đẹp thiệt,{CAMERA#Negative}
+camera sau này bình thường,{CAMERA#Neutral}
+camera sau này trung bình,{CAMERA#Neutral}
+camera sau này tạm được,{CAMERA#Neutral}
+camera sau này tạm,{CAMERA#Neutral}
+camera sau này 48 mp,{CAMERA#Neutral}
+camera sau này 50 mp,{CAMERA#Neutral}
+cam trước chụp đẹp thiệt,{CAMERA#Positive}
+cam trước này chụp rõ,{CAMERA#Positive}
+cam trước nét thiệt,{CAMERA#Positive}
+cam trước đẹp thật,{CAMERA#Positive}
+cam trước chụp nét quá,{CAMERA#Positive}
+cam trước lấy nét nhanh thật,{CAMERA#Positive}
+cam trước không mờ thiệt,{CAMERA#Positive}
+cam trước chụp sáng thiệt,{CAMERA#Positive}
+cam trước chụp tốt quá,{CAMERA#Positive}
+cam trước này chụp xấu,{CAMERA#Negative}
+cam trước xấu thật,{CAMERA#Negative}
+cam trước này mờ,{CAMERA#Negative}
+cam trước chụp mờ quá,{CAMERA#Negative}
+cam trước chụp nhòe quá,{CAMERA#Negative}
+cam trước nhiễu quá,{CAMERA#Negative}
+cam trước lấy nét chậm thiệt,{CAMERA#Negative}
+cam trước chụp tệ quá,{CAMERA#Negative}
+cam trước không nét thật,{CAMERA#Negative}
+cam trước không đẹp thiệt,{CAMERA#Negative}
+cam trước này bình thường,{CAMERA#Neutral}
+cam trước này trung bình,{CAMERA#Neutral}
+cam trước này tạm được,{CAMERA#Neutral}
+cam trước này tạm,{CAMERA#Neutral}
+cam trước này 48 mp,{CAMERA#Neutral}
+cam trước này 50 mp,{CAMERA#Neutral}
+cam sau này chụp đẹp,{CAMERA#Positive}
+cam sau chụp rõ thiệt,{CAMERA#Positive}
+cam sau nét thật,{CAMERA#Positive}
+cam sau đẹp thật,{CAMERA#Positive}
+cam sau này chụp nét,{CAMERA#Positive}
+cam sau này lấy nét nhanh,{CAMERA#Positive}
+cam sau không mờ quá,{CAMERA#Positive}
+cam sau này chụp sáng,{CAMERA#Positive}
+cam sau chụp tốt thiệt,{CAMERA#Positive}
+cam sau này chụp xấu,{CAMERA#Negative}
+cam sau xấu thiệt,{CAMERA#Negative}
+cam sau mờ thiệt,{CAMERA#Negative}
+cam sau chụp mờ quá,{CAMERA#Negative}
+cam sau này chụp nhòe,{CAMERA#Negative}
+cam sau nhiễu quá,{CAMERA#Negative}
+cam sau này lấy nét chậm,{CAMERA#Negative}
+cam sau chụp tệ thật,{CAMERA#Negative}
+cam sau không nét thật,{CAMERA#Negative}
+cam sau không đẹp thiệt,{CAMERA#Negative}
+cam sau này bình thường,{CAMERA#Neutral}
+cam sau này trung bình,{CAMERA#Neutral}
+cam sau này tạm được,{CAMERA#Neutral}
+cam sau này tạm,{CAMERA#Neutral}
+cam sau này 48 mp,{CAMERA#Neutral}
+cam sau này 50 mp,{CAMERA#Neutral}
+thiết kế này sang,{DESIGN#Positive}
+thiết kế bắt mắt quá,{DESIGN#Positive}
+thiết kế đẹp mắt thật,{DESIGN#Positive}
+thiết kế xịn quá,{DESIGN#Positive}
+thiết kế gọn quá,{DESIGN#Positive}
+thiết kế này sang trọng,{DESIGN#Positive}
+thiết kế đẹp thật thật,{DESIGN#Positive}
+thiết kế xấu thiệt,{DESIGN#Negative}
+thiết kế thô thiệt,{DESIGN#Negative}
+thiết kế xấu quá thiệt,{DESIGN#Negative}
+thiết kế quê thiệt,{DESIGN#Negative}
+thiết kế cục mịch thiệt,{DESIGN#Negative}
+thiết kế kém sang quá,{DESIGN#Negative}
+thiết kế không đẹp quá,{DESIGN#Negative}
+thiết kế xấu xí thật,{DESIGN#Negative}
+thiết kế này bình thường,{DESIGN#Neutral}
+thiết kế này trung bình,{DESIGN#Neutral}
+thiết kế này tạm được,{DESIGN#Neutral}
+thiết kế này màu xanh,{DESIGN#Neutral}
+thiết kế này màu đen,{DESIGN#Neutral}
+ngoại hình đẹp quá,{DESIGN#Positive}
+ngoại hình sang thật,{DESIGN#Positive}
+ngoại hình bắt mắt thật,{DESIGN#Positive}
+ngoại hình đẹp mắt thật,{DESIGN#Positive}
+ngoại hình này xịn,{DESIGN#Positive}
+ngoại hình này gọn,{DESIGN#Positive}
+ngoại hình sang trọng thiệt,{DESIGN#Positive}
+ngoại hình đẹp thật quá,{DESIGN#Positive}
+ngoại hình thô thật,{DESIGN#Negative}
+ngoại hình xấu quá thật,{DESIGN#Negative}
+ngoại hình quê quá,{DESIGN#Negative}
+ngoại hình cục mịch thật,{DESIGN#Negative}
+ngoại hình kém sang thiệt,{DESIGN#Negative}
+ngoại hình không đẹp quá,{DESIGN#Negative}
+ngoại hình xấu xí thật,{DESIGN#Negative}
+ngoại hình này bình thường,{DESIGN#Neutral}
+ngoại hình này trung bình,{DESIGN#Neutral}
+ngoại hình này tạm được,{DESIGN#Neutral}
+ngoại hình này màu xanh,{DESIGN#Neutral}
+ngoại hình này màu đen,{DESIGN#Neutral}
+kiểu dáng này đẹp,{DESIGN#Positive}
+kiểu dáng này sang,{DESIGN#Positive}
+kiểu dáng bắt mắt thật,{DESIGN#Positive}
+kiểu dáng đẹp mắt thiệt,{DESIGN#Positive}
+kiểu dáng xịn thiệt,{DESIGN#Positive}
+kiểu dáng này gọn,{DESIGN#Positive}
+kiểu dáng sang trọng thật,{DESIGN#Positive}
+kiểu dáng đẹp thật thiệt,{DESIGN#Positive}
+kiểu dáng thô thật,{DESIGN#Negative}
+kiểu dáng xấu quá thật,{DESIGN#Negative}
+kiểu dáng này quê,{DESIGN#Negative}
+kiểu dáng này cục mịch,{DESIGN#Negative}
+kiểu dáng kém sang quá,{DESIGN#Negative}
+kiểu dáng không đẹp quá,{DESIGN#Negative}
+kiểu dáng xấu xí thiệt,{DESIGN#Negative}
+kiểu dáng này bình thường,{DESIGN#Neutral}
+kiểu dáng này trung bình,{DESIGN#Neutral}
+kiểu dáng này tạm được,{DESIGN#Neutral}
+kiểu dáng này màu xanh,{DESIGN#Neutral}
+kiểu dáng này màu đen,{DESIGN#Neutral}
+vẻ ngoài sang quá,{DESIGN#Positive}
+vẻ ngoài bắt mắt quá,{DESIGN#Positive}
+vẻ ngoài đẹp mắt thật,{DESIGN#Positive}
+vẻ ngoài này xịn,{DESIGN#Positive}
+vẻ ngoài gọn thật,{DESIGN#Positive}
+vẻ ngoài sang trọng quá,{DESIGN#Positive}
+vẻ ngoài đẹp thật quá,{DESIGN#Positive}
+vẻ ngoài xấu thiệt,{DESIGN#Negative}
+vẻ ngoài này thô,{DESIGN#Negative}
+vẻ ngoài này xấu quá,{DESIGN#Negative}
+vẻ ngoài quê thiệt,{DESIGN#Negative}
+vẻ ngoài cục mịch thiệt,{DESIGN#Negative}
+vẻ ngoài kém sang thật,{DESIGN#Negative}
+vẻ ngoài không đẹp thật,{DESIGN#Negative}
+vẻ ngoài này xấu xí,{DESIGN#Negative}
+vẻ ngoài này bình thường,{DESIGN#Neutral}
+vẻ ngoài này trung bình,{DESIGN#Neutral}
+vẻ ngoài này tạm được,{DESIGN#Neutral}
+vẻ ngoài này màu xanh,{DESIGN#Neutral}
+vẻ ngoài này màu đen,{DESIGN#Neutral}
+mặt lưng sang quá,{DESIGN#Positive}
+mặt lưng bắt mắt thật,{DESIGN#Positive}
+mặt lưng đẹp mắt thiệt,{DESIGN#Positive}
+mặt lưng xịn thật,{DESIGN#Positive}
+mặt lưng này gọn,{DESIGN#Positive}
+mặt lưng sang trọng thật,{DESIGN#Positive}
+mặt lưng này đẹp thật,{DESIGN#Positive}
+mặt lưng xấu thiệt,{DESIGN#Negative}
+mặt lưng thô thiệt,{DESIGN#Negative}
+mặt lưng xấu quá quá,{DESIGN#Negative}
+mặt lưng quê thiệt,{DESIGN#Negative}
+mặt lưng cục mịch quá,{DESIGN#Negative}
+mặt lưng này kém sang,{DESIGN#Negative}
+mặt lưng không đẹp thật,{DESIGN#Negative}
+mặt lưng xấu xí quá,{DESIGN#Negative}
+mặt lưng này bình thường,{DESIGN#Neutral}
+mặt lưng này trung bình,{DESIGN#Neutral}
+mặt lưng này tạm được,{DESIGN#Neutral}
+mặt lưng này màu đen,{DESIGN#Neutral}
+wifi tốt quá,{FEATURES#Positive}
+wifi ổn định thật,{FEATURES#Positive}
+wifi nhạy thiệt,{FEATURES#Positive}
+wifi ổn thiệt,{FEATURES#Positive}
+wifi mạnh thiệt,{FEATURES#Positive}
+wifi không lỗi thiệt,{FEATURES#Positive}
+wifi yếu thiệt,{FEATURES#Negative}
+wifi này lỗi,{FEATURES#Negative}
+wifi chập chờn thật,{FEATURES#Negative}
+wifi tệ thiệt,{FEATURES#Negative}
+wifi kém thiệt,{FEATURES#Negative}
+wifi hay lỗi thật,{FEATURES#Negative}
+wifi này không ổn định,{FEATURES#Negative}
+wifi này bình thường,{FEATURES#Neutral}
+wifi này tạm được,{FEATURES#Neutral}
+wifi này trung bình,{FEATURES#Neutral}
+wi-fi tốt thật,{FEATURES#Positive}
+wi-fi ổn định thật,{FEATURES#Positive}
+wi-fi nhạy quá,{FEATURES#Positive}
+wi-fi ổn thật,{FEATURES#Positive}
+wi-fi mạnh quá,{FEATURES#Positive}
+wi-fi không lỗi thật,{FEATURES#Positive}
+wi-fi yếu thật,{FEATURES#Negative}
+wi-fi lỗi thật,{FEATURES#Negative}
+wi-fi chập chờn quá,{FEATURES#Negative}
+wi-fi tệ thiệt,{FEATURES#Negative}
+wi-fi kém thiệt,{FEATURES#Negative}
+wi-fi hay lỗi thiệt,{FEATURES#Negative}
+wi-fi không ổn định quá,{FEATURES#Negative}
+wi-fi này bình thường,{FEATURES#Neutral}
+wi-fi này tạm được,{FEATURES#Neutral}
+wi-fi này trung bình,{FEATURES#Neutral}
+sóng wifi này tốt,{FEATURES#Positive}
+sóng wifi ổn định quá,{FEATURES#Positive}
+sóng wifi nhạy quá,{FEATURES#Positive}
+sóng wifi này ổn,{FEATURES#Positive}
+sóng wifi mạnh thật,{FEATURES#Positive}
+sóng wifi không lỗi thiệt,{FEATURES#Positive}
+sóng wifi yếu quá,{FEATURES#Negative}
+sóng wifi lỗi thật,{FEATURES#Negative}
+sóng wifi này chập chờn,{FEATURES#Negative}
+sóng wifi tệ quá,{FEATURES#Negative}
+sóng wifi kém thật,{FEATURES#Negative}
+sóng wifi hay lỗi quá,{FEATURES#Negative}
+sóng wifi không ổn định thật,{FEATURES#Negative}
+sóng wifi này bình thường,{FEATURES#Neutral}
+sóng wifi này tạm được,{FEATURES#Neutral}
+sóng wifi này trung bình,{FEATURES#Neutral}
+bluetooth tốt thiệt,{FEATURES#Positive}
+bluetooth ổn định quá,{FEATURES#Positive}
+bluetooth nhạy quá,{FEATURES#Positive}
+bluetooth ổn thật,{FEATURES#Positive}
+bluetooth mạnh quá,{FEATURES#Positive}
+bluetooth không lỗi thiệt,{FEATURES#Positive}
+bluetooth này yếu,{FEATURES#Negative}
+bluetooth lỗi thiệt,{FEATURES#Negative}
+bluetooth chập chờn thiệt,{FEATURES#Negative}
+bluetooth này tệ,{FEATURES#Negative}
+bluetooth này kém,{FEATURES#Negative}
+bluetooth hay lỗi thật,{FEATURES#Negative}
+bluetooth không ổn định thật,{FEATURES#Negative}
+bluetooth này bình thường,{FEATURES#Neutral}
+bluetooth này tạm được,{FEATURES#Neutral}
+bluetooth này trung bình,{FEATURES#Neutral}
+vân tay tốt quá,{FEATURES#Positive}
+vân tay ổn định thiệt,{FEATURES#Positive}
+vân tay nhạy quá,{FEATURES#Positive}
+vân tay ổn quá,{FEATURES#Positive}
+vân tay mạnh quá,{FEATURES#Positive}
+vân tay này không lỗi,{FEATURES#Positive}
+vân tay yếu thật,{FEATURES#Negative}
+vân tay lỗi quá,{FEATURES#Negative}
+vân tay chập chờn thiệt,{FEATURES#Negative}
+vân tay tệ quá,{FEATURES#Negative}
+vân tay kém thiệt,{FEATURES#Negative}
+vân tay hay lỗi thiệt,{FEATURES#Negative}
+vân tay không ổn định thật,{FEATURES#Negative}
+vân tay này bình thường,{FEATURES#Neutral}
+vân tay này trung bình,{FEATURES#Neutral}
+điện thoại tốt quá,{GENERAL#Positive}
+điện thoại này ổn,{GENERAL#Positive}
+điện thoại này đáng mua,{GENERAL#Positive}
+điện thoại này tuyệt,{GENERAL#Positive}
+điện thoại ngon thiệt,{GENERAL#Positive}
+điện thoại ưng ý quá,{GENERAL#Positive}
+điện thoại xịn thật,{GENERAL#Positive}
+điện thoại khá ổn thật,{GENERAL#Positive}
+điện thoại tuyệt vời quá,{GENERAL#Positive}
+điện thoại không tệ thật,{GENERAL#Positive}
+điện thoại tệ quá,{GENERAL#Negative}
+điện thoại dở quá,{GENERAL#Negative}
+điện thoại này kém,{GENERAL#Negative}
+điện thoại tồi quá,{GENERAL#Negative}
+điện thoại chán thiệt,{GENERAL#Negative}
+điện thoại quá tệ thiệt,{GENERAL#Negative}
+điện thoại thất vọng quá,{GENERAL#Negative}
+điện thoại không tốt thật,{GENERAL#Negative}
+điện thoại này không đáng mua,{GENERAL#Negative}
+điện thoại không ổn quá,{GENERAL#Negative}
+điện thoại này bình thường,{GENERAL#Neutral}
+điện thoại này trung bình,{GENERAL#Neutral}
+điện thoại này tạm,{GENERAL#Neutral}
+điện thoại này tạm được,{GENERAL#Neutral}
+chiếc điện thoại tốt quá,{GENERAL#Positive}
+chiếc điện thoại ổn quá,{GENERAL#Positive}
+chiếc điện thoại đáng mua thật,{GENERAL#Positive}
+chiếc điện thoại này tuyệt,{GENERAL#Positive}
+chiếc điện thoại ngon thật,{GENERAL#Positive}
+chiếc điện thoại ưng ý thiệt,{GENERAL#Positive}
+chiếc điện thoại xịn thật,{GENERAL#Positive}
+chiếc điện thoại khá ổn quá,{GENERAL#Positive}
+chiếc điện thoại tuyệt vời quá,{GENERAL#Positive}
+chiếc điện thoại này không tệ,{GENERAL#Positive}
+chiếc điện thoại tệ thiệt,{GENERAL#Negative}
+chiếc điện thoại dở thật,{GENERAL#Negative}
+chiếc điện thoại kém quá,{GENERAL#Negative}
+chiếc điện thoại tồi quá,{GENERAL#Negative}
+chiếc điện thoại chán thiệt,{GENERAL#Negative}
+chiếc điện thoại quá tệ thiệt,{GENERAL#Negative}
+chiếc điện thoại này thất vọng,{GENERAL#Negative}
+chiếc điện thoại không tốt thật,{GENERAL#Negative}
+chiếc điện thoại không đáng mua thật,{GENERAL#Negative}
+chiếc điện thoại không ổn quá,{GENERAL#Negative}
+chiếc điện thoại này trung bình,{GENERAL#Neutral}
+chiếc điện thoại này tạm,{GENERAL#Neutral}
+chiếc điện thoại này tạm được,{GENERAL#Neutral}
+máy tốt thiệt,{GENERAL#Positive}
+máy ổn thật,{GENERAL#Positive}
+máy đáng mua thật,{GENERAL#Positive}
+máy tuyệt thật,{GENERAL#Positive}
+máy ngon thiệt,{GENERAL#Positive}
+máy ưng ý thiệt,{GENERAL#Positive}
+máy này xịn,{GENERAL#Positive}
+máy này khá ổn,{GENERAL#Positive}
+máy tuyệt vời quá,{GENERAL#Positive}
+máy này không tệ,{GENERAL#Positive}
+máy tệ quá,{GENERAL#Negative}
+máy dở quá,{GENERAL#Negative}
+máy kém thật,{GENERAL#Negative}
+máy tồi thiệt,{GENERAL#Negative}
+máy này chán,{GENERAL#Negative}
+máy quá tệ quá,{GENERAL#Negative}
+máy này thất vọng,{GENERAL#Negative}
+máy không tốt thật,{GENERAL#Negative}
+máy không đáng mua thật,{GENERAL#Negative}
+máy không ổn thiệt,{GENERAL#Negative}
+máy này bình thường,{GENERAL#Neutral}
+máy này trung bình,{GENERAL#Neutral}
+máy này tạm,{GENERAL#Neutral}
+máy này tạm được,{GENERAL#Neutral}
+sản phẩm tốt thiệt,{GENERAL#Positive}
+sản phẩm ổn thật,{GENERAL#Positive}
+sản phẩm đáng mua thật,{GENERAL#Positive}
+sản phẩm này tuyệt,{GENERAL#Positive}
+sản phẩm ngon quá,{GENERAL#Positive}
+sản phẩm này ưng ý,{GENERAL#Positive}
+sản phẩm xịn thiệt,{GENERAL#Positive}
+sản phẩm khá ổn quá,{GENERAL#Positive}
+sản phẩm này không tệ,{GENERAL#Positive}
+sản phẩm tệ thiệt,{GENERAL#Negative}
+sản phẩm dở thiệt,{GENERAL#Negative}
+sản phẩm kém thật,{GENERAL#Negative}
+sản phẩm tồi thiệt,{GENERAL#Negative}
+sản phẩm chán thật,{GENERAL#Negative}
+sản phẩm quá tệ thiệt,{GENERAL#Negative}
+sản phẩm này thất vọng,{GENERAL#Negative}
+sản phẩm này không tốt,{GENERAL#Negative}
+sản phẩm không đáng mua thiệt,{GENERAL#Negative}
+sản phẩm không ổn quá,{GENERAL#Negative}
+sản phẩm này bình thường,{GENERAL#Neutral}
+sản phẩm này trung bình,{GENERAL#Neutral}
+sản phẩm này tạm,{GENERAL#Neutral}
+sản phẩm này tạm được,{GENERAL#Neutral}
+đt này tốt,{GENERAL#Positive}
+đt ổn thật,{GENERAL#Positive}
+đt đáng mua quá,{GENERAL#Positive}
+đt tuyệt thiệt,{GENERAL#Positive}
+đt ngon quá,{GENERAL#Positive}
+đt ưng ý thiệt,{GENERAL#Positive}
+đt xịn quá,{GENERAL#Positive}
+đt khá ổn thiệt,{GENERAL#Positive}
+đt tuyệt vời thiệt,{GENERAL#Positive}
+đt không tệ quá,{GENERAL#Positive}
+đt tệ thiệt,{GENERAL#Negative}
+đt dở thiệt,{GENERAL#Negative}
+đt kém thật,{GENERAL#Negative}
+đt tồi thiệt,{GENERAL#Negative}
+đt chán thiệt,{GENERAL#Negative}
+đt quá tệ quá,{GENERAL#Negative}
+đt thất vọng thật,{GENERAL#Negative}
+đt không tốt thiệt,{GENERAL#Negative}
+đt không đáng mua thiệt,{GENERAL#Negative}
+đt này không ổn,{GENERAL#Negative}
+đt này bình thường,{GENERAL#Neutral}
+đt này trung bình,{GENERAL#Neutral}
+đt này tạm,{GENERAL#Neutral}
+đt này tạm được,{GENERAL#Neutral}
+con máy tốt thật,{GENERAL#Positive}
+con máy ổn thiệt,{GENERAL#Positive}
+con máy đáng mua thật,{GENERAL#Positive}
+con máy tuyệt thiệt,{GENERAL#Positive}
+con máy này ngon,{GENERAL#Positive}
+con máy ưng ý quá,{GENERAL#Positive}
+con máy xịn thiệt,{GENERAL#Positive}
+con máy khá ổn thiệt,{GENERAL#Positive}
+con máy tuyệt vời thật,{GENERAL#Positive}
+con máy không tệ quá,{GENERAL#Positive}
+con máy tệ quá,{GENERAL#Negative}
+con máy dở thiệt,{GENERAL#Negative}
+con máy này kém,{GENERAL#Negative}
+con máy tồi quá,{GENERAL#Negative}
+con máy chán quá,{GENERAL#Negative}
+con máy quá tệ thiệt,{GENERAL#Negative}
+con máy thất vọng thiệt,{GENERAL#Negative}
+con máy không tốt thiệt,{GENERAL#Negative}
+con máy này không đáng mua,{GENERAL#Negative}
+con máy không ổn quá,{GENERAL#Negative}
+con máy này bình thường,{GENERAL#Neutral}
+con máy này trung bình,{GENERAL#Neutral}
+con máy này tạm,{GENERAL#Neutral}
+con máy này tạm được,{GENERAL#Neutral}
+hiệu năng mượt quá,{PERFORMANCE#Positive}
+hiệu năng nhanh thiệt,{PERFORMANCE#Positive}
+hiệu năng này ổn định,{PERFORMANCE#Positive}
+hiệu năng tốt thật,{PERFORMANCE#Positive}
+hiệu năng này không lag,{PERFORMANCE#Positive}
+hiệu năng mạnh thật,{PERFORMANCE#Positive}
+hiệu năng mượt mà thiệt,{PERFORMANCE#Positive}
+hiệu năng không giật thật,{PERFORMANCE#Positive}
+hiệu năng lag thiệt,{PERFORMANCE#Negative}
+hiệu năng giật quá,{PERFORMANCE#Negative}
+hiệu năng chậm thật,{PERFORMANCE#Negative}
+hiệu năng đơ thiệt,{PERFORMANCE#Negative}
+hiệu năng yếu quá,{PERFORMANCE#Negative}
+hiệu năng nóng thiệt,{PERFORMANCE#Negative}
+hiệu năng hay đơ quá,{PERFORMANCE#Negative}
+hiệu năng này không mượt,{PERFORMANCE#Negative}
+hiệu năng này giật lag,{PERFORMANCE#Negative}
+hiệu năng này bình thường,{PERFORMANCE#Neutral}
+hiệu năng này tạm được,{PERFORMANCE#Neutral}
+máy chạy mượt thiệt,{PERFORMANCE#Positive}
+máy chạy nhanh quá,{PERFORMANCE#Positive}
+máy chạy ổn định quá,{PERFORMANCE#Positive}
+máy chạy tốt thật,{PERFORMANCE#Positive}
+máy chạy này không lag,{PERFORMANCE#Positive}
+máy chạy mạnh thiệt,{PERFORMANCE#Positive}
+máy chạy mượt mà quá,{PERFORMANCE#Positive}
+máy chạy không giật quá,{PERFORMANCE#Positive}
+máy chạy này lag,{PERFORMANCE#Negative}
+máy chạy giật thật,{PERFORMANCE#Negative}
+máy chạy chậm thiệt,{PERFORMANCE#Negative}
+máy chạy này đơ,{PERFORMANCE#Negative}
+máy chạy yếu thiệt,{PERFORMANCE#Negative}
+máy chạy nóng thật,{PERFORMANCE#Negative}
+máy chạy hay đơ thật,{PERFORMANCE#Negative}
+máy chạy không mượt quá,{PERFORMANCE#Negative}
+máy chạy này giật lag,{PERFORMANCE#Negative}
+máy chạy này bình thường,{PERFORMANCE#Neutral}
+máy chạy này trung bình,{PERFORMANCE#Neutral}
+máy chạy này tạm được,{PERFORMANCE#Neutral}
+máy chơi game này mượt,{PERFORMANCE#Positive}
+máy chơi game nhanh quá,{PERFORMANCE#Positive}
+máy chơi game ổn định quá,{PERFORMANCE#Positive}
+máy chơi game tốt thật,{PERFORMANCE#Positive}
+máy chơi game này không lag,{PERFORMANCE#Positive}
+máy chơi game này mạnh,{PERFORMANCE#Positive}
+máy chơi game mượt mà quá,{PERFORMANCE#Positive}
+máy chơi game này không giật,{PERFORMANCE#Positive}
+máy chơi game lag thật,{PERFORMANCE#Negative}
+máy chơi game giật thiệt,{PERFORMANCE#Negative}
+máy chơi game này chậm,{PERFORMANCE#Negative}
+máy chơi game đơ quá,{PERFORMANCE#Negative}
+máy chơi game yếu thiệt,{PERFORMANCE#Negative}
+máy chơi game này nóng,{PERFORMANCE#Negative}
+máy chơi game này hay đơ,{PERFORMANCE#Negative}
+máy chơi game không mượt quá,{PERFORMANCE#Negative}
+máy chơi game này giật lag,{PERFORMANCE#Negative}
+máy chơi game này bình thường,{PERFORMANCE#Neutral}
+máy chơi game này trung bình,{PERFORMANCE#Neutral}
+máy chơi game này tạm được,{PERFORMANCE#Neutral}
+điện thoại chạy mượt quá,{PERFORMANCE#Positive}
+điện thoại chạy nhanh thiệt,{PERFORMANCE#Positive}
+điện thoại chạy ổn định thật,{PERFORMANCE#Positive}
+điện thoại chạy tốt thiệt,{PERFORMANCE#Positive}
+điện thoại chạy không lag thiệt,{PERFORMANCE#Positive}
+điện thoại chạy mạnh thật,{PERFORMANCE#Positive}
+điện thoại chạy mượt mà thiệt,{PERFORMANCE#Positive}
+điện thoại chạy không giật thật,{PERFORMANCE#Positive}
+điện thoại chạy lag thật,{PERFORMANCE#Negative}
+điện thoại chạy này giật,{PERFORMANCE#Negative}
+điện thoại chạy chậm thiệt,{PERFORMANCE#Negative}
+điện thoại chạy đơ quá,{PERFORMANCE#Negative}
+điện thoại chạy yếu quá,{PERFORMANCE#Negative}
+điện thoại chạy nóng thật,{PERFORMANCE#Negative}
+điện thoại chạy hay đơ quá,{PERFORMANCE#Negative}
+điện thoại chạy không mượt thật,{PERFORMANCE#Negative}
+điện thoại chạy giật lag quá,{PERFORMANCE#Negative}
+điện thoại chạy này bình thường,{PERFORMANCE#Neutral}
+điện thoại chạy này trung bình,{PERFORMANCE#Neutral}
+điện thoại chạy này tạm được,{PERFORMANCE#Neutral}
+máy xử lý mượt thật,{PERFORMANCE#Positive}
+máy xử lý nhanh thiệt,{PERFORMANCE#Positive}
+máy xử lý này ổn định,{PERFORMANCE#Positive}
+máy xử lý này tốt,{PERFORMANCE#Positive}
+máy xử lý không lag thiệt,{PERFORMANCE#Positive}
+máy xử lý mạnh thật,{PERFORMANCE#Positive}
+máy xử lý này mượt mà,{PERFORMANCE#Positive}
+máy xử lý không giật thiệt,{PERFORMANCE#Positive}
+máy xử lý lag quá,{PERFORMANCE#Negative}
+máy xử lý giật thiệt,{PERFORMANCE#Negative}
+máy xử lý chậm quá,{PERFORMANCE#Negative}
+máy xử lý đơ quá,{PERFORMANCE#Negative}
+máy xử lý yếu quá,{PERFORMANCE#Negative}
+máy xử lý nóng thiệt,{PERFORMANCE#Negative}
+máy xử lý này hay đơ,{PERFORMANCE#Negative}
+máy xử lý không mượt quá,{PERFORMANCE#Negative}
+máy xử lý này giật lag,{PERFORMANCE#Negative}
+máy xử lý này bình thường,{PERFORMANCE#Neutral}
+máy xử lý này trung bình,{PERFORMANCE#Neutral}
+máy xử lý này tạm được,{PERFORMANCE#Neutral}
+giá này rẻ,{PRICE#Positive}
+giá hợp lý thiệt,{PRICE#Positive}
+giá hời thật,{PRICE#Positive}
+giá mềm thật,{PRICE#Positive}
+giá phải chăng quá,{PRICE#Positive}
+giá này tốt,{PRICE#Positive}
+giá ổn quá,{PRICE#Positive}
+giá này không đắt,{PRICE#Positive}
+giá đắt thiệt,{PRICE#Negative}
+giá này mắc,{PRICE#Negative}
+giá cao quá quá,{PRICE#Negative}
+giá chát thiệt,{PRICE#Negative}
+giá vô lý thiệt,{PRICE#Negative}
+giá không hợp lý quá,{PRICE#Negative}
+giá đắt đỏ quá,{PRICE#Negative}
+giá này bình thường,{PRICE#Neutral}
+giá này tầm trung,{PRICE#Neutral}
+giá này trung bình,{PRICE#Neutral}
+giá này 7 triệu,{PRICE#Neutral}
+giá bán rẻ quá,{PRICE#Positive}
+giá bán hợp lý quá,{PRICE#Positive}
+giá bán này hời,{PRICE#Positive}
+giá bán mềm thiệt,{PRICE#Positive}
+giá bán này phải chăng,{PRICE#Positive}
+giá bán tốt thiệt,{PRICE#Positive}
+giá bán ổn quá,{PRICE#Positive}
+giá bán không đắt quá,{PRICE#Positive}
+giá bán đắt quá,{PRICE#Negative}
+giá bán này mắc,{PRICE#Negative}
+giá bán cao quá thiệt,{PRICE#Negative}
+giá bán này chát,{PRICE#Negative}
+giá bán này vô lý,{PRICE#Negative}
+giá bán không hợp lý thiệt,{PRICE#Negative}
+giá bán đắt đỏ quá,{PRICE#Negative}
+giá bán này bình thường,{PRICE#Neutral}
+giá bán này tầm trung,{PRICE#Neutral}
+giá bán này trung bình,{PRICE#Neutral}
+giá bán này 5 triệu,{PRICE#Neutral}
+giá bán này 7 triệu,{PRICE#Neutral}
+mức giá rẻ thiệt,{PRICE#Positive}
+mức giá hợp lý quá,{PRICE#Positive}
+mức giá hời thật,{PRICE#Positive}
+mức giá mềm quá,{PRICE#Positive}
+mức giá phải chăng quá,{PRICE#Positive}
+mức giá tốt thật,{PRICE#Positive}
+mức giá ổn quá,{PRICE#Positive}
+mức giá này không đắt,{PRICE#Positive}
+mức giá này đắt,{PRICE#Negative}
+mức giá mắc thật,{PRICE#Negative}
+mức giá cao quá quá,{PRICE#Negative}
+mức giá chát quá,{PRICE#Negative}
+mức giá vô lý quá,{PRICE#Negative}
+mức giá không hợp lý thật,{PRICE#Negative}
+mức giá đắt đỏ thiệt,{PRICE#Negative}
+mức giá này bình thường,{PRICE#Neutral}
+mức giá này tầm trung,{PRICE#Neutral}
+mức giá này trung bình,{PRICE#Neutral}
+mức giá này 5 triệu,{PRICE#Neutral}
+mức giá này 7 triệu,{PRICE#Neutral}
+giá máy rẻ thật,{PRICE#Positive}
+giá máy hợp lý thật,{PRICE#Positive}
+giá máy này hời,{PRICE#Positive}
+giá máy này mềm,{PRICE#Positive}
+giá máy phải chăng thiệt,{PRICE#Positive}
+giá máy tốt thật,{PRICE#Positive}
+giá máy ổn thiệt,{PRICE#Positive}
+giá máy không đắt thiệt,{PRICE#Positive}
+giá máy đắt thật,{PRICE#Negative}
+giá máy mắc thật,{PRICE#Negative}
+giá máy cao quá thiệt,{PRICE#Negative}
+giá máy chát quá,{PRICE#Negative}
+giá máy vô lý quá,{PRICE#Negative}
+giá máy không hợp lý thật,{PRICE#Negative}
+giá máy đắt đỏ thật,{PRICE#Negative}
+giá máy này bình thường,{PRICE#Neutral}
+giá máy này tầm trung,{PRICE#Neutral}
+giá máy này trung bình,{PRICE#Neutral}
+giá máy này 5 triệu,{PRICE#Neutral}
+giá máy này 7 triệu,{PRICE#Neutral}
+màn hình đẹp thật,{SCREEN#Positive}
+màn hình sáng thiệt,{SCREEN#Positive}
+màn hình nét thiệt,{SCREEN#Positive}
+màn hình rõ quá,{SCREEN#Positive}
+màn hình sắc nét quá,{SCREEN#Positive}
+màn hình rực rỡ thiệt,{SCREEN#Positive}
+màn hình không bị ám màu thiệt,{SCREEN#Positive}
+màn hình xấu thiệt,{SCREEN#Negative}
+màn hình tối quá,{SCREEN#Negative}
+màn hình mờ thật,{SCREEN#Negative}
+màn hình này ám vàng,{SCREEN#Negative}
+màn hình sọc thật,{SCREEN#Negative}
+màn hình bị sọc thật,{SCREEN#Negative}
+màn hình này nhòe,{SCREEN#Negative}
+màn hình không sắc nét thật,{SCREEN#Negative}
+màn hình này bình thường,{SCREEN#Neutral}
+màn hình này trung bình,{SCREEN#Neutral}
+màn hình này tạm được,{SCREEN#Neutral}
+màn hình này 6 inch,{SCREEN#Neutral}
+màn đẹp thật,{SCREEN#Positive}
+màn sáng quá,{SCREEN#Positive}
+màn nét thiệt,{SCREEN#Positive}
+màn rõ thật,{SCREEN#Positive}
+màn này sắc nét,{SCREEN#Positive}
+màn rực rỡ thật,{SCREEN#Positive}
+màn không bị ám màu quá,{SCREEN#Positive}
+màn xấu thiệt,{SCREEN#Negative}
+màn này tối,{SCREEN#Negative}
+màn mờ quá,{SCREEN#Negative}
+màn ám vàng thật,{SCREEN#Negative}
+màn sọc quá,{SCREEN#Negative}
+màn bị sọc thật,{SCREEN#Negative}
+màn này nhòe,{SCREEN#Negative}
+màn này không sắc nét,{SCREEN#Negative}
+màn này bình thường,{SCREEN#Neutral}
+màn này trung bình,{SCREEN#Neutral}
+màn này tạm được,{SCREEN#Neutral}
+màn này 6 inch,{SCREEN#Neutral}
+màn này 60 hz,{SCREEN#Neutral}
+màn hiển thị này đẹp,{SCREEN#Positive}
+màn hiển thị sáng quá,{SCREEN#Positive}
+màn hiển thị nét thiệt,{SCREEN#Positive}
+màn hiển thị rõ thiệt,{SCREEN#Positive}
+màn hiển thị sắc nét quá,{SCREEN#Positive}
+màn hiển thị này rực rỡ,{SCREEN#Positive}
+màn hiển thị không bị ám màu thật,{SCREEN#Positive}
+màn hiển thị này xấu,{SCREEN#Negative}
+màn hiển thị tối quá,{SCREEN#Negative}
+màn hiển thị mờ thiệt,{SCREEN#Negative}
+màn hiển thị ám vàng thiệt,{SCREEN#Negative}
+màn hiển thị sọc thật,{SCREEN#Negative}
+màn hiển thị bị sọc thiệt,{SCREEN#Negative}
+màn hiển thị này nhòe,{SCREEN#Negative}
+màn hiển thị không sắc nét quá,{SCREEN#Negative}
+màn hiển thị này bình thường,{SCREEN#Neutral}
+màn hiển thị này trung bình,{SCREEN#Neutral}
+màn hiển thị này tạm được,{SCREEN#Neutral}
+màn hiển thị này 6 inch,{SCREEN#Neutral}
+màn hiển thị này 60 hz,{SCREEN#Neutral}
+dịch vụ tốt thật,{SER&ACC#Positive}
+dịch vụ ổn thiệt,{SER&ACC#Positive}
+dịch vụ nhiệt tình thiệt,{SER&ACC#Positive}
+dịch vụ này chu đáo,{SER&ACC#Positive}
+dịch vụ tận tâm thiệt,{SER&ACC#Positive}
+dịch vụ nhanh thiệt,{SER&ACC#Positive}
+dịch vụ tệ thiệt,{SER&ACC#Negative}
+dịch vụ kém thật,{SER&ACC#Negative}
+dịch vụ này chậm,{SER&ACC#Negative}
+dịch vụ thiếu nhiệt tình quá,{SER&ACC#Negative}
+dịch vụ không tốt thật,{SER&ACC#Negative}
+dịch vụ này qua loa,{SER&ACC#Negative}
+dịch vụ này bình thường,{SER&ACC#Neutral}
+dịch vụ này trung bình,{SER&ACC#Neutral}
+dịch vụ này tạm được,{SER&ACC#Neutral}
+nhân viên này tốt,{SER&ACC#Positive}
+nhân viên ổn thật,{SER&ACC#Positive}
+nhân viên nhiệt tình thiệt,{SER&ACC#Positive}
+nhân viên chu đáo quá,{SER&ACC#Positive}
+nhân viên tận tâm thật,{SER&ACC#Positive}
+nhân viên nhanh thiệt,{SER&ACC#Positive}
+nhân viên tệ thật,{SER&ACC#Negative}
+nhân viên này kém,{SER&ACC#Negative}
+nhân viên chậm quá,{SER&ACC#Negative}
+nhân viên thiếu nhiệt tình thiệt,{SER&ACC#Negative}
+nhân viên không tốt quá,{SER&ACC#Negative}
+nhân viên qua loa quá,{SER&ACC#Negative}
+nhân viên này bình thường,{SER&ACC#Neutral}
+nhân viên này trung bình,{SER&ACC#Neutral}
+nhân viên này tạm được,{SER&ACC#Neutral}
+khâu tư vấn tốt thiệt,{SER&ACC#Positive}
+khâu tư vấn ổn thiệt,{SER&ACC#Positive}
+khâu tư vấn nhiệt tình thiệt,{SER&ACC#Positive}
+khâu tư vấn chu đáo thiệt,{SER&ACC#Positive}
+khâu tư vấn tận tâm thiệt,{SER&ACC#Positive}
+khâu tư vấn nhanh quá,{SER&ACC#Positive}
+khâu tư vấn tệ quá,{SER&ACC#Negative}
+khâu tư vấn này kém,{SER&ACC#Negative}
+khâu tư vấn chậm thiệt,{SER&ACC#Negative}
+khâu tư vấn thiếu nhiệt tình thiệt,{SER&ACC#Negative}
+khâu tư vấn này không tốt,{SER&ACC#Negative}
+khâu tư vấn qua loa quá,{SER&ACC#Negative}
+khâu tư vấn này bình thường,{SER&ACC#Neutral}
+khâu tư vấn này trung bình,{SER&ACC#Neutral}
+khâu tư vấn này tạm được,{SER&ACC#Neutral}
+bảo hành này tốt,{SER&ACC#Positive}
+bảo hành này ổn,{SER&ACC#Positive}
+bảo hành nhiệt tình thật,{SER&ACC#Positive}
+bảo hành chu đáo thật,{SER&ACC#Positive}
+bảo hành tận tâm quá,{SER&ACC#Positive}
+bảo hành nhanh thật,{SER&ACC#Positive}
+bảo hành này tệ,{SER&ACC#Negative}
+bảo hành kém quá,{SER&ACC#Negative}
+bảo hành chậm thật,{SER&ACC#Negative}
+bảo hành thiếu nhiệt tình thật,{SER&ACC#Negative}
+bảo hành không tốt quá,{SER&ACC#Negative}
+bảo hành qua loa thật,{SER&ACC#Negative}
+bảo hành này trung bình,{SER&ACC#Neutral}
+bảo hành này tạm được,{SER&ACC#Neutral}
+bộ nhớ rộng thật,{STORAGE#Positive}
+bộ nhớ nhiều thật,{STORAGE#Positive}
+bộ nhớ dư dả thật,{STORAGE#Positive}
+bộ nhớ thoải mái thiệt,{STORAGE#Positive}
+bộ nhớ lớn thiệt,{STORAGE#Positive}
+bộ nhớ đủ dùng thật,{STORAGE#Positive}
+bộ nhớ ít quá,{STORAGE#Negative}
+bộ nhớ hẹp thật,{STORAGE#Negative}
+bộ nhớ thiếu thật,{STORAGE#Negative}
+bộ nhớ này nhỏ,{STORAGE#Negative}
+bộ nhớ này nhanh đầy,{STORAGE#Negative}
+bộ nhớ không đủ thiệt,{STORAGE#Negative}
+bộ nhớ này bình thường,{STORAGE#Neutral}
+bộ nhớ này trung bình,{STORAGE#Neutral}
+bộ nhớ này 64 gb,{STORAGE#Neutral}
+bộ nhớ này 256 gb,{STORAGE#Neutral}
+dung lượng lưu trữ này rộng,{STORAGE#Positive}
+dung lượng lưu trữ nhiều thật,{STORAGE#Positive}
+dung lượng lưu trữ này dư dả,{STORAGE#Positive}
+dung lượng lưu trữ thoải mái quá,{STORAGE#Positive}
+dung lượng lưu trữ lớn quá,{STORAGE#Positive}
+dung lượng lưu trữ đủ dùng thật,{STORAGE#Positive}
+dung lượng lưu trữ ít thật,{STORAGE#Negative}
+dung lượng lưu trữ hẹp quá,{STORAGE#Negative}
+dung lượng lưu trữ thiếu quá,{STORAGE#Negative}
+dung lượng lưu trữ này nhỏ,{STORAGE#Negative}
+dung lượng lưu trữ nhanh đầy quá,{STORAGE#Negative}
+dung lượng lưu trữ không đủ quá,{STORAGE#Negative}
+dung lượng lưu trữ này bình thường,{STORAGE#Neutral}
+dung lượng lưu trữ này trung bình,{STORAGE#Neutral}
+dung lượng lưu trữ này 64 gb,{STORAGE#Neutral}
+dung lượng lưu trữ này 128 gb,{STORAGE#Neutral}
+dung lượng lưu trữ này 256 gb,{STORAGE#Neutral}
+bộ nhớ trong rộng thật,{STORAGE#Positive}
+bộ nhớ trong nhiều thiệt,{STORAGE#Positive}
+bộ nhớ trong dư dả thật,{STORAGE#Positive}
+bộ nhớ trong thoải mái thiệt,{STORAGE#Positive}
+bộ nhớ trong lớn quá,{STORAGE#Positive}
+bộ nhớ trong đủ dùng thật,{STORAGE#Positive}
+bộ nhớ trong này ít,{STORAGE#Negative}
+bộ nhớ trong hẹp quá,{STORAGE#Negative}
+bộ nhớ trong thiếu thật,{STORAGE#Negative}
+bộ nhớ trong nhỏ quá,{STORAGE#Negative}
+bộ nhớ trong nhanh đầy thật,{STORAGE#Negative}
+bộ nhớ trong không đủ thật,{STORAGE#Negative}
+bộ nhớ trong này bình thường,{STORAGE#Neutral}
+bộ nhớ trong này trung bình,{STORAGE#Neutral}
+bộ nhớ trong này 64 gb,{STORAGE#Neutral}
+bộ nhớ trong này 128 gb,{STORAGE#Neutral}
+bộ nhớ trong này 256 gb,{STORAGE#Neutral}
+điện thoại đẹp thật,{DESIGN#Positive}
+điện thoại sang thiệt,{DESIGN#Positive}
+điện thoại đẹp mắt quá,{DESIGN#Positive}
+điện thoại xấu quá,{DESIGN#Negative}
+điện thoại xấu xí thật,{DESIGN#Negative}
+điện thoại không đẹp thật,{DESIGN#Negative}
+điện thoại mượt thiệt,{PERFORMANCE#Positive}
+điện thoại không lag quá,{PERFORMANCE#Positive}
+điện thoại lag thiệt,{PERFORMANCE#Negative}
+điện thoại giật thiệt,{PERFORMANCE#Negative}
+điện thoại đơ thật,{PERFORMANCE#Negative}
+chiếc điện thoại này đẹp,{DESIGN#Positive}
+chiếc điện thoại sang thật,{DESIGN#Positive}
+chiếc điện thoại này đẹp mắt,{DESIGN#Positive}
+chiếc điện thoại xấu quá,{DESIGN#Negative}
+chiếc điện thoại xấu xí thiệt,{DESIGN#Negative}
+chiếc điện thoại không đẹp thiệt,{DESIGN#Negative}
+chiếc điện thoại mượt thật,{PERFORMANCE#Positive}
+chiếc điện thoại không lag thiệt,{PERFORMANCE#Positive}
+chiếc điện thoại này lag,{PERFORMANCE#Negative}
+chiếc điện thoại giật thiệt,{PERFORMANCE#Negative}
+chiếc điện thoại này đơ,{PERFORMANCE#Negative}
+máy đẹp thật,{DESIGN#Positive}
+máy sang thật,{DESIGN#Positive}
+máy đẹp mắt thiệt,{DESIGN#Positive}
+máy xấu thiệt,{DESIGN#Negative}
+máy xấu xí quá,{DESIGN#Negative}
+máy không đẹp thiệt,{DESIGN#Negative}
+máy này mượt,{PERFORMANCE#Positive}
+máy không lag thật,{PERFORMANCE#Positive}
+máy lag thật,{PERFORMANCE#Negative}
+máy giật thiệt,{PERFORMANCE#Negative}
+máy này đơ,{PERFORMANCE#Negative}
+sản phẩm đẹp quá,{DESIGN#Positive}
+sản phẩm này sang,{DESIGN#Positive}
+sản phẩm đẹp mắt thiệt,{DESIGN#Positive}
+sản phẩm này xấu,{DESIGN#Negative}
+sản phẩm này xấu xí,{DESIGN#Negative}
+sản phẩm không đẹp thiệt,{DESIGN#Negative}
+sản phẩm mượt thiệt,{PERFORMANCE#Positive}
+sản phẩm không lag thật,{PERFORMANCE#Positive}
+sản phẩm lag quá,{PERFORMANCE#Negative}
+sản phẩm giật thật,{PERFORMANCE#Negative}
+sản phẩm đơ thật,{PERFORMANCE#Negative}
+đt này đẹp,{DESIGN#Positive}
+đt này sang,{DESIGN#Positive}
+đt đẹp mắt thật,{DESIGN#Positive}
+đt xấu thật,{DESIGN#Negative}
+đt xấu xí thiệt,{DESIGN#Negative}
+đt không đẹp quá,{DESIGN#Negative}
+đt mượt quá,{PERFORMANCE#Positive}
+đt không lag thiệt,{PERFORMANCE#Positive}
+đt lag quá,{PERFORMANCE#Negative}
+đt giật quá,{PERFORMANCE#Negative}
+đt đơ thiệt,{PERFORMANCE#Negative}
+con máy này đẹp,{DESIGN#Positive}
+con máy sang thiệt,{DESIGN#Positive}
+con máy này đẹp mắt,{DESIGN#Positive}
+con máy xấu thật,{DESIGN#Negative}
+con máy này xấu xí,{DESIGN#Negative}
+con máy này không đẹp,{DESIGN#Negative}
+con máy mượt quá,{PERFORMANCE#Positive}
+con máy không lag quá,{PERFORMANCE#Positive}
+con máy này lag,{PERFORMANCE#Negative}
+con máy này giật,{PERFORMANCE#Negative}
+con máy này đơ,{PERFORMANCE#Negative}
+thời lượng pin chai nhưng cam đẹp,{BATTERY#Negative};{CAMERA#Positive}
+pin lâu hết nhưng máy ảnh trung bình,{BATTERY#Positive};{CAMERA#Neutral}
+cục pin trâu nhưng máy ảnh chụp sáng,{BATTERY#Positive};{CAMERA#Positive}
+pin tệ nhưng cam chụp rõ,{BATTERY#Negative};{CAMERA#Positive}
+thời lượng pin không tốt nhưng cam trước nhiễu,{BATTERY#Negative};{CAMERA#Negative}
+pin không yếu nhưng cam sau chụp rõ,{BATTERY#Positive};{CAMERA#Positive}
+cục pin không bền nhưng thiết kế xấu,{BATTERY#Negative};{DESIGN#Negative}
+pin lâu hết nhưng ngoại hình bắt mắt,{BATTERY#Positive};{DESIGN#Positive}
+pin tạm nhưng kiểu dáng trung bình,{BATTERY#Neutral};{DESIGN#Neutral}
+thời lượng pin dùng lâu nhưng thiết kế sang trọng,{BATTERY#Positive};{DESIGN#Positive}
+thời lượng pin dùng cả ngày nhưng kiểu dáng xấu,{BATTERY#Positive};{DESIGN#Negative}
+thời lượng pin 5000 mah nhưng con máy xấu xí,{BATTERY#Neutral};{DESIGN#Negative}
+cục pin không trâu nhưng wi-fi không ổn định,{BATTERY#Negative};{FEATURES#Negative}
+cục pin trung bình nhưng vân tay hay lỗi,{BATTERY#Neutral};{FEATURES#Negative}
+cục pin khỏe nhưng wifi tốt,{BATTERY#Positive};{FEATURES#Positive}
+pin tụt như nước nhưng bluetooth yếu,{BATTERY#Negative};{FEATURES#Negative}
+cục pin yếu nhưng sóng wifi ổn,{BATTERY#Negative};{FEATURES#Positive}
+pin chai nhưng wi-fi hay lỗi,{BATTERY#Negative};{FEATURES#Negative}
+cục pin yếu nhưng chiếc điện thoại đáng mua,{BATTERY#Negative};{GENERAL#Positive}
+pin không yếu nhưng đt đáng mua,{BATTERY#Positive};{GENERAL#Positive}
+pin yếu nhưng sản phẩm bình thường,{BATTERY#Negative};{GENERAL#Neutral}
+cục pin tụt nhanh nhưng máy không ổn,{BATTERY#Negative};{GENERAL#Negative}
+pin khoẻ nhưng đt tạm,{BATTERY#Positive};{GENERAL#Neutral}
+thời lượng pin ổn nhưng chiếc điện thoại khá ổn,{BATTERY#Positive};{GENERAL#Positive}
+cục pin tệ nhưng máy chạy mượt,{BATTERY#Negative};{PERFORMANCE#Positive}
+thời lượng pin không tụt nhanh nhưng điện thoại chạy không mượt,{BATTERY#Positive};{PERFORMANCE#Negative}
+thời lượng pin kém nhưng máy xử lý yếu,{BATTERY#Negative};{PERFORMANCE#Negative}
+thời lượng pin không yếu nhưng máy chơi game giật,{BATTERY#Positive};{PERFORMANCE#Negative}
+thời lượng pin tạm được nhưng hiệu năng bình thường,{BATTERY#Neutral};{PERFORMANCE#Neutral}
+pin khoẻ nhưng máy chơi game trung bình,{BATTERY#Positive};{PERFORMANCE#Neutral}
+cục pin ổn nhưng giá cao quá,{BATTERY#Positive};{PRICE#Negative}
+pin 5000 mah nhưng giá vô lý,{BATTERY#Neutral};{PRICE#Negative}
+cục pin tệ nhưng giá bán bình thường,{BATTERY#Negative};{PRICE#Neutral}
+cục pin tạm nhưng mức giá ổn,{BATTERY#Neutral};{PRICE#Positive}
+pin tụt như nước nhưng mức giá không đắt,{BATTERY#Negative};{PRICE#Positive}
+cục pin hụt nhanh nhưng giá bán ổn,{BATTERY#Negative};{PRICE#Positive}
+thời lượng pin không bền nhưng màn hình tạm được,{BATTERY#Negative};{SCREEN#Neutral}
+thời lượng pin tạm nhưng màn hiển thị 60 hz,{BATTERY#Neutral};{SCREEN#Neutral}
+thời lượng pin bình thường nhưng màn hiển thị sáng,{BATTERY#Neutral};{SCREEN#Positive}
+pin dùng cả ngày nhưng màn 6 inch,{BATTERY#Positive};{SCREEN#Neutral}
+thời lượng pin chai nhưng màn hình ám vàng,{BATTERY#Negative};{SCREEN#Negative}
+thời lượng pin ổn nhưng màn hiển thị không bị ám màu,{BATTERY#Positive};{SCREEN#Positive}
+cục pin trâu nhưng dịch vụ không tốt,{BATTERY#Positive};{SER&ACC#Negative}
+cục pin tạm được nhưng nhân viên thiếu nhiệt tình,{BATTERY#Neutral};{SER&ACC#Negative}
+cục pin lâu hết nhưng bảo hành tạm được,{BATTERY#Positive};{SER&ACC#Neutral}
+thời lượng pin chai nhưng khâu tư vấn tạm được,{BATTERY#Negative};{SER&ACC#Neutral}
+thời lượng pin dùng cả ngày nhưng dịch vụ tạm được,{BATTERY#Positive};{SER&ACC#Neutral}
+thời lượng pin bình thường nhưng nhân viên nhanh,{BATTERY#Neutral};{SER&ACC#Positive}
+pin tốt nhưng bộ nhớ 64 gb,{BATTERY#Positive};{STORAGE#Neutral}
+pin khỏe nhưng dung lượng lưu trữ thoải mái,{BATTERY#Positive};{STORAGE#Positive}
+cục pin tụt như nước nhưng dung lượng lưu trữ rộng,{BATTERY#Negative};{STORAGE#Positive}
+pin không tụt nhanh nhưng bộ nhớ trung bình,{BATTERY#Positive};{STORAGE#Neutral}
+thời lượng pin lâu tụt nhưng bộ nhớ trong không đủ,{BATTERY#Positive};{STORAGE#Negative}
+cục pin dùng cả ngày nhưng bộ nhớ trung bình,{BATTERY#Positive};{STORAGE#Neutral}
+cam sau không nét nhưng thời lượng pin bền,{CAMERA#Negative};{BATTERY#Positive}
+camera sau chụp rõ nhưng thời lượng pin tụt như nước,{CAMERA#Positive};{BATTERY#Negative}
+camera sau không nét nhưng pin kém,{CAMERA#Negative};{BATTERY#Negative}
+máy ảnh không nét nhưng pin tệ,{CAMERA#Negative};{BATTERY#Negative}
+máy ảnh chụp nhòe nhưng thời lượng pin dùng cả ngày,{CAMERA#Negative};{BATTERY#Positive}
+cam trước chụp mờ nhưng cục pin dùng lâu,{CAMERA#Negative};{BATTERY#Positive}
+cam trước 50 mp nhưng điện thoại xấu xí,{CAMERA#Neutral};{DESIGN#Negative}
+cam trước 50 mp nhưng mặt lưng tạm được,{CAMERA#Neutral};{DESIGN#Neutral}
+camera trước không nét nhưng kiểu dáng không đẹp,{CAMERA#Negative};{DESIGN#Negative}
+cam xấu nhưng đt sang,{CAMERA#Negative};{DESIGN#Positive}
+cam trước chụp rõ nhưng ngoại hình bắt mắt,{CAMERA#Positive};{DESIGN#Positive}
+camera chụp mờ nhưng ngoại hình đẹp thật,{CAMERA#Negative};{DESIGN#Positive}
+cam nhiễu nhưng wi-fi mạnh,{CAMERA#Negative};{FEATURES#Positive}
+cam sau 50 mp nhưng bluetooth yếu,{CAMERA#Neutral};{FEATURES#Negative}
+cam sau nét nhưng wifi chập chờn,{CAMERA#Positive};{FEATURES#Negative}
+camera trước 48 mp nhưng bluetooth tốt,{CAMERA#Neutral};{FEATURES#Positive}
+cam sau nét nhưng bluetooth hay lỗi,{CAMERA#Positive};{FEATURES#Negative}
+cam trước xấu nhưng sóng wifi tốt,{CAMERA#Negative};{FEATURES#Positive}
+cam trước chụp tệ nhưng điện thoại đáng mua,{CAMERA#Negative};{GENERAL#Positive}
+cam sau 50 mp nhưng chiếc điện thoại ưng ý,{CAMERA#Neutral};{GENERAL#Positive}
+cam sau 50 mp nhưng con máy không đáng mua,{CAMERA#Neutral};{GENERAL#Negative}
+máy ảnh không đẹp nhưng sản phẩm thất vọng,{CAMERA#Negative};{GENERAL#Negative}
+cam đẹp nhưng sản phẩm tuyệt,{CAMERA#Positive};{GENERAL#Positive}
+camera sau mờ nhưng chiếc điện thoại thất vọng,{CAMERA#Negative};{GENERAL#Negative}
+camera sau chụp tệ nhưng hiệu năng mượt,{CAMERA#Negative};{PERFORMANCE#Positive}
+máy ảnh không nét nhưng con máy giật,{CAMERA#Negative};{PERFORMANCE#Negative}
+cam trung bình nhưng con máy đơ,{CAMERA#Neutral};{PERFORMANCE#Negative}
+cam nét nhưng điện thoại chạy giật lag,{CAMERA#Positive};{PERFORMANCE#Negative}
+cam sau chụp nhòe nhưng con máy đơ,{CAMERA#Negative};{PERFORMANCE#Negative}
+cam sau lấy nét nhanh nhưng máy chơi game chậm,{CAMERA#Positive};{PERFORMANCE#Negative}
+cam nhiễu nhưng mức giá không đắt,{CAMERA#Negative};{PRICE#Positive}
+cam chụp tệ nhưng giá máy mắc,{CAMERA#Negative};{PRICE#Negative}
+cam trước xấu nhưng giá rẻ,{CAMERA#Negative};{PRICE#Positive}
+cam sau đẹp nhưng mức giá hợp lý,{CAMERA#Positive};{PRICE#Positive}
+cam trước chụp đẹp nhưng giá hời,{CAMERA#Positive};{PRICE#Positive}
+cam đẹp nhưng mức giá ổn,{CAMERA#Positive};{PRICE#Positive}
+camera trước đẹp nhưng màn hình bình thường,{CAMERA#Positive};{SCREEN#Neutral}
+camera nhiễu nhưng màn hình bình thường,{CAMERA#Negative};{SCREEN#Neutral}
+cam trước trung bình nhưng màn hình rực rỡ,{CAMERA#Neutral};{SCREEN#Positive}
+camera tạm được nhưng màn hiển thị không bị ám màu,{CAMERA#Neutral};{SCREEN#Positive}
+camera sau 50 mp nhưng màn hiển thị bị sọc,{CAMERA#Neutral};{SCREEN#Negative}
+camera không nét nhưng màn hiển thị tối,{CAMERA#Negative};{SCREEN#Negative}
+cam trước mờ nhưng bảo hành tận tâm,{CAMERA#Negative};{SER&ACC#Positive}
+cam chụp sáng nhưng dịch vụ chậm,{CAMERA#Positive};{SER&ACC#Negative}
+cam sau không đẹp nhưng khâu tư vấn tốt,{CAMERA#Negative};{SER&ACC#Positive}
+cam trước lấy nét chậm nhưng dịch vụ không tốt,{CAMERA#Negative};{SER&ACC#Negative}
+máy ảnh không nét nhưng khâu tư vấn chu đáo,{CAMERA#Negative};{SER&ACC#Positive}
+cam sau lấy nét nhanh nhưng nhân viên bình thường,{CAMERA#Positive};{SER&ACC#Neutral}
+máy ảnh chụp nét nhưng bộ nhớ trong rộng,{CAMERA#Positive};{STORAGE#Positive}
+máy ảnh chụp rõ nhưng bộ nhớ trong không đủ,{CAMERA#Positive};{STORAGE#Negative}
+camera trước chụp nét nhưng dung lượng lưu trữ thiếu,{CAMERA#Positive};{STORAGE#Negative}
+cam sau tạm được nhưng bộ nhớ trong hẹp,{CAMERA#Neutral};{STORAGE#Negative}
+camera trước trung bình nhưng dung lượng lưu trữ không đủ,{CAMERA#Neutral};{STORAGE#Negative}
+cam trước chụp sáng nhưng dung lượng lưu trữ không đủ,{CAMERA#Positive};{STORAGE#Negative}
+ngoại hình thô nhưng cục pin trâu,{DESIGN#Negative};{BATTERY#Positive}
+kiểu dáng xấu xí nhưng pin không tụt nhanh,{DESIGN#Negative};{BATTERY#Positive}
+mặt lưng bắt mắt nhưng pin dùng lâu,{DESIGN#Positive};{BATTERY#Positive}
+kiểu dáng bình thường nhưng thời lượng pin tụt nhanh,{DESIGN#Neutral};{BATTERY#Negative}
+kiểu dáng không đẹp nhưng pin trâu,{DESIGN#Negative};{BATTERY#Positive}
+thiết kế tạm được nhưng thời lượng pin tạm được,{DESIGN#Neutral};{BATTERY#Neutral}
+thiết kế xấu xí nhưng máy ảnh chụp tốt,{DESIGN#Negative};{CAMERA#Positive}
+thiết kế trung bình nhưng camera chụp tốt,{DESIGN#Neutral};{CAMERA#Positive}
+mặt lưng đẹp nhưng camera không đẹp,{DESIGN#Positive};{CAMERA#Negative}
+đt đẹp mắt nhưng máy ảnh xấu,{DESIGN#Positive};{CAMERA#Negative}
+vẻ ngoài xấu nhưng cam sau tạm được,{DESIGN#Negative};{CAMERA#Neutral}
+sản phẩm sang nhưng máy ảnh chụp nét,{DESIGN#Positive};{CAMERA#Positive}
+con máy xấu nhưng wi-fi tốt,{DESIGN#Negative};{FEATURES#Positive}
+máy xấu xí nhưng wi-fi trung bình,{DESIGN#Negative};{FEATURES#Neutral}
+máy xấu xí nhưng bluetooth mạnh,{DESIGN#Negative};{FEATURES#Positive}
+kiểu dáng sang trọng nhưng wifi không ổn định,{DESIGN#Positive};{FEATURES#Negative}
+ngoại hình đẹp mắt nhưng bluetooth lỗi,{DESIGN#Positive};{FEATURES#Negative}
+mặt lưng sang trọng nhưng bluetooth yếu,{DESIGN#Positive};{FEATURES#Negative}
+điện thoại đẹp nhưng con máy tốt,{DESIGN#Positive};{GENERAL#Positive}
+thiết kế kém sang nhưng chiếc điện thoại ổn,{DESIGN#Negative};{GENERAL#Positive}
+thiết kế xấu xí nhưng đt tuyệt vời,{DESIGN#Negative};{GENERAL#Positive}
+mặt lưng bắt mắt nhưng chiếc điện thoại tuyệt,{DESIGN#Positive};{GENERAL#Positive}
+vẻ ngoài đẹp nhưng máy ổn,{DESIGN#Positive};{GENERAL#Positive}
+kiểu dáng sang trọng nhưng con máy không đáng mua,{DESIGN#Positive};{GENERAL#Negative}
+chiếc điện thoại xấu nhưng máy chạy không mượt,{DESIGN#Negative};{PERFORMANCE#Negative}
+điện thoại xấu nhưng máy chơi game mượt mà,{DESIGN#Negative};{PERFORMANCE#Positive}
+vẻ ngoài xấu nhưng sản phẩm giật,{DESIGN#Negative};{PERFORMANCE#Negative}
+vẻ ngoài đẹp nhưng hiệu năng tạm được,{DESIGN#Positive};{PERFORMANCE#Neutral}
+chiếc điện thoại đẹp mắt nhưng máy chạy mạnh,{DESIGN#Positive};{PERFORMANCE#Positive}
+thiết kế cục mịch nhưng hiệu năng tốt,{DESIGN#Negative};{PERFORMANCE#Positive}
+ngoại hình bắt mắt nhưng giá bán cao quá,{DESIGN#Positive};{PRICE#Negative}
+kiểu dáng đẹp nhưng mức giá vô lý,{DESIGN#Positive};{PRICE#Negative}
+sản phẩm sang nhưng giá máy hợp lý,{DESIGN#Positive};{PRICE#Positive}
+kiểu dáng cục mịch nhưng mức giá chát,{DESIGN#Negative};{PRICE#Negative}
+thiết kế xấu xí nhưng giá bán hợp lý,{DESIGN#Negative};{PRICE#Positive}
+mặt lưng kém sang nhưng giá rẻ,{DESIGN#Negative};{PRICE#Positive}
+mặt lưng xấu xí nhưng màn hình trung bình,{DESIGN#Negative};{SCREEN#Neutral}
+chiếc điện thoại không đẹp nhưng màn hình 6 inch,{DESIGN#Negative};{SCREEN#Neutral}
+điện thoại xấu nhưng màn hiển thị sắc nét,{DESIGN#Negative};{SCREEN#Positive}
+sản phẩm sang nhưng màn hình mờ,{DESIGN#Positive};{SCREEN#Negative}
+kiểu dáng sang trọng nhưng màn hình 6 inch,{DESIGN#Positive};{SCREEN#Neutral}
+kiểu dáng kém sang nhưng màn hình rõ,{DESIGN#Negative};{SCREEN#Positive}
+con máy xấu nhưng dịch vụ chu đáo,{DESIGN#Negative};{SER&ACC#Positive}
+vẻ ngoài trung bình nhưng dịch vụ chu đáo,{DESIGN#Neutral};{SER&ACC#Positive}
+thiết kế cục mịch nhưng khâu tư vấn kém,{DESIGN#Negative};{SER&ACC#Negative}
+máy không đẹp nhưng khâu tư vấn nhiệt tình,{DESIGN#Negative};{SER&ACC#Positive}
+con máy đẹp nhưng dịch vụ không tốt,{DESIGN#Positive};{SER&ACC#Negative}
+thiết kế không đẹp nhưng khâu tư vấn nhiệt tình,{DESIGN#Negative};{SER&ACC#Positive}
+thiết kế màu đen nhưng bộ nhớ không đủ,{DESIGN#Neutral};{STORAGE#Negative}
+thiết kế trung bình nhưng bộ nhớ trong lớn,{DESIGN#Neutral};{STORAGE#Positive}
+thiết kế trung bình nhưng bộ nhớ trong nhỏ,{DESIGN#Neutral};{STORAGE#Negative}
+kiểu dáng tạm được nhưng dung lượng lưu trữ thiếu,{DESIGN#Neutral};{STORAGE#Negative}
+ngoại hình thô nhưng bộ nhớ trong dư dả,{DESIGN#Negative};{STORAGE#Positive}
+vẻ ngoài đẹp nhưng bộ nhớ trong thoải mái,{DESIGN#Positive};{STORAGE#Positive}
+vân tay không ổn định nhưng pin khoẻ,{FEATURES#Negative};{BATTERY#Positive}
+vân tay trung bình nhưng pin lâu tụt,{FEATURES#Neutral};{BATTERY#Positive}
+bluetooth không lỗi nhưng thời lượng pin không trâu,{FEATURES#Positive};{BATTERY#Negative}
+vân tay kém nhưng thời lượng pin lâu tụt,{FEATURES#Negative};{BATTERY#Positive}
+vân tay nhạy nhưng cục pin dùng cả ngày,{FEATURES#Positive};{BATTERY#Positive}
+sóng wifi ổn định nhưng pin trung bình,{FEATURES#Positive};{BATTERY#Neutral}
+sóng wifi chập chờn nhưng máy ảnh mờ,{FEATURES#Negative};{CAMERA#Negative}
+sóng wifi ổn định nhưng camera sau chụp rõ,{FEATURES#Positive};{CAMERA#Positive}
+wi-fi tốt nhưng cam sau tạm được,{FEATURES#Positive};{CAMERA#Neutral}
+sóng wifi yếu nhưng camera sau không nét,{FEATURES#Negative};{CAMERA#Negative}
+sóng wifi chập chờn nhưng camera không đẹp,{FEATURES#Negative};{CAMERA#Negative}
+wifi ổn định nhưng camera sau không nét,{FEATURES#Positive};{CAMERA#Negative}
+vân tay trung bình nhưng ngoại hình xịn,{FEATURES#Neutral};{DESIGN#Positive}
+wifi tệ nhưng con máy đẹp mắt,{FEATURES#Negative};{DESIGN#Positive}
+wi-fi hay lỗi nhưng đt đẹp,{FEATURES#Negative};{DESIGN#Positive}
+sóng wifi ổn định nhưng ngoại hình cục mịch,{FEATURES#Positive};{DESIGN#Negative}
+sóng wifi không ổn định nhưng thiết kế trung bình,{FEATURES#Negative};{DESIGN#Neutral}
+wi-fi trung bình nhưng mặt lưng xấu quá,{FEATURES#Neutral};{DESIGN#Negative}
+sóng wifi mạnh nhưng chiếc điện thoại thất vọng,{FEATURES#Positive};{GENERAL#Negative}
+bluetooth chập chờn nhưng con máy bình thường,{FEATURES#Negative};{GENERAL#Neutral}
+sóng wifi yếu nhưng con máy thất vọng,{FEATURES#Negative};{GENERAL#Negative}
+wifi ổn định nhưng con máy tạm,{FEATURES#Positive};{GENERAL#Neutral}
+sóng wifi yếu nhưng chiếc điện thoại đáng mua,{FEATURES#Negative};{GENERAL#Positive}
+wi-fi ổn định nhưng máy không ổn,{FEATURES#Positive};{GENERAL#Negative}
+wifi tạm được nhưng máy chạy không giật,{FEATURES#Neutral};{PERFORMANCE#Positive}
+vân tay yếu nhưng máy chạy tạm được,{FEATURES#Negative};{PERFORMANCE#Neutral}
+sóng wifi nhạy nhưng điện thoại chạy yếu,{FEATURES#Positive};{PERFORMANCE#Negative}
+vân tay bình thường nhưng máy chơi game nóng,{FEATURES#Neutral};{PERFORMANCE#Negative}
+sóng wifi hay lỗi nhưng máy chơi game yếu,{FEATURES#Negative};{PERFORMANCE#Negative}
+sóng wifi ổn định nhưng con máy đơ,{FEATURES#Positive};{PERFORMANCE#Negative}
+bluetooth tạm được nhưng giá bán vô lý,{FEATURES#Neutral};{PRICE#Negative}
+wifi yếu nhưng giá chát,{FEATURES#Negative};{PRICE#Negative}
+bluetooth yếu nhưng giá bán bình thường,{FEATURES#Negative};{PRICE#Neutral}
+wifi không lỗi nhưng giá rẻ,{FEATURES#Positive};{PRICE#Positive}
+sóng wifi kém nhưng giá tầm trung,{FEATURES#Negative};{PRICE#Neutral}
+sóng wifi ổn định nhưng giá bán rẻ,{FEATURES#Positive};{PRICE#Positive}
+bluetooth chập chờn nhưng màn bình thường,{FEATURES#Negative};{SCREEN#Neutral}
+bluetooth yếu nhưng màn bình thường,{FEATURES#Negative};{SCREEN#Neutral}
+wifi ổn định nhưng màn hình xấu,{FEATURES#Positive};{SCREEN#Negative}
+wifi tệ nhưng màn hiển thị trung bình,{FEATURES#Negative};{SCREEN#Neutral}
+wi-fi ổn nhưng màn không sắc nét,{FEATURES#Positive};{SCREEN#Negative}
+wifi mạnh nhưng màn hiển thị nhòe,{FEATURES#Positive};{SCREEN#Negative}
+sóng wifi trung bình nhưng khâu tư vấn kém,{FEATURES#Neutral};{SER&ACC#Negative}
+vân tay yếu nhưng dịch vụ thiếu nhiệt tình,{FEATURES#Negative};{SER&ACC#Negative}
+bluetooth lỗi nhưng dịch vụ chậm,{FEATURES#Negative};{SER&ACC#Negative}
+wifi không lỗi nhưng nhân viên tận tâm,{FEATURES#Positive};{SER&ACC#Positive}
+sóng wifi tạm được nhưng bảo hành bình thường,{FEATURES#Neutral};{SER&ACC#Neutral}
+wifi không lỗi nhưng bảo hành bình thường,{FEATURES#Positive};{SER&ACC#Neutral}
+sóng wifi bình thường nhưng bộ nhớ trung bình,{FEATURES#Neutral};{STORAGE#Neutral}
+wi-fi trung bình nhưng bộ nhớ trong thiếu,{FEATURES#Neutral};{STORAGE#Negative}
+wifi bình thường nhưng dung lượng lưu trữ đủ dùng,{FEATURES#Neutral};{STORAGE#Positive}
+vân tay lỗi nhưng dung lượng lưu trữ nhỏ,{FEATURES#Negative};{STORAGE#Negative}
+vân tay trung bình nhưng bộ nhớ trong trung bình,{FEATURES#Neutral};{STORAGE#Neutral}
+wi-fi ổn nhưng bộ nhớ 128 gb,{FEATURES#Positive};{STORAGE#Neutral}
+chiếc điện thoại không tốt nhưng pin không trâu,{GENERAL#Negative};{BATTERY#Negative}
+đt tệ nhưng pin lâu hết,{GENERAL#Negative};{BATTERY#Positive}
+chiếc điện thoại trung bình nhưng cục pin không yếu,{GENERAL#Neutral};{BATTERY#Positive}
+đt tệ nhưng thời lượng pin không bền,{GENERAL#Negative};{BATTERY#Negative}
+máy quá tệ nhưng cục pin lâu hết,{GENERAL#Negative};{BATTERY#Positive}
+chiếc điện thoại thất vọng nhưng thời lượng pin tạm,{GENERAL#Negative};{BATTERY#Neutral}
+chiếc điện thoại tuyệt nhưng camera trước tạm,{GENERAL#Positive};{CAMERA#Neutral}
+điện thoại không tệ nhưng camera sau trung bình,{GENERAL#Positive};{CAMERA#Neutral}
+máy tuyệt vời nhưng máy ảnh chụp rõ,{GENERAL#Positive};{CAMERA#Positive}
+đt tạm nhưng camera trước nhiễu,{GENERAL#Neutral};{CAMERA#Negative}
+sản phẩm xịn nhưng máy ảnh chụp tốt,{GENERAL#Positive};{CAMERA#Positive}
+máy không tệ nhưng camera không mờ,{GENERAL#Positive};{CAMERA#Positive}
+máy ổn nhưng mặt lưng tạm được,{GENERAL#Positive};{DESIGN#Neutral}
+sản phẩm tồi nhưng vẻ ngoài xấu,{GENERAL#Negative};{DESIGN#Negative}
+điện thoại không tốt nhưng vẻ ngoài xấu,{GENERAL#Negative};{DESIGN#Negative}
+sản phẩm không đáng mua nhưng đt sang,{GENERAL#Negative};{DESIGN#Positive}
+đt khá ổn nhưng con máy đẹp mắt,{GENERAL#Positive};{DESIGN#Positive}
+sản phẩm tồi nhưng thiết kế đẹp thật,{GENERAL#Negative};{DESIGN#Positive}
+chiếc điện thoại ưng ý nhưng sóng wifi ổn định,{GENERAL#Positive};{FEATURES#Positive}
+chiếc điện thoại trung bình nhưng vân tay kém,{GENERAL#Neutral};{FEATURES#Negative}
+máy không ổn nhưng wifi mạnh,{GENERAL#Negative};{FEATURES#Positive}
+chiếc điện thoại tuyệt nhưng vân tay không ổn định,{GENERAL#Positive};{FEATURES#Negative}
+đt thất vọng nhưng sóng wifi không ổn định,{GENERAL#Negative};{FEATURES#Negative}
+sản phẩm không tệ nhưng bluetooth lỗi,{GENERAL#Positive};{FEATURES#Negative}
+con máy dở nhưng máy chạy giật,{GENERAL#Negative};{PERFORMANCE#Negative}
+đt tuyệt nhưng máy chơi game lag,{GENERAL#Positive};{PERFORMANCE#Negative}
+máy không tốt nhưng hiệu năng đơ,{GENERAL#Negative};{PERFORMANCE#Negative}
+đt thất vọng nhưng hiệu năng mượt,{GENERAL#Negative};{PERFORMANCE#Positive}
+con máy chán nhưng máy chơi game chậm,{GENERAL#Negative};{PERFORMANCE#Negative}
+sản phẩm tạm nhưng máy mượt,{GENERAL#Neutral};{PERFORMANCE#Positive}
+điện thoại không tốt nhưng mức giá hời,{GENERAL#Negative};{PRICE#Positive}
+sản phẩm không tệ nhưng giá bình thường,{GENERAL#Positive};{PRICE#Neutral}
+sản phẩm ngon nhưng giá máy phải chăng,{GENERAL#Positive};{PRICE#Positive}
+sản phẩm khá ổn nhưng mức giá vô lý,{GENERAL#Positive};{PRICE#Negative}
+sản phẩm kém nhưng mức giá chát,{GENERAL#Negative};{PRICE#Negative}
+sản phẩm tuyệt nhưng giá máy cao quá,{GENERAL#Positive};{PRICE#Negative}
+chiếc điện thoại tuyệt vời nhưng màn hình bị sọc,{GENERAL#Positive};{SCREEN#Negative}
+đt kém nhưng màn hiển thị nét,{GENERAL#Negative};{SCREEN#Positive}
+đt đáng mua nhưng màn hiển thị rõ,{GENERAL#Positive};{SCREEN#Positive}
+chiếc điện thoại bình thường nhưng màn 60 hz,{GENERAL#Neutral};{SCREEN#Neutral}
+sản phẩm ưng ý nhưng màn rực rỡ,{GENERAL#Positive};{SCREEN#Positive}
+con máy trung bình nhưng màn hiển thị nhòe,{GENERAL#Neutral};{SCREEN#Negative}
+điện thoại tốt nhưng nhân viên tận tâm,{GENERAL#Positive};{SER&ACC#Positive}
+sản phẩm ổn nhưng dịch vụ trung bình,{GENERAL#Positive};{SER&ACC#Neutral}
+đt quá tệ nhưng bảo hành nhanh,{GENERAL#Negative};{SER&ACC#Positive}
+sản phẩm dở nhưng nhân viên tạm được,{GENERAL#Negative};{SER&ACC#Neutral}
+đt không đáng mua nhưng nhân viên trung bình,{GENERAL#Negative};{SER&ACC#Neutral}
+máy xịn nhưng khâu tư vấn nhiệt tình,{GENERAL#Positive};{SER&ACC#Positive}
+con máy đáng mua nhưng bộ nhớ trong 256 gb,{GENERAL#Positive};{STORAGE#Neutral}
+chiếc điện thoại không ổn nhưng bộ nhớ trong thiếu,{GENERAL#Negative};{STORAGE#Negative}
+điện thoại trung bình nhưng dung lượng lưu trữ nhiều,{GENERAL#Neutral};{STORAGE#Positive}
+con máy kém nhưng bộ nhớ trong thiếu,{GENERAL#Negative};{STORAGE#Negative}
+sản phẩm chán nhưng bộ nhớ đủ dùng,{GENERAL#Negative};{STORAGE#Positive}
+máy kém nhưng bộ nhớ trong nhỏ,{GENERAL#Negative};{STORAGE#Negative}
+điện thoại chạy tạm được nhưng pin tạm được,{PERFORMANCE#Neutral};{BATTERY#Neutral}
+máy chơi game chậm nhưng pin kém,{PERFORMANCE#Negative};{BATTERY#Negative}
+hiệu năng mượt mà nhưng pin khoẻ,{PERFORMANCE#Positive};{BATTERY#Positive}
+điện thoại chạy ổn định nhưng cục pin 5000 mah,{PERFORMANCE#Positive};{BATTERY#Neutral}
+hiệu năng trung bình nhưng cục pin tạm,{PERFORMANCE#Neutral};{BATTERY#Neutral}
+chiếc điện thoại không lag nhưng thời lượng pin kém,{PERFORMANCE#Positive};{BATTERY#Negative}
+máy chơi game giật nhưng camera trước 48 mp,{PERFORMANCE#Negative};{CAMERA#Neutral}
+con máy không lag nhưng camera sau nét,{PERFORMANCE#Positive};{CAMERA#Positive}
+điện thoại chạy ổn định nhưng cam chụp mờ,{PERFORMANCE#Positive};{CAMERA#Negative}
+hiệu năng nhanh nhưng cam nét,{PERFORMANCE#Positive};{CAMERA#Positive}
+chiếc điện thoại giật nhưng máy ảnh không mờ,{PERFORMANCE#Negative};{CAMERA#Positive}
+máy chơi game mạnh nhưng cam trước chụp sáng,{PERFORMANCE#Positive};{CAMERA#Positive}
+sản phẩm giật nhưng thiết kế cục mịch,{PERFORMANCE#Negative};{DESIGN#Negative}
+điện thoại chạy tốt nhưng ngoại hình xấu quá,{PERFORMANCE#Positive};{DESIGN#Negative}
+sản phẩm không lag nhưng ngoại hình kém sang,{PERFORMANCE#Positive};{DESIGN#Negative}
+sản phẩm giật nhưng con máy đẹp,{PERFORMANCE#Negative};{DESIGN#Positive}
+máy xử lý nhanh nhưng chiếc điện thoại đẹp mắt,{PERFORMANCE#Positive};{DESIGN#Positive}
+con máy đơ nhưng điện thoại xấu xí,{PERFORMANCE#Negative};{DESIGN#Negative}
+máy đơ nhưng wi-fi mạnh,{PERFORMANCE#Negative};{FEATURES#Positive}
+đt không lag nhưng bluetooth tệ,{PERFORMANCE#Positive};{FEATURES#Negative}
+điện thoại chạy mượt mà nhưng wi-fi trung bình,{PERFORMANCE#Positive};{FEATURES#Neutral}
+điện thoại chạy chậm nhưng vân tay nhạy,{PERFORMANCE#Negative};{FEATURES#Positive}
+đt đơ nhưng wi-fi tạm được,{PERFORMANCE#Negative};{FEATURES#Neutral}
+điện thoại chạy chậm nhưng bluetooth chập chờn,{PERFORMANCE#Negative};{FEATURES#Negative}
+hiệu năng tạm được nhưng sản phẩm ổn,{PERFORMANCE#Neutral};{GENERAL#Positive}
+điện thoại chạy mượt nhưng máy trung bình,{PERFORMANCE#Positive};{GENERAL#Neutral}
+máy xử lý mạnh nhưng sản phẩm tệ,{PERFORMANCE#Positive};{GENERAL#Negative}
+máy chạy mượt nhưng chiếc điện thoại dở,{PERFORMANCE#Positive};{GENERAL#Negative}
+máy chạy trung bình nhưng máy dở,{PERFORMANCE#Neutral};{GENERAL#Negative}
+máy xử lý trung bình nhưng chiếc điện thoại quá tệ,{PERFORMANCE#Neutral};{GENERAL#Negative}
+máy chơi game hay đơ nhưng giá đắt,{PERFORMANCE#Negative};{PRICE#Negative}
+chiếc điện thoại không lag nhưng mức giá vô lý,{PERFORMANCE#Positive};{PRICE#Negative}
+máy xử lý không lag nhưng giá máy mắc,{PERFORMANCE#Positive};{PRICE#Negative}
+sản phẩm đơ nhưng mức giá không hợp lý,{PERFORMANCE#Negative};{PRICE#Negative}
+hiệu năng không mượt nhưng giá bán ổn,{PERFORMANCE#Negative};{PRICE#Positive}
+chiếc điện thoại lag nhưng mức giá mắc,{PERFORMANCE#Negative};{PRICE#Negative}
+hiệu năng mạnh nhưng màn hiển thị không sắc nét,{PERFORMANCE#Positive};{SCREEN#Negative}
+máy xử lý bình thường nhưng màn ám vàng,{PERFORMANCE#Neutral};{SCREEN#Negative}
+hiệu năng nhanh nhưng màn nét,{PERFORMANCE#Positive};{SCREEN#Positive}
+điện thoại chạy giật lag nhưng màn hiển thị tối,{PERFORMANCE#Negative};{SCREEN#Negative}
+máy xử lý tạm được nhưng màn hiển thị không sắc nét,{PERFORMANCE#Neutral};{SCREEN#Negative}
+chiếc điện thoại lag nhưng màn không sắc nét,{PERFORMANCE#Negative};{SCREEN#Negative}
+máy chơi game giật lag nhưng khâu tư vấn ổn,{PERFORMANCE#Negative};{SER&ACC#Positive}
+máy chơi game giật lag nhưng nhân viên nhiệt tình,{PERFORMANCE#Negative};{SER&ACC#Positive}
+máy không lag nhưng khâu tư vấn ổn,{PERFORMANCE#Positive};{SER&ACC#Positive}
+hiệu năng không giật nhưng nhân viên thiếu nhiệt tình,{PERFORMANCE#Positive};{SER&ACC#Negative}
+máy xử lý mượt mà nhưng khâu tư vấn bình thường,{PERFORMANCE#Positive};{SER&ACC#Neutral}
+điện thoại giật nhưng bảo hành ổn,{PERFORMANCE#Negative};{SER&ACC#Positive}
+máy chơi game ổn định nhưng dung lượng lưu trữ bình thường,{PERFORMANCE#Positive};{STORAGE#Neutral}
+máy chạy yếu nhưng bộ nhớ trong đủ dùng,{PERFORMANCE#Negative};{STORAGE#Positive}
+hiệu năng mượt mà nhưng dung lượng lưu trữ thiếu,{PERFORMANCE#Positive};{STORAGE#Negative}
+hiệu năng mượt mà nhưng bộ nhớ đủ dùng,{PERFORMANCE#Positive};{STORAGE#Positive}
+chiếc điện thoại đơ nhưng bộ nhớ thiếu,{PERFORMANCE#Negative};{STORAGE#Negative}
+sản phẩm giật nhưng bộ nhớ không đủ,{PERFORMANCE#Negative};{STORAGE#Negative}
+giá ổn nhưng cục pin dùng lâu,{PRICE#Positive};{BATTERY#Positive}
+mức giá đắt nhưng cục pin lâu tụt,{PRICE#Negative};{BATTERY#Positive}
+giá bán không đắt nhưng cục pin tạm,{PRICE#Positive};{BATTERY#Neutral}
+mức giá hợp lý nhưng cục pin yếu,{PRICE#Positive};{BATTERY#Negative}
+mức giá đắt nhưng cục pin khỏe,{PRICE#Negative};{BATTERY#Positive}
+mức giá không hợp lý nhưng cục pin bền,{PRICE#Negative};{BATTERY#Positive}
+giá cao quá nhưng camera sau trung bình,{PRICE#Negative};{CAMERA#Neutral}
+giá hời nhưng cam trước chụp nhòe,{PRICE#Positive};{CAMERA#Negative}
+giá ổn nhưng camera trước nhiễu,{PRICE#Positive};{CAMERA#Negative}
+giá bán đắt nhưng cam sau chụp tệ,{PRICE#Negative};{CAMERA#Negative}
+giá đắt nhưng cam sau chụp tệ,{PRICE#Negative};{CAMERA#Negative}
+giá tốt nhưng camera chụp sáng,{PRICE#Positive};{CAMERA#Positive}
+giá bán chát nhưng kiểu dáng thô,{PRICE#Negative};{DESIGN#Negative}
+giá hời nhưng ngoại hình tạm được,{PRICE#Positive};{DESIGN#Neutral}
+giá bán cao quá nhưng ngoại hình quê,{PRICE#Negative};{DESIGN#Negative}
+giá máy rẻ nhưng ngoại hình xấu,{PRICE#Positive};{DESIGN#Negative}
+giá máy vô lý nhưng kiểu dáng kém sang,{PRICE#Negative};{DESIGN#Negative}
+mức giá 7 triệu nhưng vẻ ngoài bắt mắt,{PRICE#Neutral};{DESIGN#Positive}
+mức giá không đắt nhưng wi-fi không lỗi,{PRICE#Positive};{FEATURES#Positive}
+giá máy trung bình nhưng vân tay bình thường,{PRICE#Neutral};{FEATURES#Neutral}
+giá đắt đỏ nhưng wi-fi mạnh,{PRICE#Negative};{FEATURES#Positive}
+giá bán 7 triệu nhưng wifi bình thường,{PRICE#Neutral};{FEATURES#Neutral}
+giá máy đắt đỏ nhưng wifi ổn,{PRICE#Negative};{FEATURES#Positive}
+giá bán 7 triệu nhưng vân tay tệ,{PRICE#Neutral};{FEATURES#Negative}
+mức giá đắt nhưng đt xịn,{PRICE#Negative};{GENERAL#Positive}
+giá bán tốt nhưng điện thoại không ổn,{PRICE#Positive};{GENERAL#Negative}
+giá máy bình thường nhưng máy chán,{PRICE#Neutral};{GENERAL#Negative}
+giá không hợp lý nhưng sản phẩm ưng ý,{PRICE#Negative};{GENERAL#Positive}
+giá máy tầm trung nhưng chiếc điện thoại xịn,{PRICE#Neutral};{GENERAL#Positive}
+giá máy vô lý nhưng điện thoại tệ,{PRICE#Negative};{GENERAL#Negative}
+mức giá phải chăng nhưng chiếc điện thoại đơ,{PRICE#Positive};{PERFORMANCE#Negative}
+mức giá không đắt nhưng hiệu năng bình thường,{PRICE#Positive};{PERFORMANCE#Neutral}
+giá máy phải chăng nhưng máy xử lý không giật,{PRICE#Positive};{PERFORMANCE#Positive}
+giá hợp lý nhưng chiếc điện thoại lag,{PRICE#Positive};{PERFORMANCE#Negative}
+giá máy hời nhưng máy chạy không giật,{PRICE#Positive};{PERFORMANCE#Positive}
+mức giá bình thường nhưng máy xử lý yếu,{PRICE#Neutral};{PERFORMANCE#Negative}
+mức giá 5 triệu nhưng màn hiển thị rực rỡ,{PRICE#Neutral};{SCREEN#Positive}
+giá 7 triệu nhưng màn xấu,{PRICE#Neutral};{SCREEN#Negative}
+giá bán hời nhưng màn hiển thị không bị ám màu,{PRICE#Positive};{SCREEN#Positive}
+giá máy ổn nhưng màn hiển thị sáng,{PRICE#Positive};{SCREEN#Positive}
+giá bán đắt đỏ nhưng màn 60 hz,{PRICE#Negative};{SCREEN#Neutral}
+giá máy đắt nhưng màn hiển thị mờ,{PRICE#Negative};{SCREEN#Negative}
+giá máy hợp lý nhưng nhân viên tạm được,{PRICE#Positive};{SER&ACC#Neutral}
+mức giá bình thường nhưng bảo hành kém,{PRICE#Neutral};{SER&ACC#Negative}
+giá máy bình thường nhưng nhân viên nhiệt tình,{PRICE#Neutral};{SER&ACC#Positive}
+mức giá hợp lý nhưng bảo hành thiếu nhiệt tình,{PRICE#Positive};{SER&ACC#Negative}
+giá bán chát nhưng bảo hành chậm,{PRICE#Negative};{SER&ACC#Negative}
+giá chát nhưng nhân viên nhiệt tình,{PRICE#Negative};{SER&ACC#Positive}
+mức giá trung bình nhưng bộ nhớ 128 gb,{PRICE#Neutral};{STORAGE#Neutral}
+mức giá 7 triệu nhưng bộ nhớ trong dư dả,{PRICE#Neutral};{STORAGE#Positive}
+giá máy 5 triệu nhưng bộ nhớ trong thiếu,{PRICE#Neutral};{STORAGE#Negative}
+mức giá đắt nhưng dung lượng lưu trữ lớn,{PRICE#Negative};{STORAGE#Positive}
+giá mềm nhưng dung lượng lưu trữ 64 gb,{PRICE#Positive};{STORAGE#Neutral}
+mức giá hợp lý nhưng bộ nhớ không đủ,{PRICE#Positive};{STORAGE#Negative}
+màn sọc nhưng pin tạm,{SCREEN#Negative};{BATTERY#Neutral}
+màn nét nhưng cục pin dùng lâu,{SCREEN#Positive};{BATTERY#Positive}
+màn sáng nhưng cục pin khỏe,{SCREEN#Positive};{BATTERY#Positive}
+màn hiển thị trung bình nhưng thời lượng pin hụt nhanh,{SCREEN#Neutral};{BATTERY#Negative}
+màn hiển thị sắc nét nhưng cục pin khỏe,{SCREEN#Positive};{BATTERY#Positive}
+màn bình thường nhưng pin bền,{SCREEN#Neutral};{BATTERY#Positive}
+màn nhòe nhưng cam 48 mp,{SCREEN#Negative};{CAMERA#Neutral}
+màn hình rực rỡ nhưng máy ảnh mờ,{SCREEN#Positive};{CAMERA#Negative}
+màn hiển thị không bị ám màu nhưng camera sau chụp nét,{SCREEN#Positive};{CAMERA#Positive}
+màn sọc nhưng cam trước không nét,{SCREEN#Negative};{CAMERA#Negative}
+màn hiển thị tối nhưng máy ảnh mờ,{SCREEN#Negative};{CAMERA#Negative}
+màn hiển thị sắc nét nhưng camera sau tạm được,{SCREEN#Positive};{CAMERA#Neutral}
+màn hiển thị sáng nhưng sản phẩm đẹp mắt,{SCREEN#Positive};{DESIGN#Positive}
+màn tối nhưng thiết kế xịn,{SCREEN#Negative};{DESIGN#Positive}
+màn hình rực rỡ nhưng vẻ ngoài cục mịch,{SCREEN#Positive};{DESIGN#Negative}
+màn hình không sắc nét nhưng mặt lưng màu xanh,{SCREEN#Negative};{DESIGN#Neutral}
+màn hiển thị sắc nét nhưng kiểu dáng màu đen,{SCREEN#Positive};{DESIGN#Neutral}
+màn hình 60 hz nhưng mặt lưng xấu quá,{SCREEN#Neutral};{DESIGN#Negative}
+màn ám vàng nhưng vân tay yếu,{SCREEN#Negative};{FEATURES#Negative}
+màn nhòe nhưng sóng wifi không ổn định,{SCREEN#Negative};{FEATURES#Negative}
+màn xấu nhưng vân tay yếu,{SCREEN#Negative};{FEATURES#Negative}
+màn sáng nhưng sóng wifi bình thường,{SCREEN#Positive};{FEATURES#Neutral}
+màn hiển thị sắc nét nhưng bluetooth kém,{SCREEN#Positive};{FEATURES#Negative}
+màn hình tạm được nhưng sóng wifi lỗi,{SCREEN#Neutral};{FEATURES#Negative}
+màn hình trung bình nhưng máy dở,{SCREEN#Neutral};{GENERAL#Negative}
+màn hình xấu nhưng máy ổn,{SCREEN#Negative};{GENERAL#Positive}
+màn đẹp nhưng chiếc điện thoại xịn,{SCREEN#Positive};{GENERAL#Positive}
+màn hiển thị xấu nhưng con máy không đáng mua,{SCREEN#Negative};{GENERAL#Negative}
+màn hiển thị tối nhưng chiếc điện thoại tạm được,{SCREEN#Negative};{GENERAL#Neutral}
+màn hình bị sọc nhưng máy khá ổn,{SCREEN#Negative};{GENERAL#Positive}
+màn hiển thị xấu nhưng đt giật,{SCREEN#Negative};{PERFORMANCE#Negative}
+màn hình tạm được nhưng điện thoại chạy yếu,{SCREEN#Neutral};{PERFORMANCE#Negative}
+màn hình không bị ám màu nhưng máy chơi game giật,{SCREEN#Positive};{PERFORMANCE#Negative}
+màn hình 6 inch nhưng máy chơi game trung bình,{SCREEN#Neutral};{PERFORMANCE#Neutral}
+màn rõ nhưng máy chơi game mạnh,{SCREEN#Positive};{PERFORMANCE#Positive}
+màn hình 60 hz nhưng hiệu năng tốt,{SCREEN#Neutral};{PERFORMANCE#Positive}
+màn hiển thị rực rỡ nhưng giá máy đắt,{SCREEN#Positive};{PRICE#Negative}
+màn hình tối nhưng giá bán bình thường,{SCREEN#Negative};{PRICE#Neutral}
+màn hình nét nhưng giá ổn,{SCREEN#Positive};{PRICE#Positive}
+màn bình thường nhưng giá bán trung bình,{SCREEN#Neutral};{PRICE#Neutral}
+màn hiển thị sắc nét nhưng giá tầm trung,{SCREEN#Positive};{PRICE#Neutral}
+màn hiển thị đẹp nhưng giá máy hời,{SCREEN#Positive};{PRICE#Positive}
+màn hình không bị ám màu nhưng bảo hành không tốt,{SCREEN#Positive};{SER&ACC#Negative}
+màn hình đẹp nhưng khâu tư vấn tệ,{SCREEN#Positive};{SER&ACC#Negative}
+màn hình 6 inch nhưng khâu tư vấn tốt,{SCREEN#Neutral};{SER&ACC#Positive}
+màn ám vàng nhưng nhân viên trung bình,{SCREEN#Negative};{SER&ACC#Neutral}
+màn sáng nhưng dịch vụ qua loa,{SCREEN#Positive};{SER&ACC#Negative}
+màn hình rõ nhưng nhân viên ổn,{SCREEN#Positive};{SER&ACC#Positive}
+màn hiển thị bình thường nhưng dung lượng lưu trữ trung bình,{SCREEN#Neutral};{STORAGE#Neutral}
+màn hình xấu nhưng bộ nhớ lớn,{SCREEN#Negative};{STORAGE#Positive}
+màn rực rỡ nhưng dung lượng lưu trữ 64 gb,{SCREEN#Positive};{STORAGE#Neutral}
+màn hình sắc nét nhưng bộ nhớ trong dư dả,{SCREEN#Positive};{STORAGE#Positive}
+màn hiển thị đẹp nhưng bộ nhớ trong nhỏ,{SCREEN#Positive};{STORAGE#Negative}
+màn hình rõ nhưng bộ nhớ nhỏ,{SCREEN#Positive};{STORAGE#Negative}
+dịch vụ thiếu nhiệt tình nhưng thời lượng pin lâu tụt,{SER&ACC#Negative};{BATTERY#Positive}
+nhân viên tận tâm nhưng pin lâu tụt,{SER&ACC#Positive};{BATTERY#Positive}
+nhân viên tốt nhưng pin nhanh hết,{SER&ACC#Positive};{BATTERY#Negative}
+khâu tư vấn nhanh nhưng cục pin không trâu,{SER&ACC#Positive};{BATTERY#Negative}
+khâu tư vấn chậm nhưng thời lượng pin hụt nhanh,{SER&ACC#Negative};{BATTERY#Negative}
+bảo hành nhanh nhưng thời lượng pin tệ,{SER&ACC#Positive};{BATTERY#Negative}
+dịch vụ tạm được nhưng cam trước chụp tốt,{SER&ACC#Neutral};{CAMERA#Positive}
+nhân viên thiếu nhiệt tình nhưng camera sau lấy nét chậm,{SER&ACC#Negative};{CAMERA#Negative}
+bảo hành trung bình nhưng camera sau chụp nhòe,{SER&ACC#Neutral};{CAMERA#Negative}
+nhân viên tận tâm nhưng cam sau chụp đẹp,{SER&ACC#Positive};{CAMERA#Positive}
+nhân viên bình thường nhưng camera trước đẹp,{SER&ACC#Neutral};{CAMERA#Positive}
+khâu tư vấn tệ nhưng cam sau chụp tốt,{SER&ACC#Negative};{CAMERA#Positive}
+dịch vụ chu đáo nhưng ngoại hình xịn,{SER&ACC#Positive};{DESIGN#Positive}
+bảo hành chu đáo nhưng kiểu dáng quê,{SER&ACC#Positive};{DESIGN#Negative}
+khâu tư vấn không tốt nhưng kiểu dáng cục mịch,{SER&ACC#Negative};{DESIGN#Negative}
+nhân viên ổn nhưng thiết kế màu đen,{SER&ACC#Positive};{DESIGN#Neutral}
+dịch vụ không tốt nhưng kiểu dáng màu xanh,{SER&ACC#Negative};{DESIGN#Neutral}
+dịch vụ qua loa nhưng thiết kế màu xanh,{SER&ACC#Negative};{DESIGN#Neutral}
+dịch vụ không tốt nhưng wifi tốt,{SER&ACC#Negative};{FEATURES#Positive}
+nhân viên qua loa nhưng bluetooth tệ,{SER&ACC#Negative};{FEATURES#Negative}
+khâu tư vấn tạm được nhưng vân tay không ổn định,{SER&ACC#Neutral};{FEATURES#Negative}
+khâu tư vấn tốt nhưng sóng wifi không lỗi,{SER&ACC#Positive};{FEATURES#Positive}
+dịch vụ nhiệt tình nhưng wi-fi bình thường,{SER&ACC#Positive};{FEATURES#Neutral}
+nhân viên chu đáo nhưng sóng wifi mạnh,{SER&ACC#Positive};{FEATURES#Positive}
+khâu tư vấn tạm được nhưng đt trung bình,{SER&ACC#Neutral};{GENERAL#Neutral}
+dịch vụ tận tâm nhưng máy dở,{SER&ACC#Positive};{GENERAL#Negative}
+bảo hành tạm được nhưng máy không ổn,{SER&ACC#Neutral};{GENERAL#Negative}
+bảo hành nhanh nhưng máy đáng mua,{SER&ACC#Positive};{GENERAL#Positive}
+nhân viên bình thường nhưng chiếc điện thoại ưng ý,{SER&ACC#Neutral};{GENERAL#Positive}
+khâu tư vấn tận tâm nhưng máy không tệ,{SER&ACC#Positive};{GENERAL#Positive}
+khâu tư vấn qua loa nhưng máy chạy trung bình,{SER&ACC#Negative};{PERFORMANCE#Neutral}
+bảo hành trung bình nhưng điện thoại chạy lag,{SER&ACC#Neutral};{PERFORMANCE#Negative}
+bảo hành kém nhưng máy chạy giật lag,{SER&ACC#Negative};{PERFORMANCE#Negative}
+dịch vụ tận tâm nhưng hiệu năng không mượt,{SER&ACC#Positive};{PERFORMANCE#Negative}
+dịch vụ không tốt nhưng điện thoại chạy trung bình,{SER&ACC#Negative};{PERFORMANCE#Neutral}
+khâu tư vấn chậm nhưng điện thoại chạy nóng,{SER&ACC#Negative};{PERFORMANCE#Negative}
+nhân viên trung bình nhưng giá bình thường,{SER&ACC#Neutral};{PRICE#Neutral}
+nhân viên tạm được nhưng giá bán 5 triệu,{SER&ACC#Neutral};{PRICE#Neutral}
+khâu tư vấn tạm được nhưng mức giá chát,{SER&ACC#Neutral};{PRICE#Negative}
+nhân viên nhiệt tình nhưng giá máy phải chăng,{SER&ACC#Positive};{PRICE#Positive}
+khâu tư vấn tận tâm nhưng giá máy mềm,{SER&ACC#Positive};{PRICE#Positive}
+nhân viên trung bình nhưng giá cao quá,{SER&ACC#Neutral};{PRICE#Negative}
+khâu tư vấn chậm nhưng màn hình nét,{SER&ACC#Negative};{SCREEN#Positive}
+bảo hành qua loa nhưng màn xấu,{SER&ACC#Negative};{SCREEN#Negative}
+bảo hành nhiệt tình nhưng màn đẹp,{SER&ACC#Positive};{SCREEN#Positive}
+khâu tư vấn chậm nhưng màn hình trung bình,{SER&ACC#Negative};{SCREEN#Neutral}
+dịch vụ ổn nhưng màn hình rực rỡ,{SER&ACC#Positive};{SCREEN#Positive}
+dịch vụ tạm được nhưng màn hiển thị rõ,{SER&ACC#Neutral};{SCREEN#Positive}
+bảo hành chậm nhưng bộ nhớ trong dư dả,{SER&ACC#Negative};{STORAGE#Positive}
+khâu tư vấn kém nhưng bộ nhớ nhiều,{SER&ACC#Negative};{STORAGE#Positive}
+bảo hành chu đáo nhưng bộ nhớ trong nhỏ,{SER&ACC#Positive};{STORAGE#Negative}
+bảo hành kém nhưng dung lượng lưu trữ rộng,{SER&ACC#Negative};{STORAGE#Positive}
+khâu tư vấn tệ nhưng bộ nhớ dư dả,{SER&ACC#Negative};{STORAGE#Positive}
+bảo hành chu đáo nhưng bộ nhớ trong 64 gb,{SER&ACC#Positive};{STORAGE#Neutral}
+bộ nhớ không đủ nhưng cục pin 5000 mah,{STORAGE#Negative};{BATTERY#Neutral}
+dung lượng lưu trữ 256 gb nhưng thời lượng pin hao nhanh,{STORAGE#Neutral};{BATTERY#Negative}
+dung lượng lưu trữ không đủ nhưng cục pin khỏe,{STORAGE#Negative};{BATTERY#Positive}
+bộ nhớ không đủ nhưng thời lượng pin yếu,{STORAGE#Negative};{BATTERY#Negative}
+dung lượng lưu trữ nhanh đầy nhưng thời lượng pin chai,{STORAGE#Negative};{BATTERY#Negative}
+dung lượng lưu trữ 64 gb nhưng pin không yếu,{STORAGE#Neutral};{BATTERY#Positive}
+dung lượng lưu trữ trung bình nhưng camera trước nhiễu,{STORAGE#Neutral};{CAMERA#Negative}
+dung lượng lưu trữ nhỏ nhưng camera trước xấu,{STORAGE#Negative};{CAMERA#Negative}
+dung lượng lưu trữ thoải mái nhưng cam sau tạm được,{STORAGE#Positive};{CAMERA#Neutral}
+bộ nhớ ít nhưng cam chụp tệ,{STORAGE#Negative};{CAMERA#Negative}
+dung lượng lưu trữ lớn nhưng camera sau lấy nét nhanh,{STORAGE#Positive};{CAMERA#Positive}
+bộ nhớ trong nhanh đầy nhưng cam trước chụp rõ,{STORAGE#Negative};{CAMERA#Positive}
+dung lượng lưu trữ nhiều nhưng mặt lưng tạm được,{STORAGE#Positive};{DESIGN#Neutral}
+bộ nhớ trong 64 gb nhưng con máy không đẹp,{STORAGE#Neutral};{DESIGN#Negative}
+bộ nhớ dư dả nhưng chiếc điện thoại không đẹp,{STORAGE#Positive};{DESIGN#Negative}
+bộ nhớ đủ dùng nhưng vẻ ngoài trung bình,{STORAGE#Positive};{DESIGN#Neutral}
+bộ nhớ 256 gb nhưng vẻ ngoài màu xanh,{STORAGE#Neutral};{DESIGN#Neutral}
+bộ nhớ hẹp nhưng mặt lưng màu xanh,{STORAGE#Negative};{DESIGN#Neutral}
+dung lượng lưu trữ 128 gb nhưng wifi tốt,{STORAGE#Neutral};{FEATURES#Positive}
+bộ nhớ trong thiếu nhưng vân tay không lỗi,{STORAGE#Negative};{FEATURES#Positive}
+dung lượng lưu trữ bình thường nhưng bluetooth mạnh,{STORAGE#Neutral};{FEATURES#Positive}
+bộ nhớ thoải mái nhưng wi-fi chập chờn,{STORAGE#Positive};{FEATURES#Negative}
+dung lượng lưu trữ 256 gb nhưng sóng wifi tạm được,{STORAGE#Neutral};{FEATURES#Neutral}
+bộ nhớ trong đủ dùng nhưng bluetooth trung bình,{STORAGE#Positive};{FEATURES#Neutral}
+bộ nhớ trong ít nhưng đt không đáng mua,{STORAGE#Negative};{GENERAL#Negative}
+bộ nhớ trong 64 gb nhưng điện thoại tồi,{STORAGE#Neutral};{GENERAL#Negative}
+bộ nhớ trung bình nhưng máy bình thường,{STORAGE#Neutral};{GENERAL#Neutral}
+bộ nhớ trong nhiều nhưng chiếc điện thoại không tệ,{STORAGE#Positive};{GENERAL#Positive}
+dung lượng lưu trữ nhiều nhưng đt không tốt,{STORAGE#Positive};{GENERAL#Negative}
+bộ nhớ trong nhanh đầy nhưng con máy ưng ý,{STORAGE#Negative};{GENERAL#Positive}
+bộ nhớ hẹp nhưng hiệu năng không giật,{STORAGE#Negative};{PERFORMANCE#Positive}
+bộ nhớ trong ít nhưng điện thoại chạy nhanh,{STORAGE#Negative};{PERFORMANCE#Positive}
+bộ nhớ trong không đủ nhưng máy chơi game mượt,{STORAGE#Negative};{PERFORMANCE#Positive}
+dung lượng lưu trữ dư dả nhưng hiệu năng tốt,{STORAGE#Positive};{PERFORMANCE#Positive}
+bộ nhớ trong nhiều nhưng điện thoại đơ,{STORAGE#Positive};{PERFORMANCE#Negative}
+bộ nhớ đủ dùng nhưng máy chơi game bình thường,{STORAGE#Positive};{PERFORMANCE#Neutral}
+bộ nhớ hẹp nhưng mức giá 7 triệu,{STORAGE#Negative};{PRICE#Neutral}
+bộ nhớ hẹp nhưng giá 7 triệu,{STORAGE#Negative};{PRICE#Neutral}
+dung lượng lưu trữ 64 gb nhưng giá bán trung bình,{STORAGE#Neutral};{PRICE#Neutral}
+dung lượng lưu trữ 128 gb nhưng giá bán đắt đỏ,{STORAGE#Neutral};{PRICE#Negative}
+dung lượng lưu trữ nhỏ nhưng giá máy hợp lý,{STORAGE#Negative};{PRICE#Positive}
+dung lượng lưu trữ trung bình nhưng giá bán chát,{STORAGE#Neutral};{PRICE#Negative}
+dung lượng lưu trữ bình thường nhưng màn bình thường,{STORAGE#Neutral};{SCREEN#Neutral}
+bộ nhớ nhỏ nhưng màn sắc nét,{STORAGE#Negative};{SCREEN#Positive}
+bộ nhớ bình thường nhưng màn hiển thị 6 inch,{STORAGE#Neutral};{SCREEN#Neutral}
+bộ nhớ trong lớn nhưng màn bị sọc,{STORAGE#Positive};{SCREEN#Negative}
+bộ nhớ trong trung bình nhưng màn hiển thị trung bình,{STORAGE#Neutral};{SCREEN#Neutral}
+bộ nhớ thiếu nhưng màn hiển thị bình thường,{STORAGE#Negative};{SCREEN#Neutral}
+bộ nhớ lớn nhưng nhân viên nhiệt tình,{STORAGE#Positive};{SER&ACC#Positive}
+bộ nhớ trong 128 gb nhưng bảo hành nhanh,{STORAGE#Neutral};{SER&ACC#Positive}
+dung lượng lưu trữ nhỏ nhưng nhân viên tệ,{STORAGE#Negative};{SER&ACC#Negative}
+bộ nhớ trong 256 gb nhưng khâu tư vấn nhiệt tình,{STORAGE#Neutral};{SER&ACC#Positive}
+dung lượng lưu trữ rộng nhưng bảo hành kém,{STORAGE#Positive};{SER&ACC#Negative}
+bộ nhớ rộng nhưng nhân viên chu đáo,{STORAGE#Positive};{SER&ACC#Positive}
