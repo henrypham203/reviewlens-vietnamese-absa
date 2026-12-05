@@ -13,6 +13,10 @@ const check=(text,want)=>{
   assert.deepEqual(actual,want?.split(',').filter(Boolean).sort()??null,text);
 };
 const inputs=[
+ ['như cặc','GENERAL:Negative'],['như qq','GENERAL:Negative'],['nhu cac!','GENERAL:Negative'],
+ ['ngon vcl','GENERAL:Positive'],['tàm tạm','GENERAL:Neutral'],['không tốt','GENERAL:Negative'],
+ ['đáng mua','GENERAL:Positive'],['chụp như cặc','CAMERA:Negative'],['pin như cặc','BATTERY:Negative'],
+ ['như cặc?',null],['như trong ảnh',null],
  ['điện thoại như lồn','GENERAL:Negative'],['chụp như qq','CAMERA:Negative'],
  ['chụp đẹp vcl','CAMERA:Positive'],['pin trâu vãi mà chụp như qq','BATTERY:Positive,CAMERA:Negative'],
  ['pin trâu vãi mà chụp cũng nét','BATTERY:Positive,CAMERA:Positive'],
