@@ -2,7 +2,7 @@
 const cpuVersion='3eb98423e3fbb82a2f1c07a48693adebba5a3b8560870215ea12929ce544a0c2';
 let devData, uploaded=null;
 function modelName(engine){
-  if(engine === 'short-hybrid') return 'BamiBERT v2.1';
+  if(engine === 'short-hybrid') return 'BamiBERT v2.2';
   if(engine === 'adapted') return 'BamiBERT Adapted (experimental)';
   return engine === 'web-bami' ? 'BamiBERT Specialist' : 'TF-IDF Logistic';
 }
