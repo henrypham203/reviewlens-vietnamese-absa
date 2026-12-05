@@ -1,3 +1,4 @@
+import {slangLabels} from './slang.mjs?v=21';
 import {shortLabels, shortHeadPrediction} from './short-reviews.mjs';
 import * as ort from './ort.wasm.min.mjs';
 import {Tokenizer} from './tokenizers.min.mjs';
@@ -98,10 +99,11 @@ self.onmessage=({data:{id,reviews,variant}})=>{
       for(const row of reviews) {
         progress('BamiBERT · bình luận '+(results.length+1)+'/'+reviews.length);
         if (variant === 'short-hybrid') {
-          if (!shortRelease) shortRelease = await (await asset('short-release.json')).json();
+          if (!shortRelease) shortRelease = await (await asset('short-release-v21.json')).json();
           if (shortRelease.parent !== active.version) throw Error('Short-review model version mismatch');
           if (!shortLexicon) shortLexicon = await shortAsset('short-lexicon.json');
-          const matched = shortLabels(row.review, shortLexicon, aspects);
+          const ordinary = text => shortLabels(text, shortLexicon, aspects);
+          const matched = ordinary(row.review) ?? slangLabels(row.review, aspects, ordinary);
           if (matched) {
             results.push({...row, aspects, labels:matched, probabilities:null, method:'short-pattern', truncated:false});
             continue;
