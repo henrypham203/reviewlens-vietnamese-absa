@@ -7,14 +7,14 @@
 <title>ReviewLens · Báo cáo phản hồi khách hàng</title>
 <link rel="stylesheet" href="./assets/sb-admin.css">
 <link rel="stylesheet" href="./assets/studio.css">
-<script defer src="./assets/locale.js?v=short1"></script>
+<script defer src="./assets/locale.js?v=bami20"></script>
 <script defer src="./assets/predict.js">
 </script>
 <script defer src="./assets/csv.js">
 </script>
 <script defer src="./assets/bami-client.js?v=short1">
 </script>
-<script defer src="./assets/batch.js?v=short1">
+<script defer src="./assets/batch.js?v=bami20">
 </script>
 <script defer src="./assets/insights.js"></script>
 <script defer src="./assets/studio.js?v=short1">
@@ -225,9 +225,7 @@
 <label>Chọn tệp CSV<input class="form-control" id="batch-file" type="file" accept=".csv,text/csv">
 </label>
 <label>Mô hình phân tích<select class="form-select" id="batch-engine">
-<option value="short-hybrid">BamiBERT · bản câu ngắn</option>
-<option value="web-bami">BamiBERT Specialist · trong trình duyệt</option>
-<option value="adapted">BamiBERT · dữ liệu bổ sung (thử nghiệm)</option>
+<option value="short-hybrid">BamiBERT v2.0</option>
 <option value="cpu">TF-IDF Logistic · trong trình duyệt</option>
 </select>
 </label>
@@ -258,9 +256,7 @@
 <p>Mỗi dòng một bình luận. Bản mặc định nhận diện các mẫu câu ngắn đã gán nhãn và phân tích các câu còn lại bằng BamiBERT.</p>
 </div>
 <label>Mô hình <select class="form-select" id="engine">
-<option value="short-hybrid">BamiBERT · bản câu ngắn</option>
-<option value="web-bami">BamiBERT Specialist · trong trình duyệt</option>
-<option value="adapted">BamiBERT · dữ liệu bổ sung (thử nghiệm)</option>
+<option value="short-hybrid">BamiBERT v2.0</option>
 <option value="cpu">TF-IDF Logistic · CPU</option>
 </select>
 </label>
@@ -287,7 +283,8 @@
 <tr><th>TF-IDF + Logistic Regression</th><td>51,90%</td><td>54,14%</td></tr>
 <tr><th>fastText + BiLSTM</th><td>54,04%</td><td>53,26%</td></tr>
 <tr><th>PhoBERT (Checkpoint 3)</th><td>54,83%</td><td>57,02%</td></tr>
-<tr><th>BamiBERT Specialist</th><td><strong>62,47%</strong></td><td><strong>64,99%</strong></td></tr>
+<tr><th>BamiBERT Specialist</th><td>62,47%</td><td>64,99%</td></tr>
+<tr><th>BamiBERT v2.0</th><td><strong>62,47%</strong></td><td><strong>65,01%</strong></td></tr>
 </tbody>
 </table>
 </div>
