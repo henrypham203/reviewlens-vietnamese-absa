@@ -68,7 +68,7 @@ function drawRows(){
   $('prev').disabled=page===0;$('next').disabled=start+pageSize>=matches.length;
 }
 function exportRows(){
-  const rows=[['source','model','sha256','review_id','review','aspect','gold','pred','confidence','product','date','channel'],...matches.map(([r,j])=>[uploaded?.name??'UIT-ViSFD Dev',uploaded?.model??devData.model,uploaded?.version??data.model_sha,r.id,r.text,data.aspects[j],data.labels[r.gold[j]]??'',data.labels[r.pred[j]],r.confidence[j],r.product,r.date,r.channel])];
+  const rows=[['source','model','sha256','review_id','review','aspect','gold','pred','confidence','route','v22_reference','product','date','channel'],...matches.map(([r,j])=>[uploaded?.name??'UIT-ViSFD Dev',uploaded?.model??devData.model,uploaded?.version??data.model_sha,r.id,r.text,data.aspects[j],data.labels[r.gold[j]]??'',data.labels[r.pred[j]],r.confidence[j],r.route||'',r.base?.[j]??'',r.product,r.date,r.channel])];
   csvDownload(uploaded?'reviewlens-batch.csv':'reviewlens-dev.csv',rows);
 }
 async function analyze(){
@@ -86,7 +86,13 @@ async function analyze(){
         if (i === 0) return;
         list.append(textEl('li',viAspect[r.aspects[j]]+' · '+names[i]+' · '+(r.method === 'short-pattern' ? 'Mẫu câu' : pct(r.probabilities[j][i]))));});
       if (!list.children.length) list.append(textEl('li','Chưa phát hiện khía cạnh nào.'));
-      box.append(list);details.push(box);
+      box.append(list);
+      if(engine==='fusion'){
+        const diff=(r.baseLabels||[]).flatMap((v,j)=>v===r.labels[j]?[]:[r.aspects[j]+' · '+v+' → '+r.labels[j]]);
+        box.append(textEl('small',(r.method||'specialist')+' · Δ v2.2 = '+diff.length));
+        for(const line of diff)box.append(textEl('div',line));
+      }
+      details.push(box);
     }
     const chart=document.createElement('div');
     donut(chart,[[names[3],counts[3]],[names[1],counts[1]],[names[2],counts[2]]],'lượt đề cập');
