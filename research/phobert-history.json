@@ -1,0 +1,6 @@
+{
+  "model": "PhoBERT",
+  "dev": "0.5483",
+  "test": "0.5702",
+  "source": "Checkpoint 3 historical scores, rounded"
+}

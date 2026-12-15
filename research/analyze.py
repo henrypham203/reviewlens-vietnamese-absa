@@ -76,11 +76,16 @@ def main():
     write_table(out/'tfidf-pairs.csv',cpu_pairs)
     plot(distribution[:10],out)
     bi=json.loads((out/'metrics.json').read_text())
+    v3=Path(__file__).parent/'v3'
+    vd,vt=[json.loads((v3/(split+'.json')).read_text()) for split in ('Dev','Test')]
+    historical=json.loads((Path(__file__).parent/'phobert-history.json').read_text())
     write_table(out/'comparison.csv',[
         dict(model='TF-IDF + Logistic Regression',dev=scores['Dev'],test=scores['Test'],source='web weights'),
         dict(model='fastText + BiLSTM',dev=bi['Dev']['joint_macro_f1_30'],test=bi['Test']['joint_macro_f1_30'],source='selected on Dev'),
-        dict(model='PhoBERT',dev=.5483,test=.5702,source='Checkpoint 3 historical scores, rounded'),
-        dict(model='BamiBERT Specialist',dev=release['joint_macro_f1_30'],test=release['test_joint_macro_f1_30'],source=release['model_sha256'])])
+        historical,
+        dict(model='BamiBERT Specialist',dev=release['joint_macro_f1_30'],test=release['test_joint_macro_f1_30'],source=release['model_sha256']),
+        dict(model='BamiBERT v2.2',dev=vd['baseline']['macro']/100,test=vt['baseline']['macro']/100,source='research/v3 baseline replay'),
+        dict(model='Fusion v3',dev='',test=vt['fusion']['macro']/100,source='research/v3 Test replay - Dev used for fitting')])
     errors=[]
     for r in dev['reviews']:
         for j,(y,p) in enumerate(zip(r['gold'],r['pred'])):
