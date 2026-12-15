@@ -1,15 +1,15 @@
 % !TeX program = xelatex
 \documentclass[11pt,a4paper]{article}
-\usepackage{iftex}
+\usepackage{float}\usepackage{iftex}
 \ifPDFTeX\usepackage[T5,T1]{fontenc}\usepackage[utf8]{inputenc}\else\usepackage{fontspec}\IfFileExists{LiberationSerif-Regular.ttf}{\def\rlfontpath{./}}{\def\rlfontpath{assets/fonts/}}\setmainfont{LiberationSerif}[Path=\rlfontpath,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]\fi
 \usepackage[margin=25mm,top=26mm,bottom=25mm,headheight=16pt]{geometry}
 \usepackage{graphicx,booktabs,tabularx,array,amsmath,amssymb,fancyhdr,xcolor,hyperref}
 \definecolor{bk}{HTML}{123F73}
-\hypersetup{colorlinks=true,linkcolor=bk,urlcolor=bk,citecolor=bk,pdftitle={ReviewLens: Aspect-Based Sentiment Analysis of Vietnamese Smartphone Reviews},pdfauthor={Group 9}}
+\hypersetup{colorlinks=true,linkcolor=bk,urlcolor=bk,citecolor=bk,pdftitle={ReviewLens: Aspect-Based Sentiment Analysis of Vietnamese Smartphone Reviews},pdfauthor={Group 2}}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \renewcommand{\arraystretch}{1.18}
-\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Ho Chi Minh City University of Technology}\fancyhead[R]{\small Faculty of Computer Science and Engineering}\fancyfoot[L]{\small ReviewLens \textperiodcentered{} Group 9}\fancyfoot[R]{\thepage}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Ho Chi Minh City University of Technology}\fancyhead[R]{\small Faculty of Computer Science and Engineering}\fancyfoot[L]{\small ReviewLens \textperiodcentered{} Group 2}\fancyfoot[R]{\thepage}
 \newcommand{\startsection}[1]{\clearpage\section{#1}}
 \providecommand{\SuspendTagging}[1]{}\providecommand{\ResumeTagging}[1]{}
 \setcounter{tocdepth}{1}
@@ -26,19 +26,28 @@
 {\Huge\bfseries ReviewLens}\par\vspace{3mm}
 {\LARGE Aspect-Based Sentiment Analysis of\\Vietnamese Smartphone Reviews}\par
 \vspace{3mm}{\color{bk}\rule{\linewidth}{1pt}}\par
-\vspace{12mm}\begin{tabular}{@{}ll@{}}\textbf{Academic advisor} & Dr. Nguyễn Quốc Minh\\[3mm]
-\textbf{Project team} & Group 9\\[1mm]
-\textbf{Team members} & Phạm Thành Nam\\ & Tô Cao Minh\\ & Phạm Gia Hưng\end{tabular}
+\vspace{6mm}{\large\textbf{Group 2}}\par
+\vspace{1mm}Academic advisor: Dr. Nguyễn Quốc Minh\par
+\vspace{6mm}
+\begin{tabular}{@{}l@{\hspace{14mm}}l@{}}
+\toprule
+\textbf{Full name} & \textbf{Student ID}\\
+\midrule
+Phạm Gia Hưng & 2452431\\
+Tô Cao Minh & 2452767\\
+Phạm Thành Nam & 2352786\\
+\bottomrule
+\end{tabular}\par
 \vfill Ho Chi Minh City, December 2026\end{titlepage}
-\pagenumbering{roman}\hypersetup{pageanchor=true}\section*{Abstract}
-A smartphone review can praise battery life and criticize the camera in the same sentence. ReviewLens assigns a polarity to each mentioned aspect and links the aggregate results to individual Vietnamese comments. We compare a lexical classifier, a recurrent network and pretrained Vietnamese encoders on UIT-ViSFD. We then evaluate the browser release, BamiBERT v2.2, which combines a contextual classifier with rules and a small classifier for short reviews. Replaying the released inference code on all 1,112 development and 2,224 test reviews gives 62.48\% and 65.01\% Joint Macro-F1, respectively. The predecessor scores 64.99\% on Test. The larger observable change concerns short inputs: exact matches increase from 33 to 56 of 90 on a project-authored paraphrase set. These figures characterize different evaluation populations. Rare neutral labels and opinions implied through context remain difficult.
+\pagenumbering{roman}\hypersetup{pageanchor=true}\tableofcontents\clearpage\phantomsection\addcontentsline{toc}{section}{Abstract}\section*{Abstract}
+A single Vietnamese phone review can praise battery life and criticize the camera. We evaluate ten aspect decisions per review on UIT-ViSFD, comparing lexical, recurrent and pretrained systems. Replaying the v2.2 browser model on 2,224 historical Test reviews gives 65.01\% Joint Macro-F1 and 894 entirely correct reviews (40.20\%). We fitted a six-parameter fusion layer using development predictions from BamiBERT and TF-IDF logistic regression. Fusion corrects 131 reviews and introduces 116 new errors, bringing exact accuracy to 40.87\% while Joint Macro-F1 falls to 64.27\%. Paired 95\% intervals for both differences include zero. We retain v2.2 as the default and expose fusion for direct comparison. We publish per-review decisions, label counts, selection results and an overlap analysis.
 \par\textbf{Keywords}\quad Vietnamese NLP, aspect-based sentiment analysis, UIT-ViSFD, BamiBERT, browser inference.
-\tableofcontents\clearpage\pagenumbering{arabic}
+\clearpage\pagenumbering{arabic}
 \section{Research question and data}
-\textbf{What does contextual pretraining buy when a single review discusses several features?} Consider the illustrative sentence \emph{“Pin dùng được cả ngày, nhưng camera chụp ban đêm hơi mờ.”} (“The battery lasts all day, but night photos are a little blurry.”) Its intended outputs include positive battery sentiment and negative camera sentiment. A single rating would hide the distinction. ReviewLens evaluates both how well a model makes this distinction and whether its predictions can support an auditable product report.
+\textbf{How do lexical, recurrent and pretrained encoder systems compare on joint aspect--sentiment prediction, and can a lexical model help the deployed encoder get all ten decisions right?} Consider the illustrative sentence \emph{“Pin dùng được cả ngày, nhưng camera chụp ban đêm hơi mờ.”} (“The battery lasts all day, but night photos are a little blurry.”) Its intended outputs include positive battery sentiment and negative camera sentiment. A single rating would hide the distinction. ReviewLens evaluates both how well a model makes this distinction and whether its predictions can support an auditable product report.
 
-Given a review $x$, the output is a vector of ten decisions, one per predefined aspect. Each decision takes a value in $\{\mathrm{NONE},\mathrm{Negative},\mathrm{Neutral},\mathrm{Positive}\}$. NONE means that no sentiment was annotated for that aspect. Neutral means that the aspect was annotated with neutral polarity. The label scheme allows different sentiments across aspects but only one per aspect within a review.
-\begin{table}[h]\centering\caption{Official UIT-ViSFD splits used throughout ReviewLens.}\begin{tabular}{lrrrr}\toprule
+The project set a target of 70\% Joint Macro-F1. Given a review $x$, the output is a vector of ten decisions, one per predefined aspect. Each decision takes a value in $\{\mathrm{NONE},\mathrm{Negative},\mathrm{Neutral},\mathrm{Positive}\}$. NONE means that no sentiment was annotated for that aspect. Neutral denotes an annotated neutral mention. The parser keeps aspect--polarity pairs for the ten targets. A review labeled only OTHERS maps to ten NONE decisions; OTHERS alongside scored pairs adds no decision. The label scheme allows different sentiments across aspects but only one per aspect within a review.
+\begin{table}[H]\centering\caption{Official UIT-ViSFD splits used throughout ReviewLens.}\begin{tabular}{lrrrr}\toprule
 Split & Reviews & Decisions & Labeled mentions & NONE\\\midrule
 Train & 7,786 & 77,860 & 23,872 & 53,988\\
 Dev & 1,112 & 11,120 & 3,316 & 7,804\\
@@ -51,9 +60,26 @@ Test & 2,224 & 22,240 & 6,722 & 15,518\\\bottomrule\end{tabular}\end{table}
 GENERAL--Positive has 3,627 training examples, while STORAGE--Neutral has 11. Median review lengths under the BiLSTM tokenizer are 33, 33 and 34 tokens on Train, Dev and Test. Only 59, 6 and 14 reviews respectively exceed its 128-token limit. These counts do not transfer to BamiBERT's subword tokenizer.
 
 Phan et al. introduced UIT-ViSFD in SA2SL and reported separate F1 scores of 84.48\% for aspects and 63.06\% for sentiment \cite{sa}. Its reported F1 values therefore answer a different question from our joint metric. Their fastText--BiLSTM approach motivates our recurrent baseline. In PhoBERT and BamiBERT, language-model pretraining transfers contextual information from larger corpora \cite{pho,bamipaper}. ReviewLens tests whether these representations improve joint predictions under browser deployment constraints. All four families are compared using the same 30-pair definition.
+\clearpage
+\subsection{Additional training data and label decisions}
+\begin{table}[H]\centering\small\caption{Inputs to the additional training experiments. Every selection is made before its corresponding evaluation.}
+\begin{tabularx}{\linewidth}{p{27mm}rY}\toprule Set & Rows & Selection and supervision\\\midrule
+UIT replay &1,152&Shuffle original Train (seed 42); take the first distinct normalized texts after excluding exact Dev/Test text matches.\\
+External Train &320&Join raw phone reviews to explicit term/polarity records by normalized text. Require one product, six or more words and at least one unambiguous mapped target. Assign by product hash; 77 other reviews form the external audit.\\
+Synthetic &224&Use 68 author-labeled clauses alone or pair clauses with different aspects. Cap reuse, exclude normalized exact duplicates and inherit clause labels. Independent adjudication was unavailable.\\
+Specialist Train &1,163&Start with 1,152 replay rows, apply revised Train labels, then append eleven additional revised reviews passing the normalized-text exclusion.\\
+Short classifier &1,068&1,013 subject/opinion training patterns plus 55 original Train reviews. Extract eligible examples up to 12 whitespace-delimited words and 128 encoded positions. Fit ten multinomial logistic models ($C=0.08$).\\\bottomrule\end{tabularx}\end{table}
+\textbf{External source.} Naut1507/Vietnamese-product-reviewss revision \texttt{fe1b7a4a4e33}. Join \nolinkurl{raw/tgdd_phone_reviews_raw.csv} with \nolinkurl{processed/Dataset_ASC_final.csv}. The external loader screens normalized exact text and word four-gram Jaccard similarity $\geq0.65$ against all UIT splits and previously accepted external rows. Products hashing into bucket zero modulo five enter the audit. Counts by individual rejection reason were not logged. Source checksums and the complete term mapping are in \nolinkurl{research/augmentation/external-inputs.sha256} and \nolinkurl{external_data.py} in the same directory.
+\par\textbf{Mapping examples.} \emph{Pin} maps to Battery, \emph{chụp ảnh} to Camera, \emph{ngoại hình} to Design, \emph{wifi} to Features, \emph{chip} to Performance, \emph{giá bán} to Price, \emph{độ sáng} to Screen, \emph{bảo hành} to Services and accessories, and \emph{bộ nhớ trong} to Storage. Only a single consistent polarity per aspect is supervised. General has no external mapping. Unmapped or conflicting labels carry a loss mask.
+\par\textbf{Label versions.} The native model and the continuation replay use original Train. The specialist trial uses revised Train labels, including the internally reviewed corrections. Original Dev governs model selection and headline scoring. The three revised Dev labels support sensitivity checks only. All Test comparisons use original references. The authored short sets measure diagnostic coverage.
 \startsection{Model families and training protocol}
 \subsection{A short lexical baseline}
-The deployed traditional ML model uses TF-IDF unigram and bigram features followed by multinomial logistic regression for each aspect. For an observed feature $t$, its component before L2 normalization is $(1+\log n_{t,x})\,\mathrm{IDF}_t$. A class receives score $w_{a,c}^\top v_x+b_{a,c}$ for aspect $a$. A familiar phrase such as \emph{pin trâu} (“long-lasting battery”) can therefore contribute directly to the positive battery score. Reordering distant clauses leaves many feature counts unchanged. A linear SVM was also considered during exploration; the released lexical scores belong to logistic regression.
+The deployed traditional ML model uses TF-IDF unigram and bigram features followed by multinomial logistic regression for each aspect. Let $n_{t,x}$ count occurrences of feature $t$ in review $x$. For an observed feature, the unnormalized component and the class score are
+\begin{align}
+ \widetilde v_{t,x} &= (1+\log n_{t,x})\,\mathrm{IDF}_t, \\
+ s_{a,c}(x) &= w_{a,c}^{\mathsf T}v_x+b_{a,c}.
+\end{align}
+Here $v_x$ is the L2-normalized feature vector and $(w_{a,c},b_{a,c})$ are the coefficients and intercept for aspect $a$ and class $c$. A familiar phrase such as \emph{pin trâu} (“long-lasting battery”) can therefore contribute directly to the positive battery score. Reordering distant clauses leaves many feature counts unchanged. A linear SVM was also considered during exploration; the released lexical scores belong to logistic regression.
 \subsection{A recurrent baseline}
 fastText learns a 64-dimensional embedding from training reviews using character $n$-grams of length 3--6 \cite{ft}. A bidirectional LSTM reads each sequence in both directions, with 40 hidden units in each direction. Masked max-pooling reduces the sequence to 80 values; dropout (0.2) and a linear layer produce $10\times4$ logits. fastText vectors stay fixed during classification training. Character fragments help represent spelling variants, but the shared pooled vector must serve every aspect. With only 7,786 training reviews, task-specific embedding training also has limited coverage.
 \subsection{BERT and bidirectional contextualization}
@@ -64,10 +90,53 @@ BERT is an encoder built from stacked Transformer blocks \cite{bert,attention}. 
 Here $M$ masks padding. A query--key dot product scores how strongly one position uses another; the output mixes their value vectors. In a sentence discussing battery and camera, the representation of an adjective can depend on the noun and negation around it. Different heads can learn different dependencies; an attention weight alone does not establish which words caused a prediction.
 
 Masked language modeling trains an encoder to recover masked tokens from surrounding text before labeled ABSA data are used. The original BERT additionally used next-sentence prediction \cite{bert}; variants can use different pretraining objectives. Fine-tuning then updates selected encoder weights and a supervised task head. Pretraining is especially relevant here because the ABSA training set contains very few examples for some aspect--polarity pairs.
+\clearpage
+\subsection*{Inside one BamiBERT encoder block}
+BamiBERT stacks 12 Transformer blocks, numbered 0 to 11 \cite{bami,bamipaper}. Here an \emph{encoder layer} means one complete block. Each block receives one 768-dimensional vector per token and returns a sequence of the same shape. The blocks share a design, and each has its own learned weights. Block 0 receives embeddings; each later block receives the preceding block's output.
+
+\begin{figure}[H]\centering
+\setlength{\unitlength}{1mm}
+\begin{picture}(152,92)
+\small\sffamily
+\put(1,86){\textbf{Across the encoder}}
+\put(82,86){\textbf{Inside one block}}
+\put(3,69){\framebox(61,11){Token embeddings}}
+\put(33.5,69){\vector(0,-1){6}}
+\put(3,52){\framebox(61,11){Blocks 0--7: frozen}}
+\put(33.5,52){\vector(0,-1){6}}
+\put(3,35){\color{bk}\framebox(61,11){Blocks 8--11: trainable}}
+\put(33.5,35){\vector(0,-1){6}}
+\put(3,18){\color{bk}\framebox(61,11){Aspect-specific head: trainable}}
+\put(33.5,18){\vector(0,-1){6}}
+\put(0,2){\makebox(67,10){10 decisions, 4 classes each}}
+\put(82,76){\makebox(51,6){Input token vectors}}
+\put(107.5,76){\vector(0,-1){5}}
+\put(82,61){\framebox(51,10){Multi-head self-attention}}
+\put(107.5,61){\vector(0,-1){5}}
+\put(82,46){\framebox(51,10){Add and normalize}}
+\put(107.5,46){\vector(0,-1){5}}
+\put(82,31){\framebox(51,10){Feed-forward network}}
+\put(107.5,31){\vector(0,-1){5}}
+\put(82,16){\framebox(51,10){Add and normalize}}
+\put(107.5,16){\vector(0,-1){5}}
+\put(77,2){\makebox(61,9){Updated token vectors}}
+\put(107.5,73.5){\color{sea}\line(1,0){33.5}}
+\put(141,73.5){\color{sea}\line(0,-1){22.5}}
+\put(141,51){\color{sea}\vector(-1,0){8}}
+\put(107.5,43.5){\color{sea}\line(1,0){33.5}}
+\put(141,43.5){\color{sea}\line(0,-1){22.5}}
+\put(141,21){\color{sea}\vector(-1,0){8}}
+\end{picture}
+\par\small\textbf{Encoder diagram.} ReviewLens fine-tuning (left) and the computation repeated inside every block (right). Each side arrow carries the input of a sublayer to its residual addition.
+\end{figure}
+
+Consider \emph{Camera chụp đêm hơi mờ} (“The camera takes slightly blurry photos at night”). Self-attention lets the representation of \emph{mờ} incorporate information from other token positions, including those associated with the camera and night photography. The block adds this contextual update to its input and normalizes the sum. A feed-forward network then transforms each position separately, using the same weights at every position. A second residual addition and normalization produce the vectors passed to the next block. The example illustrates a possible contextual dependency; the project did not measure attention weights for this sentence.
+
+During top-four fine-tuning, the lower eight blocks supply fixed representations that can be cached. Training updates blocks 8--11 and the task head. At inference, a new review passes through all 12 blocks on the Specialist path. The final encoder block still outputs token vectors; the aspect-specific head described in Section~\ref{sec:aspecthead} converts them into decisions such as Camera / Negative.
 \clearpage\subsection{Pretrained encoders for Vietnamese}
-PhoBERT provides a pretrained Vietnamese baseline \cite{pho}. The project's archived run supplies rounded Dev and Test scores. The available record does not support a matched comparison of its downstream head or training budget. BamiBERT supplies the encoder and tokenizer for the model deployed here \cite{bami,bamipaper}.
-\subsection{The shared BamiBERT head}
-The project uses the BamiBERT backbone and its tokenizer \cite{bami}. Inputs are capped at 128 token positions. The lower encoder layers are fixed; their outputs are cached during training. Blocks 8--11 and the task head are trainable. This limits training cost while allowing upper-layer representations to specialize.
+PhoBERT expects external Vietnamese word segmentation before its subword tokenizer (\href{https://github.com/VinAIResearch/PhoBERT}{official preprocessing instructions}). The archived checkpoint lacks a verified preprocessing log. PhoBERT provides a pretrained Vietnamese baseline \cite{pho}. The project's archived run supplies rounded Dev and Test scores. The available record does not support a matched comparison of its downstream head or training budget. BamiBERT supplies the encoder and tokenizer for the model deployed here \cite{bami,bamipaper}.
+\subsection{The shared BamiBERT head}\label{sec:aspecthead}
+The project uses the BamiBERT backbone and its tokenizer \cite{bami}. BamiBERT tokenizes normalized raw Vietnamese directly. ReviewLens limits each input to 128 token positions during training and inference. The lower encoder layers are fixed; their outputs are cached during training. Blocks 8--11 and the task head are trainable. This limits training cost while allowing upper-layer representations to specialize.
 
 Let $h_i\in\mathbb{R}^{768}$ be the final state at valid position $i$. A $768\rightarrow160\rightarrow10$ network with tanh gives token scores $s_{i,a}$. The aspect-specific summary and classifier are
 \begin{align}
@@ -79,62 +148,80 @@ $\mathcal V$ excludes padding, $h_0$ is the first-token state and $g$ maps the c
 \subsection{Optimization and checkpoint selection}
 The BiLSTM used AdamW (learning rate 0.003), batch size 64, a gradient norm limit of 1 and class-weighted cross-entropy. Skip-gram embeddings were trained for ten epochs on Train only. Seed 42 was used for the classifier. The best Dev checkpoint was epoch 12 of 12. For BamiBERT, AdamW used learning rates of $3\times10^{-5}$ for the trainable encoder blocks and $3\times10^{-4}$ for the head, with effective batch size 32 and weights based on Train label frequencies. Epoch 6 was selected on Dev. Test was reserved for final evaluation in the new BiLSTM run.
 
+\par\textbf{Training objective.} For a batch of $B$ UIT reviews, let $y_{i,a}$ be the gold class for aspect $a$ in review $i$ and $p_{i,a,c}$ the softmax probability of class $c$ from that aspect's four logits. The native training code averages weighted cross-entropy over all $10B$ decisions:
+\[
+\mathcal L=-\frac{1}{10B}\sum_{i=1}^{B}\sum_{a=1}^{10}w_{a,y_{i,a}}\log p_{i,a,y_{i,a}}.
+\]
+For a review labeled Battery / Positive and Camera / Negative, two terms score these polarities and eight score NONE. Each term uses the weight of its gold class, defined below. Gradients update the head and blocks 8--11. In the separate continuation experiment (Section~3.2), unmapped or conflicting external labels are masked and contribute no loss.
 \begin{figure}[!ht]\centering\includegraphics[width=.76\linewidth]{assets/learning.pdf}\caption{Native training curves on Dev. Conversion and subsequent task heads are evaluated separately.}\end{figure}
-\startsection{From the encoder to BamiBERT v2.2}
+\par\textbf{Class weights.} For aspect $a$, let $n_{a,c}$ count training reviews in class $c$, including NONE among the four classes. Their counts sum to $N$, the number of training reviews. The capped weight and the weight used by native BamiBERT are
+\begin{align}
+ \widetilde w_{a,c} &= \min\!\left\{5,\sqrt{\frac{N}{4\max\{1,n_{a,c}\}}}\right\}, \label{eq:capped-weight}\\
+ w_{a,c} &= \frac{N\,\widetilde w_{a,c}}{\sum_{j=1}^{4} n_{a,j}\,\widetilde w_{a,j}}. \label{eq:normalized-weight}
+\end{align}
+Equation~\eqref{eq:normalized-weight} gives a mean weight of one across training reviews for each aspect. The BiLSTM uses Eq.~\eqref{eq:capped-weight} directly.
+\section{From the encoder to BamiBERT v2.2}
 \subsection{Which parameters should learn?}
-Starting from the same pretrained encoder and newly initialized task head (seed 42), we compared seven epochs of head-only training against updating the top four encoder blocks with the head. Peak native Dev Joint Macro-F1 was 57.71\% for the frozen encoder (epoch 7) and 63.69\% for top-four tuning (epoch 6). The 5.98-point difference supports tuning upper layers in this training configuration. A single seed limits the generality of that result.
+Starting from the same pretrained encoder and newly initialized task head (seed 42), we compared seven epochs of head-only training against updating the top four encoder blocks with the head. Peak native Dev Joint Macro-F1 was 57.71\% for the frozen encoder (epoch 7) and 63.69\% for top-four tuning (epoch 6). The 5.98-point difference supports tuning upper layers in this training configuration. A single seed limits the generality of that result. Table~\ref{tab:lineage} traces the selected checkpoint through export and release.
 
 \subsection{Do more reviews improve the exported model?}
 For a separate continuation experiment we fixed the already fine-tuned, exported encoder and updated its existing task head. We replayed 1,152 unique UIT training reviews, added 320 external smartphone reviews with partially mapped labels, and constructed 224 synthetic reviews from 68 labeled clauses. Missing external labels were masked. Exact and near-duplicate screening covered all UIT splits. Products were separated between external training and audit. Synthetic examples entered training only. The underlying external source is \href{https://huggingface.co/datasets/Naut1507/Vietnamese-product-reviewss}{Vietnamese product reviews}. Dev contains 1,112 original reviews.
 
-\begin{center}\begin{tabular}{lrrr}\toprule
+\begin{table}[H]\centering\small\caption{Continuation experiments. Dev Joint Macro-F1 (percent) after two epochs with matched update counts.}\label{tab:continuation}\begin{tabular}{lrrr}\toprule
 Continuation data & Seed 42 & Seed 73 & Seed 101\\\midrule
 UIT replay & 61.91 & 62.26 & 62.26\\
 Replay + external & 62.08 & 62.21 & 62.19\\
 Replay + external + synthetic & 62.21 & 62.67 & 62.35\\\bottomrule
-\end{tabular}\\\small Dev Joint Macro-F1 (\%). Each arm used equal update counts and two epochs.\end{center}
+\end{tabular}\end{table}
 The released parent scored 62.27\%. The prespecified combined candidate (seed 42) changed the score by $-0.07$ points, with a paired review-bootstrap 95\% interval of $[-1.48,+1.45]$ points. The combined arm beat matched replay at all three seeds, but the interval crossed zero against the released parent. The parent was retained at this stage. We did not score the candidate on historical Test.
 
 \subsection{Specializing two aspects}
 The exported encoder and base head were frozen. Two residual attention classifiers adjusted the four logits for Features and Performance after training on 1,163 reviews. On the original Dev labels, target-aspect errors fell from 354 to 335. Overall Joint Macro-F1 rose from 62.27\% to 62.47\%. The paired 95\% bootstrap interval for this difference was $[-0.12,+0.55]$ percentage points. The Specialist reached 64.99\% on Test. The training audit recorded 45 Train and three Dev corrections. All official results in this report use the original evaluation labels.
-\clearpage\subsection{Short reviews, slang and the fallback path}
-A standalone verdict can express sentiment without naming a phone feature. The release assigns a recognized product-level verdict such as \emph{dỏm} (poor quality) to General. An explicit cue such as \emph{camera} narrows the target. An isolated intensifier alone supplies insufficient evidence for an opinion.
-\begin{table}[!ht]\centering\small\caption{Decision sequence for a new review in the browser. Processing stops at the first accepted output.}
+\subsection{Short reviews, slang and the fallback path}
+In Vietnamese smartphone reviews, \emph{pin trâu} describes long battery life, while \emph{chơi game lag} describes a game that stutters during play. In Table~\ref{tab:short-examples}, the informal intensifiers \emph{vãi} and \emph{vcl} strengthen praise and criticism, respectively. The two reviews match the slang rules directly: the phrases supply the aspect and polarity, and the intensifiers add emphasis. By comparison, a standalone verdict such as \emph{Không tốt} targets General, while a reaction such as \emph{OMG!} yields no mention.
+\begin{table}[H]\centering\small\caption{Decision sequence for a new review in the browser. Processing stops at the first accepted output.}
 \begin{tabularx}{\linewidth}{p{25mm}YY}\toprule Stage & Acceptance condition & Output\\\midrule
 Phrase or slang rules & The full phrase or all supported clauses match. Ordinary short patterns allow up to 12 words. The slang matcher allows up to 28. & A set of labeled mentions, or an empty set for a recognized expression without a verdict. Rule hits have no probability.\\
 Short classifier & Eligible input of up to eight words, one aspect scoring at least 0.90 and all other aspects scoring NONE at least 0.75. & Ten aspect decisions from logistic classifiers on the encoder's first-token representation.\\
 Specialist & Remaining inputs, including unresolved clauses or competing sentiments for one aspect. & Ten contextual four-way predictions. Reported scores have not been calibrated.\\\bottomrule\end{tabularx}\end{table}
 The short classifier was fitted on 1,013 generated examples and 55 short UIT training reviews. Original Dev and Test remained evaluation sets.
-\begin{table}[!ht]\centering\small\caption{Illustrative v2.2 outputs. A mention requires both a target and a polarity.}\begin{tabular}{ll}\toprule Vietnamese review & Predicted mentions\\\midrule
-dỏm & General / Negative\\
-camera dỏm & Camera / Negative\\
-chụp như qq & Camera / Negative\\
-pin trâu vãi mà chụp như qq & Battery / Positive and Camera / Negative\\
-vcl & No mention\\\bottomrule\end{tabular}\end{table}
+\begin{table}[H]\centering\small\caption{Illustrative v2.2 outputs for short Vietnamese reviews. The first two rows match the slang rules.}\label{tab:short-examples}\begin{tabular}{ll}\toprule Vietnamese review & Predicted mentions\\\midrule
+Pin trâu vãi ! & Battery / Positive\\
+Chơi game lag vcl & Performance / Negative\\
+Không tốt & General / Negative\\
+Camera không tốt & Camera / Negative\\
+Chụp đêm hơi mờ & Camera / Negative\\
+Pin dùng lâu nhưng chụp đêm hơi mờ & Battery / Positive and Camera / Negative\\
+OMG! & No mention\\\bottomrule\end{tabular}\end{table}
 \clearpage\subsection{Using the live demo}
 \begin{figure}[!ht]\centering\includegraphics[width=\linewidth]{reviewlens-live.jpg}
 \caption{Live v2.2 output for one review that praises battery life and criticizes the camera at night. The interface shows two mentions, one positive and one negative. Screenshot captured from the public demo on 5 December 2026.}\label{fig:live}\end{figure}
 Open the \href{https://henrypham203.github.io/reviewlens-vietnamese-absa/}{ReviewLens dashboard}, select BamiBERT v2.2, enter one review per line and run the analysis. Expand a row to inspect its aspects. The donut counts predicted mentions: a two-aspect review can increment two slices. CSV inference uses the same pipeline for up to 300 reviews per batch. The preloaded Dev view displays archived Specialist predictions. The release evaluation below reprocesses the original review text with v2.2.
 \par In Figure~\ref{fig:live}, each slice is 50\% because each polarity accounts for one of two detected mentions. The displayed 85.0\% for Battery / Positive and 95.8\% for Camera / Negative are scores of the model on those decisions. A confidence value refers to one prediction, while the donut percentage describes the composition of the displayed batch. Neither number measures corpus-level accuracy.
-\par To demonstrate the difference between a product verdict and an aspect-specific complaint, enter \emph{dỏm} on one line and \emph{camera dỏm} on the next. Expand both rows. Both contribute to the negative slice, while their aspect labels identify different targets.
+\par To demonstrate the difference between a product verdict and an aspect-specific complaint, enter \emph{Không tốt} on one line and \emph{Camera không tốt} on the next. Expand both rows. Both contribute to the negative slice, while their aspect labels identify different targets.
 \startsection{Benchmark results}
-For each of the 30 pairs of ten aspects and three sentiments, $F1_k=2TP_k/(2TP_k+FP_k+FN_k)$, with zero for an empty denominator. Joint Macro-F1 is $\tfrac1{30}\sum_k F1_k$. NONE does not have its own summand but affects false positives and false negatives. An all-NONE predictor would get 70.18\% decision accuracy on Dev and zero Joint Macro-F1.
-\begin{table}[!ht]\centering\small\caption{Joint Macro-F1 on the official UIT-ViSFD splits (percent).}\begin{tabular}{lrrl}\toprule System & Dev & Test & Evidence\\\midrule
-TF-IDF + logistic regression & 51.90 & 54.14 & Archived web-weight rescore\\
-fastText + BiLSTM & 54.04 & 53.26 & Archived seed 42\\
-PhoBERT & 54.83 & 57.02 & Historical, rounded\\
+Index the 30 aspect--sentiment pairs by $k$. For each pair, count true positives ($\mathrm{TP}_k$), false positives ($\mathrm{FP}_k$) and false negatives ($\mathrm{FN}_k$) across reviews. Each pair has equal weight:
+\begin{align}
+ F_{1,k} &= \frac{2\,\mathrm{TP}_k}{2\,\mathrm{TP}_k+\mathrm{FP}_k+\mathrm{FN}_k}, \label{eq:pair-f1}\\
+ F_{1,\mathrm{macro}} &= \frac{1}{30}\sum_{k=1}^{30}F_{1,k}. \label{eq:macro-f1}
+\end{align}
+We set $F_{1,k}=0$ when the denominator is zero. NONE does not have its own summand but affects false positives and false negatives. An all-NONE predictor would get 70.18\% decision accuracy on Dev and zero Joint Macro-F1.
+\begin{table}[H]\centering\small\caption{Joint Macro-F1 on the official UIT-ViSFD splits (percent).}\begin{tabular}{lrrl}\toprule System & Dev & Test & Evidence\\\midrule
+TF-IDF + logistic regression & 51.90 & 54.14 & Web weights replayed\\
+fastText + BiLSTM & 54.04 & 53.26 & Seed 42, counts rechecked\\
+PhoBERT & 54.83 & 57.02 & Historical only, rounded\\
 BamiBERT Specialist & 62.47 & 64.99 & Exported predecessor\\
-\textbf{BamiBERT v2.2} & 62.48 & 65.01 & Full release replay\\\bottomrule\end{tabular}\end{table}
+\textbf{BamiBERT v2.2} & 62.48 & 65.01 & Full release replay\\ Fusion v3 & --- & 64.27 & Dev used for fitting\\\bottomrule\end{tabular}\end{table}
 The lexical baseline exceeds the recurrent model by 0.88 points on Test despite the opposite ordering on Dev. The recurrent model learned its static embeddings from 7,786 training reviews and uses one pooled vector for every aspect. Vocabulary coverage and pooling are plausible explanations. Separating these effects requires controlled ablations. The archived PhoBERT result also differs in training provenance.
 \subsection{Detection and sentiment assignment}
 Detection counts a true positive whenever gold and prediction both mention the same aspect. Joint micro-F1 additionally requires the same polarity. A polarity substitution creates one false positive and one false negative in the joint count. Conditional polarity accuracy divides correct aspect--polarity matches by correctly detected aspects. Exact review accuracy requires all ten decisions to match.
-\begin{table}[!ht]\centering\small\caption{Full v2.2 replay. Scores are percentages. The unit in the final row is one review.}\begin{tabular}{lrr}\toprule Metric & Dev & Test\\\midrule
+\begin{table}[H]\centering\small\caption{Full v2.2 replay. Scores are percentages. The unit in the final row is one review.}\begin{tabular}{lrr}\toprule Metric & Dev & Test\\\midrule
 Aspect detection micro-F1 & 89.85 & 89.37\\
 Aspect--polarity micro-F1 & 80.46 & 79.57\\
 Joint Macro-F1 (30 pairs) & 62.48 & 65.01\\
 Polarity accuracy on correct detections & 89.54 & 89.04\\
 Exact review accuracy & 41.64 & 40.20\\\bottomrule\end{tabular}\end{table}
-\clearpage\subsection{How the five systems compare}
+\clearpage\subsection{Comparison of the five pre-fusion systems}
 \begin{figure}[!ht]\centering
 \setlength{\unitlength}{1mm}\begin{picture}(146,55)
 \put(48.0,7){\color{black!16}\line(0,1){41}}\put(48.0,3){\makebox(0,0){\scriptsize 50}}
@@ -156,10 +243,34 @@ Exact review accuracy & 41.64 & 40.20\\\bottomrule\end{tabular}\end{table}
 \caption{Joint Macro-F1 (percent) by model. Open circles indicate Dev and filled circles indicate Test. The horizontal axis starts at 50\% to make the differences legible. The last two rows nearly coincide.}\end{figure}
 \textbf{Where the gain occurs.} The contextual v2.2 system leads the lexical baseline by 10.87 percentage points on Test. Almost the entire difference is already present in the Specialist predecessor. The short-input changes primarily improve selected informal expressions. A substantial gain on a small challenge set is compatible with a small change on a much larger corpus dominated by longer reviews.
 \par\textbf{Worked example.} Consider one review with gold Battery / Positive and Camera / Negative. A prediction of Battery / Positive and Camera / Neutral detects both aspects. It produces one correct pair, one spurious Camera / Neutral pair and one missed Camera / Negative pair. Detection F1 on the example is 100\%, joint micro-F1 is 50\%, and whole-review exact match is zero. A classwise macro score is only meaningful here when aggregated over the full benchmark and its fixed label inventory.
-\par\textbf{Interpretation.} Joint Macro-F1 assigns Storage / Neutral the same weight as General / Positive. For a dashboard that surfaces rare complaints, this makes failures on low-volume categories visible. The per-class supports on the following page show how much evidence contributes to each estimate.
-\startsection{What the release still gets wrong}
+\par\textbf{Interpretation.} Joint Macro-F1 assigns Storage / Neutral the same weight as General / Positive. For a dashboard that surfaces rare complaints, this makes failures on low-volume categories visible. The per-class supports in Section~\ref{sec:errors} show how much evidence contributes to each estimate.
+\clearpage
+\subsection{Deployment stages and paired evaluation}
+\label{sec:paired}
+\begin{table}[H]\centering\small\caption{Model versions and deployment stages. Dev and Test columns give Joint Macro-F1 on the original labels (percent).}\label{tab:lineage}
+\begin{tabularx}{\linewidth}{p{21mm}Yrr}\toprule Stage & Execution path and changed component & Dev & Test\\\midrule
+Native & Epoch 6, seed 42. Cached lower-block states; PyTorch upper four blocks and aspect head. &63.69& ---\\
+Exported parent & Epoch 6 recorded in parent manifest. Standalone ONNX encoder and head; WASM inference, zero class offsets. &62.27&64.82\\
+Specialist & Same exported encoder and tokenizer. Residual heads modify Features and Performance logits. &62.47&64.99\\
+v2.2 & Same Specialist plus whole-phrase/slang routing and a gated short classifier. &62.48&65.01\\\bottomrule\end{tabularx}\end{table}
+The exporter loads the selected upper-block and head tensors into a full encoder and separate head. It applies dynamic per-channel INT8 quantization to eligible encoder MatMul and Gather operations. Both paths use the same tokenizer revision, NFC normalization, whitespace normalization, a 128-position limit, original Dev labels and the 30-pair macro definition. Native evaluation uses cached lower-block states; the web worker reconstructs the encoder, runs both exported graphs and uses argmax. The archived records identify epoch 6 but do not include a paired token-ID and pre-/post-export logit trace for that checkpoint. The displayed scores differ by 1.42 points (1.41 from unrounded values); attributing the entire gap to quantization would require a matched FP32/INT8 comparison.
+\begin{table}[H]\centering\small\caption{v2.2 routing and paired whole-review outcomes against Specialist. The delta and interval use percentage points of Joint Macro-F1.}\begin{tabular}{lrr}\toprule &Dev&Historical Test\\\midrule
+Rule / short classifier / Specialist &1 / 1 / 1,110&1 / 0 / 2,223\\
+Both correct / both incorrect &462 / 649&893 / 1,330\\
+Newly correct / newly incorrect &1 / 0&1 / 0\\
+Joint Macro-F1 difference &$+0.0096$&$+0.0171$\\
+Paired percentile 95\% interval &$[0,0.0324]$&$[0,0.0545]$\\\bottomrule\end{tabular}\end{table}
+The full replay records the route for each row. We ran Specialist on each row routed elsewhere and reused the identical Specialist output on the fallback path. This reconstructs the published Specialist aggregate on both splits. We resampled whole reviews with replacement, used the same indices for both systems, and recomputed all 30 F1 values each draw (2,000 draws, NumPy seed 42, zero for an empty denominator). With a single changed prediction per split, many resamples omit that review. The interval describes sampling variation conditional on this benchmark and release.
 
-\begin{table}[!ht]\centering\small\caption{Disjoint counts across review--aspect decisions from the v2.2 replay.}\begin{tabular}{lrr}\toprule Outcome & Dev & Test\\\midrule
+\subsection{Inference time and model size}
+\begin{table}[H]\centering\small\caption{v2.2 operating cost on Linux, AMD EPYC 9V74, Node 24.22.3, one WASM thread. Batch size one.}\begin{tabularx}{\linewidth}{Yr}\toprule Measurement & Observed\\\midrule
+Compressed encoder parts plus exported Specialist head on disk &85.90 MiB\\
+First worker prediction including local asset reads and session setup &1.99 s\\
+Warm latency across the next 60 Dev reviews, median / 95th percentile &129 / 355 ms\\\bottomrule\end{tabularx}\end{table}
+The workload uses the first 61 original Dev reviews in order; all used the Specialist route. Timing begins after importing the worker. The asset size excludes the tokenizer, rules and runtime. This local benchmark isolates the inference path; actual browser rendering, network transfer and mobile performance require separate measurements.
+\section{Error analysis and limitations}\label{sec:errors}
+
+\begin{table}[H]\centering\small\caption{Disjoint counts across review--aspect decisions from the v2.2 replay.}\begin{tabular}{lrr}\toprule Outcome & Dev & Test\\\midrule
 Correct aspect and polarity & 2,680 & 5,411\\
 Correct aspect, wrong polarity & 313 & 666\\
 Missed aspect & 323 & 645\\
@@ -177,8 +288,8 @@ Services and accessories & \colorbox{sea!33!white}{\makebox[28mm]{51.5 (167)}} &
 Storage & \colorbox{sea!32!white}{\makebox[28mm]{50.0 (6)}} & \colorbox{sea!32!white}{\makebox[28mm]{50.0 (3)}} & \colorbox{sea!44!white}{\makebox[28mm]{68.3 (18)}}\\
 \bottomrule\end{tabular}\caption{Test F1 for each aspect--polarity pair. Each cell shows F1 in percent and the number of gold examples in parentheses. Darker shading indicates higher F1.}\end{figure}
 For Test, 6,077 predicted mentions match a gold aspect. Of these, 666 have the wrong polarity. The difference between detection and joint micro-F1 therefore measures the additional cost of sentiment mistakes under the same prediction and reference totals.
-\par A neutral storage score measured on three examples is highly sensitive to a single prediction. Price has hundreds of neutral examples, while neutral screen and service labels have far fewer. Macro averaging gives each of these classes one vote. The micro scores are higher because frequent and comparatively easy pairs contribute more decisions.
-\clearpage\subsection{Short-input diagnostics}
+\par A neutral storage score measured on three examples is highly sensitive to a single prediction. Of the 6,077 matched aspects, 5,411 also have the correct polarity. On Test, Services and accessories / Neutral reaches only 19.7\% F1 on 27 gold mentions, and Screen / Neutral reaches 24.2\% on 17. Both pairs receive the same weight in Joint Macro-F1 as the much more frequent General / Positive pair. Macro averaging gives each of these classes one vote. The micro scores are higher because frequent and comparatively easy pairs contribute more decisions.
+\subsection{Short-input diagnostics}
 \begin{figure}[!ht]\centering\small\begin{tabular}{lllr}\toprule Set & System & Exact matches (0--100\%) & Correct / total\\\midrule
 Paraphrases & Specialist & \metricbar{18.33} & 33 / 90\\
  & v2.2 & \metricbar{31.11} & 56 / 90\\[1mm]
@@ -187,30 +298,93 @@ Authored challenge & Specialist & \metricbar{20.41} & 20 / 49\\
 Template variants & v2.2 & \metricbar{50} & 1,538 / 1,538\\\bottomrule
 \end{tabular}\caption{Whole-review exact matches on short-review diagnostics. Bar lengths share a zero baseline and the same 100\% endpoint.}\end{figure}
 The 1,538 template variants share vocabulary and constructions with the rule inventory. The 49-item challenge was visible during release development. Its 46 exact matches measure coverage of those cases. The 90 paraphrases change the wording and expose more errors. None of these sets provides an independent estimate of accuracy on incoming customer traffic.
-\begin{table}[!ht]\centering\small\caption{Three observed challenge failures in v2.2. Gold follows the diagnostic annotation.}\begin{tabular}{lll}\toprule Review & Gold & Prediction\\\midrule
+\begin{table}[H]\centering\small\caption{Three observed challenge failures in v2.2. Gold follows the diagnostic annotation.}\begin{tabular}{lll}\toprule Review & Gold & Prediction\\\midrule
 Nắng lên chẳng thấy màn & Screen / Negative & General / Positive\\
 Mới lưu tí đã đầy & Storage / Negative & No mention\\
 Camera chụp đẹp không? & No mention & Camera / Positive\\\bottomrule\end{tabular}\end{table}
 The first two examples imply poor sunlight visibility and insufficient storage. The third asks a question containing a positive adjective. Useful new annotations would cover indirect feature references and distinguish questions from asserted judgments. For conflicting opinions about one aspect, the four-way output requires a single decision and can lose information even when both clauses are understood.
-\subsection{Lessons learned, limitations and future work}
-\textbf{What we learned.} BamiBERT v2.2 reached 65.01\% Test Joint Macro-F1, 4.99 percentage points below the target. The short-review changes corrected 23 more whole reviews on the 90 paraphrases, while the official score changed by only 0.02 points relative to Specialist. Pair a targeted test with a corpus-wide score before deciding whether a change helps.
-\par\textbf{Limits.} The team authored the short-review sets. A single polarity per aspect compresses mixed opinions, and a question can trigger a false assertion. Neutral storage has only three Test examples.
-\par\textbf{Next experiment.} Freeze v2.2, collect reviews from new products or channels and have two annotators independently label questions, slang and conflicting opinions. Resolve disagreements before scoring. Report per-group errors alongside Joint Macro-F1 and measure cold-start and warm inference times on phones.
+\startsection{Can we improve whole-review accuracy?}
+Only 894 of 2,224 Test reviews had ten correct predictions under v2.2. One extra aspect can invalidate an otherwise correct review. We therefore studied exact accuracy alongside the primary Joint Macro-F1 score. For $N$ reviews, exact accuracy is
+\[
+ E=\frac{1}{N}\sum_{i=1}^{N}\prod_{a=1}^{10}\mathbf{1}[\hat y_{ia}=y_{ia}].
+\]
+\subsection{Combining two frozen predictors}
+For a review routed to Specialist, let $p_{ac}$ and $q_{ac}$ be the probabilities from BamiBERT Specialist and TF-IDF logistic regression for aspect $a$ and class $c$. Fusion v3 computes
+\[
+ s_{ac}=u\log(\max(p_{ac},10^{-12}))+v\log(\max(q_{ac},10^{-12}))+b_c+\delta_c,\qquad
+ \hat y_a=\arg\max_c s_{ac}.
+\]
+The two slopes and four intercepts are shared across aspects. We minimized summed four-class cross-entropy with penalty $\lVert(u,v,b)\rVert_2^2$ using L-BFGS-B. We fitted the layer with zero offsets, then varied the NONE and Neutral offsets during selection. Softmax produces display scores whose calibration is unknown. Both upstream models and the v2.2 rule and short-head paths stayed fixed.
+
+\textbf{Training population.} We set aside two Dev reviews routed to the short paths and three matching Train after Unicode NFC normalization, lowercasing and whitespace collapse. We used the remaining 1,107 reviews for five-fold cross-fitting, assigning normalized texts by SHA-256 modulo five. Each held-out prediction used fusion parameters fitted on the other four folds. Dev had already informed BamiBERT checkpoint selection. These exploratory comparisons reuse Dev.
+\begin{table}[H]\centering\small
+\caption{Out-of-fold results on 1,107 eligible Dev reviews (percent). The two shifts apply to NONE and Neutral respectively.}
+\begin{tabular}{lrrrrr}\toprule
+Method & NONE & Neutral & Exact & Macro-F1 & Pair micro-F1\\\midrule
+Original decisions & 0 & 0 & 41.64 & 62.51 & 80.46\\
+Single-source adjustment & $-0.2$ & 0 & 42.55 & 60.15 & 80.55\\
+Fusion, no offsets & 0 & 0 & 43.18 & 60.12 & 81.59\\
+Fusion, aspect intercepts & $-0.4$ & 0 & 44.26 & 61.20 & 81.99\\
+\textbf{Shared fusion (v3)} & $-0.6$ & $+0.8$ & \textbf{43.72} & \textbf{63.68} & 81.31\\\bottomrule
+\end{tabular}\end{table}
+The initial grid improved exact match at a cost to macro scores. We expanded the Dev search to six NONE offsets and five Neutral offsets for each of three model families. After inspecting Dev, we favored compact models gaining at least two exact points without reducing macro, then maximized macro. This adaptive selection can make Dev results optimistic. All 90 candidates and the baseline appear in \nolinkurl{research/v3/selection.csv}.
+\par\textbf{Final fit.} Refitting on the eligible reviews gave $u=0.4942$, $v=0.4638$ and four intercepts. The values were $(0.3644,-0.0692,-0.2963,0.0011)$ in NONE, Negative, Neutral, Positive order. We fixed these parameters and offsets before running the new Test comparison.
+\clearpage
+\subsection{Paired comparison on historical Test}
+The full replay used original labels for 2,224 reviews. Of these, 2,223 used fusion and one matched a rule. No Test labels entered the fit. Earlier project versions had already exposed historical Test results.
+\begin{table}[H]\centering
+\caption{Results on the same reviews. Score changes are percentage points calculated before rounding.}
+\begin{tabular}{lrrr}\toprule
+Measure & v2.2 & Fusion v3 & Change\\\midrule
+Fully correct reviews & 894 & 909 & $+15$\\
+Exact review accuracy (\%) &40.20 &40.87 &$+0.67$\\
+Joint Macro-F1 (\%) &65.01 &64.27 &$-0.74$\\
+Pair micro-F1 (\%) &79.57 &80.21 &$+0.63$\\
+Detection micro-F1 (\%) &89.37 &89.93 &$+0.57$\\\midrule
+Correct aspect and polarity &5,411 &5,474 &$+63$\\
+Wrong polarity &666 &664 &$-2$\\
+Missed aspect &645 &584 &$-61$\\
+Spurious aspect &801 &790 &$-11$\\\bottomrule\end{tabular}\end{table}
+\textbf{Uncertainty.} Fusion corrected 131 reviews and introduced 116 new whole-review errors. Both systems got 778 reviews right and 1,199 wrong. We resampled paired reviews 2,000 times with replacement using NumPy seed 42 and recomputed each score. Percentile 95\% intervals for the differences were $[-0.67,+2.07]$ for exact accuracy and $[-2.95,+1.90]$ for Joint Macro-F1. Both include zero. These intervals condition on fitted models and omit training variability.
+
+\textbf{Why the two scores diverge.} Storage / Neutral had three gold mentions. Its F1 fell from 50 to zero, contributing $-50/30=-1.67$ points to the macro difference. The other 29 pairs together offset about 0.93 points. All 30 remain in the reported result.
+
+\textbf{Overlap check.} Test indices 177, 242, 293, 793 and 1164 matched Train texts under the normalization above. Removing them leaves 2,219 reviews. Exact accuracy moves from 40.11\% to 40.78\% and macro from 64.89\% to 64.13\% on this subset. This check covers exact normalized matches only.
+
+\textbf{Examples for the live demo.} At zero-based Test index 1241, the review includes “so vs tầm giá”. Fusion changes Price from Positive to the annotated Neutral and restores an exact match. At index 1411, the reviewer praises smooth operation but describes game lag. Fusion changes Performance from the annotated Neutral to Positive. Both outcomes can be inspected by selecting Fusion v3 on the same inputs.
+\par\textbf{Release decision.} Keep v2.2 as the default and offer Fusion v3 as an option for live text and CSV analysis. Fusion adds a lexical weight file and a second score calculation. The v2.2 latency figures do not apply to v3.
 \startsection{Reproducibility}
-The full replay processed each original Dev and Test review once through the web worker using the short-hybrid option with its published tokenizer, encoder, head and rule files. Node ran the bundled ONNX/WASM implementation. Gold labels were parsed independently from the original CSV files into ten positions. Predictions and references were compared in the aspect order declared by the release manifest. No training ran during this replay.
-\par\textbf{Source and execution.} The \href{https://github.com/henrypham203/reviewlens-vietnamese-absa}{project repository} contains the original splits, inference code, model assets and historical experiments. To run the demo locally from the repository root:
+\textbf{Evidence by model.} The project repository is at\newline \url{https://github.com/henrypham203/reviewlens-vietnamese-absa}. It contains the application, benchmark splits, model assets and evaluation code. The v2.2 reference commit is \texttt{3ba4be9d9f85}. Use the updated tree containing \nolinkurl{research/v3/} for fusion. The release identifier for the new worker begins with \texttt{85e3e15bfb56}. Its parent hybrid manifest begins with \texttt{7aeaf86ae7fa}.
+\begin{itemize}
+\item TF-IDF was replayed using the published web coefficients. BiLSTM was checked from archived 30-pair counts in \nolinkurl{research/results/}. Neither baseline was retrained for this comparison.
+\item PhoBERT is a historical reference. The comparison script transcribes two rounded values. We lack per-review outputs to recompute those values and exclude PhoBERT from paired claims.
+\item The v3 worker records both original and fused decisions on each review. The two short paths keep their original labels.
+\end{itemize}
+\textbf{Run from the project root.} Use Node 24, Python, NumPy and SciPy. The repository includes ONNX and WASM files. The web demo runs at \url{http://127.0.0.1:8000} after starting the first command in a separate terminal.
 \begin{verbatim}
-python -m http.server 8000 --directory local-web
+python -m http.server 8000 --bind 127.0.0.1 --directory local-web
+mkdir runs
+node research/v3/run.mjs Dev fusion > runs/Dev.jsonl
+node research/v3/run.mjs Test fusion > runs/Test.jsonl
+python research/v3/score.py runs
 \end{verbatim}
-Open \url{http://127.0.0.1:8000}. The source archive accompanying this report contains the replay script, per-review outputs, and per-pair counts. The following commands reproduce the inference when the supplied script is copied into the repository's research/short-reviews directory. Run from the repository root:
+\textbf{Rebuild the layer.} In a working copy, generate Dev predictions with \texttt{short-hybrid}, then fit, rebuild and rerun the commands above. The fit replaces the local fusion specification and search table.
 \begin{verbatim}
-mkdir -p ../paper
-node research/short-reviews/report-run.mjs Dev
-node research/short-reviews/report-run.mjs Test
+node research/v3/run.mjs Dev short-hybrid > runs/base.jsonl
+python research/v3/fit.py runs/base.jsonl
+python research/v3/build.py
 \end{verbatim}
-\textbf{Release identity.} Hybrid manifest: \texttt{7aeaf86ae7fa}; Specialist parent: \texttt{57e3939e6ef7}. The bundled replay records one gold vector, one predicted vector and one routing decision per review, in original CSV order. Per-pair integer counts allow the reader to recompute each F1 before rounding.
-\par\textbf{Limits of replication.} Baseline entries retain their documented provenance. PhoBERT was available as rounded scores. The project did not retrain that checkpoint or measure mobile latency for v2.2. The 70\% threshold is a project target. Repeated inspection of a historical Test set motivates external validation.
-\clearpage\addcontentsline{toc}{section}{References}
+\textbf{Trace a number.} In \nolinkurl{research/v3/Test-rows.csv}, keep label vectors as strings. Compare gold and each prediction across all ten positions for exact match. In \nolinkurl{Test-pairs.csv}, compute each F1 from the fusion TP, FP and FN, then average all 30. \nolinkurl{Test.json} stores paired changes, error counts, intervals and overlap checks.
+\par\textbf{Scope.} The stored Dev table in the demo identifies its own baseline. Product examples for A51/A71 use dataset annotations. Uploaded CSV files use predictions from the selected model.
+\clearpage\section{Conclusion and future work}
+The best observed Test Joint Macro-F1 among the reported systems is 65.01\% for BamiBERT v2.2, 4.99 percentage points below the project target. Adding lexical predictions recovered 15 whole reviews on balance. A decline in macro performance and uncertainty about repeatability prevent us from claiming a general improvement.
+
+\textbf{What the experiments support.} Short-review rules changed only one Test outcome relative to Specialist, despite larger improvements on the team's own short sets. Fusion changed many more outcomes in both directions. A higher count of exact matches can mask failures on a rare class.
+
+\textbf{Limitations.} Test results have been examined across releases. Dev was used for upstream model selection, fusion fitting and search. The fitted layer's full-Dev score cannot serve as independent validation. A high softmax score can accompany a misclassified question. This project has not measured the cost of fusion on mobile devices.
+
+\textbf{Next evaluation.} Lock both versions before collecting reviews from new products and channels. Have two annotators independently label questions, mixed opinions and low-frequency aspects, then adjudicate conflicts. Keep a natural-frequency sample separate from the rare-label challenge set. Report paired changes in exact match and Joint Macro-F1 alongside latency.
+\clearpage\phantomsection\addcontentsline{toc}{section}{References}
 \begin{thebibliography}{9}
 \bibitem{sa} L. L. Phan et al., SA2SL: From Aspect-Based Sentiment Analysis to Social Listening System for Business Intelligence, 2021. \url{https://arxiv.org/abs/2105.15079}. Dataset: \url{https://github.com/LuongPhan/UIT-ViSFD}.
 \bibitem{ft} P. Bojanowski et al., Enriching Word Vectors with Subword Information, TACL, 2017. \url{https://aclanthology.org/Q17-1010/}.
@@ -219,6 +393,17 @@ node research/short-reviews/report-run.mjs Test
 \bibitem{pho} D. Q. Nguyen and A. T. Nguyen, PhoBERT: Pre-trained language models for Vietnamese, Findings of EMNLP, 2020. \url{https://aclanthology.org/2020.findings-emnlp.92/}.
 \bibitem{bami} Qualcomm AI Research, BamiBERT model card and tokenizer. \url{https://huggingface.co/Qualcomm-AI-Research/BamiBERT}.
 \bibitem{bamipaper} D. Q. Nguyen et al., BamiBERT: A New BERT-based Language Model for Vietnamese, 2026. \url{https://arxiv.org/abs/2607.02259}.
-\bibitem{project} Group 9, ReviewLens source code and evaluation artifacts. \url{https://github.com/henrypham203/reviewlens-vietnamese-absa}.
+\bibitem{project} Group 2, ReviewLens source code and evaluation artifacts. \url{https://github.com/henrypham203/reviewlens-vietnamese-absa}.
 \end{thebibliography}
+\clearpage\phantomsection\addcontentsline{toc}{section}{Contributions}
+\section*{Contributions}
+The following statements describe the work assigned to each member of Group 2. The evidence map in the reproducibility section identifies what could be verified.
+\par\medskip\noindent
+{\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.45}
+\begin{tabularx}{\linewidth}{|p{30mm}|Y|}\hline
+\textbf{Member / ID} & \textbf{Responsibilities and deliverables}\\\hline
+\textbf{Phạm Thành Nam}\newline 2352786 & \textbf{Team leader.} Coordinated the modeling, evaluation and web workstreams and prepared the group presentation. Led BamiBERT optimization, including the comparison of head-only training with fine-tuning the top four encoder blocks. Compared development results to select the checkpoint and reviewed short-comment failures for the v2.2 release. Brought the model comparison, error analysis and demo results together in the final report.\\\hline
+\textbf{Phạm Gia Hưng}\newline 2452431 & \textbf{PhoBERT baseline and model comparison.} Took responsibility for the PhoBERT comparison on Vietnamese smartphone reviews. Compiled its archived Dev and Test scores for comparison with the lexical, recurrent and BamiBERT systems. Documented the limits of the comparison, including the rounded PhoBERT scores and the incomplete preprocessing record.\\\hline
+\textbf{Tô Cao Minh}\newline 2452767 & \textbf{Web interface and interactive demo.} Developed the interface for entering reviews and inspecting aspect-level predictions. Connected the sentiment distribution chart to the per-review results so users can trace an aggregate count back to an individual comment. Prepared the live demo view used to illustrate mixed sentiments and short reviews.\\\hline
+\end{tabularx}}
 \end{document}
