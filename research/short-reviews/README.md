@@ -1,4 +1,6 @@
-# Câu ngắn trong ReviewLens
+# Câu ngắn · BamiBERT v2.2
+
+Kết quả chạy lại evaluate.mjs với manifest 7aeaf86ae7fa. Dev-paraphrase đúng 56/90, challenge 46/49 và Dev-short 1.538/1.538. Các tập này do nhóm xây dựng, có dùng trong phát triển. Không dùng để ước lượng chất lượng trên người dùng mới. Với Fusion v3, chỉ các câu khớp mẫu hoặc đi qua short-head được bảo toàn, xem [hướng dẫn](../../TRAINING_REFERENCE.md).
 
 Bản web cho phép so sánh bản câu ngắn với BamiBERT Specialist gốc. Ô nhập mới và nhập CSV dùng cùng pipeline. Bảng Dev có sẵn trên dashboard và PDF học thuật vẫn mô tả các mô hình gốc.
 
@@ -20,12 +22,12 @@ Các split UIT gốc giữ nguyên. Bộ sinh lọc câu trùng văn bản đã 
 | Phép đo | Specialist | Bản câu ngắn |
 |---|---:|---:|
 | Dev-short, đúng trọn câu | — | 1.538 / 1.538 |
-| Dev-paraphrase, đúng trọn câu | 33 / 90 | 36 / 90 |
-| Challenge, đúng trọn câu | 20 / 49 | 40 / 49 |
-| UIT Dev, Joint Macro-F1 | 62,47% | 62,47% |
+| Dev-paraphrase, đúng trọn câu | 33 / 90 | 56 / 90 |
+| Challenge, đúng trọn câu | 20 / 49 | 46 / 49 |
+| UIT Dev, Joint Macro-F1 | 62,47% | 62,48% |
 | UIT Test, Joint Macro-F1 | 64,99% | 65,01% |
 
-Trên Challenge, 35 câu đi qua nhánh mẫu, 14 câu dùng Specialist gốc. Trên Dev-paraphrase, 10 câu dùng đầu phân loại bổ sung. “Chụp đêm bệt hết” vẫn bị bỏ sót. Bộ câu hỏi kiểm tra cũng cho thấy hệ thống có thể hiểu nhầm câu hỏi là lời khen. Để đo chất lượng ngoài thực tế cần bình luận mới có nhãn độc lập.
+Trên Challenge, 41 câu khớp quy tắc, tám câu qua Specialist. Trên Dev-paraphrase, bảy câu qua short-head. Ba lỗi còn lại của Challenge liên quan đến màn hình ngoài nắng, bộ nhớ đầy và câu hỏi về camera. Slang có thể khớp cả ngoài giới hạn 12 từ của nhánh mẫu thông thường.
 
 ## Tái lập
 
@@ -38,4 +40,4 @@ OPENBLAS_NUM_THREADS=1 python research/short-reviews/fit.py /tmp/short-states.js
 node research/short-reviews/evaluate.mjs
 ```
 
-Script kiểm tra đọc toàn bộ văn bản UIT Dev/Test, chạy lại hai phiên bản trên các câu có thể thay đổi (tối đa 12 từ) và cập nhật TP/FP/FN từ thống kê Specialist đã phát hành. Câu dài hơn dùng cùng đường suy luận như trước. Với tập Test lịch sử, một dự đoán trọn câu thay đổi. Tám ca hồi quy riêng kiểm tra đường suy luận thực tế, gồm câu có dấu, không dấu và hai khía cạnh.
+evaluate.mjs chỉ chạy lại ứng viên có thể đổi nhánh, gồm câu ngắn và câu khớp slang. Để tái lập đầy đủ, xem [quy trình](../../TRAINING_REFERENCE.md). Giữ bản sao các CSV và trọng số trước khi huấn luyện lại.
