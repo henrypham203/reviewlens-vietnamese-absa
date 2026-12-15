@@ -7,17 +7,17 @@
 <title>ReviewLens · Báo cáo phản hồi khách hàng</title>
 <link rel="stylesheet" href="./assets/sb-admin.css">
 <link rel="stylesheet" href="./assets/studio.css">
-<script defer src="./assets/locale.js?v=bami20"></script>
+<script defer src="./assets/locale.js?v=fusion30"></script>
 <script defer src="./assets/predict.js">
 </script>
 <script defer src="./assets/csv.js">
 </script>
-<script defer src="./assets/bami-client.js?v=general22">
+<script defer src="./assets/bami-client.js?v=fusion30">
 </script>
-<script defer src="./assets/batch.js?v=general22">
+<script defer src="./assets/batch.js?v=fusion30">
 </script>
 <script defer src="./assets/insights.js"></script>
-<script defer src="./assets/studio.js?v=short1">
+<script defer src="./assets/studio.js?v=fusion30">
 </script>
 <link rel="stylesheet" href="./assets/report.css?v=lights-theme-2">
 <script defer src="./assets/compare.js"></script>
@@ -227,6 +227,8 @@
 </label>
 <label>Mô hình phân tích<select class="form-select" id="batch-engine">
 <option value="short-hybrid">BamiBERT v2.2</option>
+<option value="fusion">Fusion v3 · BamiBERT + TF-IDF</option>
+<option value="web-bami">BamiBERT Specialist</option>
 <option value="cpu">TF-IDF Logistic · trong trình duyệt</option>
 </select>
 </label>
@@ -258,10 +260,13 @@
 </div>
 <label>Mô hình <select class="form-select" id="engine">
 <option value="short-hybrid">BamiBERT v2.2</option>
+<option value="fusion">Fusion v3 · BamiBERT + TF-IDF</option>
+<option value="web-bami">BamiBERT Specialist</option>
 <option value="cpu">TF-IDF Logistic · CPU</option>
 </select>
 </label>
 </div>
+<p class="rl-vi">Chọn Fusion v3 để xem những nhãn thay đổi so với v2.2. Mẫu câu trả nhãn trực tiếp, không có điểm tin cậy.</p><p class="rl-en">Select Fusion v3 to see changes from v2.2. Rule matches have no confidence score.</p>
 <textarea class="form-control" id="input" rows="3" aria-label="Bình luận cần phân tích">Pin dùng được cả ngày, nhưng camera chụp ban đêm hơi mờ.</textarea>
 <div class="paging">
 <small id="status" role="status">
@@ -274,8 +279,14 @@
 <section class="panel" id="method">
 <h2>BamiBERT được đánh giá như thế nào?</h2>
 <p><span class="rl-vi">Bản thử nghiệm với dữ liệu bổ sung đạt 62,21% trên Dev. Bản web v2.2 đạt 62,48% trên Dev và 65,01% trên Test khi chạy lại toàn bộ hai tập.</span><span class="rl-en">The additional-data experiment scored 62.21% on Dev. A full replay of the v2.2 web release reached 62.48% on Dev and 65.01% on Test.</span></p>
-<p><a href="report.pdf">Chi tiết thử nghiệm dữ liệu bổ sung</a></p>
-<p>Nhóm 9 huấn luyện trên 7.786 bình luận UIT-ViSFD và chọn checkpoint bằng tập Dev. Với mỗi khía cạnh, mô hình chọn một trong bốn nhãn: tích cực, trung tính, tiêu cực hoặc không đề cập.</p>
+<section style="border:1px solid #799dac;border-radius:12px;padding:1rem;margin:1rem 0">
+<h3><span class="rl-vi">Đúng trọn bình luận trên Test</span><span class="rl-en">Exact review accuracy on Test</span></h3>
+<p><b>v2.2 &nbsp; 894 / 2,224 &nbsp; (40.20%)</b> &nbsp; → &nbsp; <b>Fusion v3 &nbsp; 909 / 2,224 &nbsp; (40.87%)</b></p>
+<p class="rl-vi">Cả 10 quyết định phải đúng. Fusion sửa được 131 câu và làm sai thêm 116 câu. Macro-F1 giảm 0,74 điểm nên v2.2 vẫn là mặc định. Fusion đã học trên Dev. Khoảng tin cậy 95% cho chênh lệch đúng trọn câu từ −0,67 đến +2,07 điểm.</p>
+<p class="rl-en">All ten decisions must match. Fusion fixed 131 reviews and broke 116. Macro-F1 fell by 0.74 points, so v2.2 remains the default. Fusion used Dev for fitting. The 95% interval for the exact-match gain spans −0.67 to +2.07 points.</p>
+<a href="./Test-pairs.csv" download>Test · F1 / 30 pairs (CSV)</a> · <a href="./report.pdf">Group 2 · PDF</a>
+</section>
+<p>Nhóm 2 huấn luyện trên 7.786 bình luận UIT-ViSFD và chọn checkpoint bằng tập Dev. Với mỗi khía cạnh, mô hình chọn một trong bốn nhãn: tích cực, trung tính, tiêu cực hoặc không đề cập.</p>
 <div class="table-responsive">
 <table class="table">
 <caption>Joint Macro-F1 trung bình trên 30 cặp khía cạnh và cảm xúc. Nhãn không đề cập được loại khỏi trung bình.</caption>
@@ -283,22 +294,21 @@
 <tbody>
 <tr><th>TF-IDF + Logistic Regression</th><td>51,90%</td><td>54,14%</td></tr>
 <tr><th>fastText + BiLSTM</th><td>54,04%</td><td>53,26%</td></tr>
-<tr><th>PhoBERT (Checkpoint 3)</th><td>54,83%</td><td>57,02%</td></tr>
+<tr><th>PhoBERT (historical)</th><td>54,83%</td><td>57,02%</td></tr>
 <tr><th>BamiBERT Specialist</th><td>62,47%</td><td>64,99%</td></tr>
-<tr><th>BamiBERT v2.0</th><td>62,47%</td><td>65,01%</td></tr>
-<tr><th>BamiBERT v2.1</th><td>62,48%</td><td>65,01%</td></tr>
 <tr><th>BamiBERT v2.2</th><td><strong>62,48%</strong></td><td><strong>65,01%</strong></td></tr>
+<tr><th>Fusion v3</th><td>—</td><td>64,27%</td></tr>
 </tbody>
 </table>
 </div>
 <p>BiLSTM dùng embedding fastText học trên tập Train. PhoBERT dùng kết quả lưu tại Checkpoint 3. BamiBERT và TF-IDF chạy trực tiếp trong trình duyệt.</p><p><a href="report.pdf">Báo cáo thực nghiệm và phân tích lỗi</a></p>
-<a href="https://github.com/henrypham203/reviewlens-vietnamese-absa/tree/main/research/short-reviews">Dữ liệu và kết quả câu ngắn</a> · <a href="./assets/bami/dev-pairs.csv" download>Chi tiết 30 nhãn Dev</a> · <a href="./assets/bami/test-pairs.csv" download>Chi tiết 30 nhãn Test</a>
+<a href="https://github.com/henrypham203/reviewlens-vietnamese-absa/tree/main/research/short-reviews">Dữ liệu và kết quả câu ngắn</a> · <a href="./assets/bami/dev-pairs.csv" download>Specialist · Dev</a> · <a href="./assets/bami/test-pairs.csv" download>Specialist · Test</a>
 <h3><span class="rl-vi">Bài học từ thử nghiệm</span><span class="rl-en">Lessons learned</span></h3><p><span class="rl-vi">Với 90 câu diễn đạt lại, v2.2 đúng trọn 56 câu, Specialist đúng 33. Trên UIT-ViSFD Test, hai bản đạt 65,01% và 64,99% Joint Macro-F1. Cần kiểm tra cả lỗi cụ thể lẫn hiệu quả trên toàn tập.</span><span class="rl-en">On 90 paraphrases, v2.2 got 56 reviews entirely correct and Specialist got 33. Their UIT-ViSFD Test Joint Macro-F1 scores were 65.01% and 64.99%. Targeted tests and corpus-wide evaluation answer different questions.</span></p>
 <h3><span class="rl-vi">Hạn chế</span><span class="rl-en">Limitations</span></h3><p><span class="rl-vi">Câu “Camera chụp đẹp không?” bị gán Camera – Tích cực. Bộ câu ngắn do nhóm soạn, còn nhãn Bộ nhớ – Trung tính chỉ có ba ví dụ Test.</span><span class="rl-en">The question “Camera chụp đẹp không?” triggered a false positive camera opinion. The team authored the short-review sets, and neutral storage has only three Test examples.</span></p>
 <h3><span class="rl-vi">Hướng phát triển</span><span class="rl-en">Future work</span></h3><p><span class="rl-vi">Khóa phiên bản trước khi thu đánh giá từ sản phẩm hoặc kênh mới. Nhờ hai người gán nhãn độc lập cho câu hỏi, tiếng lóng và ý trái chiều; sau đó so sánh lỗi theo từng nhóm và đo thời gian chạy trên điện thoại.</span><span class="rl-en">Freeze the release before collecting reviews from new products or channels. Have two annotators independently label questions, slang and mixed opinions, then compare errors by group and measure runtime on phones.</span></p>
 </section>
 </main>
-<footer class="wrap">ReviewLens · UIT-ViSFD &nbsp; / &nbsp; Nhóm 9 · <a href="#method">Phương pháp và kết quả</a>
+<footer class="wrap">ReviewLens · UIT-ViSFD &nbsp; / &nbsp; Nhóm 2 · <a href="#method">Phương pháp và kết quả</a>
 </footer>
 </body>
 </html>
